@@ -9,22 +9,22 @@
 <details>
 <summary>💻 Hacker News</summary>
 
-- [Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run](https://github.com/RiccardoSottini/AffrescoUI) (2026-11-28)
-- [The AI-designed USB-C LTE Modem is built, and it makes calls](https://koppar.ai/blog/lte-modem-bring-up/) (2026-11-28)
-- [FCC approves 1M SpaceX data centers in space. Astronomers are dismayed](https://www.washingtonpost.com/technology/2026/11/26/fcc-approves-1-million-spacex-data-centers-space-astronomers-are-dismayed/) (2026-11-28)
-- [IBM MVS 3.8 Community Edition (52-year old OS)](https://github.com/MVS-sysgen/sysgen) (2026-11-28)
-- [Show HN: Luciole Mono – terminal font designed for legibility](https://scriptor-pro.github.io/luciole-mono/) (2026-11-28)
+- [PocketBase has moved off GitHub](https://github.com/pocketbase/pocketbase/issues/7872) (2026-11-28)
+- [Show HN: Venndetta, daily Venn diagram puzzles about real-world data](https://trost.co/venndetta/) (2026-11-28)
+- [Show HN: Archive95, an independent archive of the early web](https://archive95.net/) (2026-11-28)
+- [Connect to a livestream and make a robot toss balls](https://balltoss.comma.ai/) (2026-11-28)
+- [Werner Vogels' Tech predictions for 2027 and beyond](https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html) (2026-11-28)
 
 </details>
 
 <details>
 <summary>📱 The Verge</summary>
 
-- [The Alexa Photo Frame is the Echo Show without the bits you hate](https://www.theverge.com/tech/1043764/amazon-alexa-photo-frame-review) (2026-11-28)
+- [Govee’s smart outdoor lights are 30 percent off just in time for the holidays](https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale) (2026-11-28)
+- [A tech girlie’s Black Friday guide to fabulous nails](https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday) (2026-11-28)
+- [People are pissed about Shrek 5’s new look](https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look) (2026-11-28)
+- [Birdbuddy’s latest smart feeders are still at their low Black Friday prices](https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale) (2026-11-28)
 - [Almost every great Black Friday deal is still happening this weekend](https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas) (2026-11-28)
-- [Here’s how to make that new Black Friday TV look its best](https://www.theverge.com/tech/1042700/change-these-tv-settings) (2026-11-28)
-- [The M5 MacBook Air just got its biggest discount since Apple raised the price](https://www.theverge.com/gadgets/1044771/m5-macbook-air-black-friday-2026-deal-sale) (2026-11-28)
-- [The absolute best Black Friday deals you can still get](https://www.theverge.com/gadgets/1039190/best-black-friday-2026-deals-tech-gadgets-gift-ideas) (2026-11-28)
 
 </details>
 
@@ -75,22 +75,22 @@
 <details>
 <summary>👨‍💻 Dev.to</summary>
 
-- [Philosophical Landslide](https://dev.to/annavi11arrea1/philosophical-landslide-3d7b) (2026-11-28)
-- [Building 50 Zero-Backend US Building Code Calculators in SvelteKit 5 and TypeScript](https://dev.to/clara_sutton/building-50-zero-backend-us-building-code-calculators-in-sveltekit-5-and-typescript-1obn) (2026-11-28)
-- [Build a Copy-Trading Research Agent with a Free MCP Server (No API Key)](https://dev.to/harrywalkr/build-a-copy-trading-research-agent-with-a-free-mcp-server-no-api-key-27i3) (2026-11-28)
-- [Scrape Flipkart Price Tracker Data in Python (With Price-Drop Alerts)](https://dev.to/alinashah/scrape-flipkart-price-tracker-data-in-python-with-price-drop-alerts-2l3p) (2026-11-28)
-- [Turn a Real Neighborhood Into a Minecraft World in the Browser](https://dev.to/mu_lei_78a35817ff654c7c0f/turn-a-real-neighborhood-into-a-minecraft-world-in-the-browser-klf) (2026-11-28)
+- [Hubzilla's 178 Title Matches: Review Federation, Admin and Channel Permissions](https://dev.to/johnettagaweraks/hubzillas-178-title-matches-review-federation-admin-and-channel-permissions-524h) (2026-11-28)
+- [Earthing and Lightning Screening Calculations, With the Math Shown](https://dev.to/firealarmcad/earthing-and-lightning-screening-calculations-with-the-math-shown-4d40) (2026-11-28)
+- [Node.js DNS Configuration Reports — Archive Unattended Evidence Before Onboarding Clears](https://dev.to/trkfpn392751/nodejs-dns-configuration-reports-archive-unattended-evidence-before-onboarding-clears-3bkk) (2026-11-28)
+- [How to Build a Fire Alarm BOQ That Survives a Commercial Review](https://dev.to/firealarmcad/how-to-build-a-fire-alarm-boq-that-survives-a-commercial-review-17d7) (2026-11-28)
+- [Before the first line of code, I wrote one sentence that says what done means](https://dev.to/nepomni/before-the-first-line-of-code-i-wrote-one-sentence-that-says-what-done-means-3hgd) (2026-11-28)
 
 </details>
 
 <details>
 <summary>✍️ Medium - Programming</summary>
 
-- [Rust to Mainnet #001 — The Beginning](https://davidadesanya98.medium.com/rust-to-mainnet-001-the-beginning-ab8b5a5c3dec?source=rss------programming-5) (2026-11-28)
-- [My Senior Engineer Stopped Warning Us About Bad Code. His Performance Review Improved](https://medium.com/@the_unwritten_algorithm/my-senior-engineer-stopped-warning-us-about-bad-code-his-performance-review-improved-96c37ffbf434?source=rss------programming-5) (2026-11-28)
-- [I Don’t Trust My Coding Agent. Here’s the Exact Leash I Keep It On.](https://medium.com/@neonmaxima/i-dont-trust-my-coding-agent-here-s-the-exact-leash-i-keep-it-on-2472af2afe16?source=rss------programming-5) (2026-11-28)
-- [My Company Fired 12 Developers Because of AI. Six Months Later, Nobody Wanted to Be..](https://python.plainenglish.io/my-company-fired-12-developers-because-of-ai-six-months-later-nobody-wanted-to-be-2e6eefb85337?source=rss------programming-5) (2026-11-28)
-- [Node.js vs. Bun vs. Deno: Which Runtime Makes the Most Sense in 2027?](https://medium.com/@thyzmile24/node-js-vs-bun-vs-deno-which-runtime-makes-the-most-sense-in-2027-746d54e9c54b?source=rss------programming-5) (2026-11-28)
+- [Writing Online Felt Completely Pointless Until One Weird Trick Hooked My Readers](https://medium.com/illumination/writing-online-felt-completely-pointless-until-one-weird-trick-hooked-my-readers-acf4d04090b0?source=rss------programming-5) (2026-11-28)
+- [3 Ways to Keep Your Coding Skills Sharp in the Age of AI](https://medium.com/@naro7217/3-ways-to-keep-your-coding-skills-sharp-in-the-age-of-ai-88eff769270a?source=rss------programming-5) (2026-11-28)
+- [Why Python Became the Most Popular Language for Machine Learning](https://medium.com/@thonix/why-python-became-the-most-popular-language-for-machine-learning-02919ed6eccb?source=rss------programming-5) (2026-11-28)
+- [Your Local AI Is Slow Because of Memory, Not CUDA. Here’s the Math](https://medium.com/@loengnavy/your-local-ai-is-slow-because-of-memory-not-cuda-heres-the-math-33cb48c25df0?source=rss------programming-5) (2026-11-28)
+- [Part 5 of the Kung Fu Saga beginner series](https://medium.com/@anonnftgroup/part-5-of-the-kung-fu-saga-beginner-series-1cc2c43b926b?source=rss------programming-5) (2026-11-28)
 
 </details>
 
