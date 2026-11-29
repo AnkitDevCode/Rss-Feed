@@ -9,22 +9,22 @@
 <details>
 <summary>💻 Hacker News</summary>
 
-- [PocketBase has moved off GitHub](https://github.com/pocketbase/pocketbase/issues/7872) (2026-11-28)
-- [Show HN: Venndetta, daily Venn diagram puzzles about real-world data](https://trost.co/venndetta/) (2026-11-28)
-- [Show HN: Archive95, an independent archive of the early web](https://archive95.net/) (2026-11-28)
-- [Connect to a livestream and make a robot toss balls](https://balltoss.comma.ai/) (2026-11-28)
-- [Werner Vogels' Tech predictions for 2027 and beyond](https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html) (2026-11-28)
+- [Attention Kmart shoppers – music played over the store PA](https://www.attentionshoppers.net/) (2026-11-29)
+- [Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan](https://adamgreenough.net/blog/wordpress-php-versions/) (2026-11-29)
+- [Cryptography Incident Review Group](https://cirg.org/) (2026-11-29)
+- [Lua as a Query Language](https://remy.wang/blog/lua-ql.html) (2026-11-29)
+- [Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19](https://github.com/Zabaca/peat) (2026-11-28)
 
 </details>
 
 <details>
 <summary>📱 The Verge</summary>
 
+- [Almost every great Black Friday deal is still available](https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas) (2026-11-29)
 - [Govee’s smart outdoor lights are 30 percent off just in time for the holidays](https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale) (2026-11-28)
 - [A tech girlie’s Black Friday guide to fabulous nails](https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday) (2026-11-28)
 - [People are pissed about Shrek 5’s new look](https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look) (2026-11-28)
 - [Birdbuddy’s latest smart feeders are still at their low Black Friday prices](https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale) (2026-11-28)
-- [Almost every great Black Friday deal is still happening this weekend](https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas) (2026-11-28)
 
 </details>
 
@@ -75,22 +75,22 @@
 <details>
 <summary>👨‍💻 Dev.to</summary>
 
-- [Hubzilla's 178 Title Matches: Review Federation, Admin and Channel Permissions](https://dev.to/johnettagaweraks/hubzillas-178-title-matches-review-federation-admin-and-channel-permissions-524h) (2026-11-28)
-- [Earthing and Lightning Screening Calculations, With the Math Shown](https://dev.to/firealarmcad/earthing-and-lightning-screening-calculations-with-the-math-shown-4d40) (2026-11-28)
-- [Node.js DNS Configuration Reports — Archive Unattended Evidence Before Onboarding Clears](https://dev.to/trkfpn392751/nodejs-dns-configuration-reports-archive-unattended-evidence-before-onboarding-clears-3bkk) (2026-11-28)
-- [How to Build a Fire Alarm BOQ That Survives a Commercial Review](https://dev.to/firealarmcad/how-to-build-a-fire-alarm-boq-that-survives-a-commercial-review-17d7) (2026-11-28)
-- [Before the first line of code, I wrote one sentence that says what done means](https://dev.to/nepomni/before-the-first-line-of-code-i-wrote-one-sentence-that-says-what-done-means-3hgd) (2026-11-28)
+- [Four Browser Games Where the Whole Design Fits in One Sentence](https://dev.to/leo_wong_12555ba8c901c8ce/four-browser-games-where-the-whole-design-fits-in-one-sentence-1ddo) (2026-11-29)
+- [Debug Customer Reports Without Copying Private Data Everywhere](https://dev.to/acadify_fef2ecf72cca30a3d/debug-customer-reports-without-copying-private-data-everywhere-17h) (2026-11-29)
+- [Detecting Cross-Scope Data Leaks with Canary Tokens in Python](https://dev.to/ragleap/detecting-cross-scope-data-leaks-with-canary-tokens-in-python-4ei8) (2026-11-29)
+- [Gmail kills Send as in January: $60/yr to keep your domain](https://dev.to/frankchu/gmail-kills-send-as-in-january-60yr-to-keep-your-domain-530m) (2026-11-29)
+- [The reviewer gets tired before the agent does](https://dev.to/robertpaschal/the-reviewer-gets-tired-before-the-agent-does-3kk5) (2026-11-29)
 
 </details>
 
 <details>
 <summary>✍️ Medium - Programming</summary>
 
-- [Writing Online Felt Completely Pointless Until One Weird Trick Hooked My Readers](https://medium.com/illumination/writing-online-felt-completely-pointless-until-one-weird-trick-hooked-my-readers-acf4d04090b0?source=rss------programming-5) (2026-11-28)
-- [3 Ways to Keep Your Coding Skills Sharp in the Age of AI](https://medium.com/@naro7217/3-ways-to-keep-your-coding-skills-sharp-in-the-age-of-ai-88eff769270a?source=rss------programming-5) (2026-11-28)
-- [Why Python Became the Most Popular Language for Machine Learning](https://medium.com/@thonix/why-python-became-the-most-popular-language-for-machine-learning-02919ed6eccb?source=rss------programming-5) (2026-11-28)
-- [Your Local AI Is Slow Because of Memory, Not CUDA. Here’s the Math](https://medium.com/@loengnavy/your-local-ai-is-slow-because-of-memory-not-cuda-heres-the-math-33cb48c25df0?source=rss------programming-5) (2026-11-28)
-- [Part 5 of the Kung Fu Saga beginner series](https://medium.com/@anonnftgroup/part-5-of-the-kung-fu-saga-beginner-series-1cc2c43b926b?source=rss------programming-5) (2026-11-28)
+- [How to Become an AI Engineer in 2026: The Complete Learning Roadmap](https://medium.com/@farid.reactheme/how-to-become-an-ai-engineer-in-2026-the-complete-learning-roadmap-a25f463e0e0e?source=rss------programming-5) (2026-11-29)
+- [Berapa WA Bank INA?](https://medium.com/@Masjoni/berapa-wa-bank-ina-b5c8d97459a2?source=rss------programming-5) (2026-11-29)
+- [Data Structures and Algorithms in Python #2: Stack](https://medium.com/@parkpoom.wisedsri.socialmedia/data-structures-and-algorithms-in-python-2-stack-1b967dc22914?source=rss------programming-5) (2026-11-29)
+- [ I’m Joining Appwrite Init 5.0 — Five Days of Exciting Developer Innovations!](https://medium.com/@shabihazsite/im-joining-appwrite-init-5-0-five-days-of-exciting-developer-innovations-d0c2dd86ff57?source=rss------programming-5) (2026-11-29)
+- [Why Blocking Calls Can Break an Otherwise Good Async Python App](https://medium.com/skillstuff/why-blocking-calls-can-break-an-otherwise-good-async-python-app-d85dff726acf?source=rss------programming-5) (2026-11-29)
 
 </details>
 
@@ -600,24 +600,13 @@ https://www.twilio.com/en-us/blog/insights/compliance/opt-in-opt-out-text-messag
 </details>
 
 <details>
-<summary>💎 KDnuggets</summary>
-
-- [Blending Unsupervised Clustering Tasks with Scikit-LLM](https://www.kdnuggets.com/blending-unsupervised-clustering-tasks-with-scikit-llm) (2026-11-27)
-- [10 GitHub Repositories to Master AI Decision Models](https://www.kdnuggets.com/10-github-repositories-to-master-ai-decision-models) (2026-11-27)
-- [How to Future-Proof Your Data Career as Coding Agents Take Over Routine Work](https://www.kdnuggets.com/how-to-future-proof-your-data-career-as-coding-agents-take-over-routine-work) (2026-11-26)
-- [Top 5 Open-Source Alternatives to OpenAI Dots](https://www.kdnuggets.com/top-5-open-source-alternatives-to-openai-dots) (2026-11-26)
-- [Vibe Coding for Business Analytics: Custom CRM Dashboards, Reporting Apps, and AI Agents](https://www.kdnuggets.com/2026/11/vibe-coding-for-business-analytics-custom-crm-dashboards-reporting-apps-and-ai-agents) (2026-11-25)
-
-</details>
-
-<details>
 <summary>🎯 Machine Learning Mastery</summary>
 
+- [Long-Context Inference](https://machinelearningmastery.com/long-context-inference/) (2026-11-28)
 - [Building a Multi-Agent Verification Loop in Python with Small Open Models](https://machinelearningmastery.com/building-a-multi-agent-verification-loop-in-python-with-small-open-models/) (2026-11-27)
 - [Prefix Caching and Prompt Reuse](https://machinelearningmastery.com/prefix-caching-and-prompt-reuse/) (2026-11-26)
 - [Running 1-Bit LLMs Locally: A Practical Guide to BitNet Inference](https://machinelearningmastery.com/running-1-bit-llms-locally-a-practical-guide-to-bitnet-inference/) (2026-11-26)
 - [Speculative Decoding](https://machinelearningmastery.com/speculative-decoding/) (2026-11-24)
-- [The Complete Guide to Embedding Models for Machine Learning](https://machinelearningmastery.com/the-complete-guide-to-embedding-models-for-machine-learning/) (2026-11-24)
 
 </details>
 
