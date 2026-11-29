@@ -9,33 +9,33 @@
 <details>
 <summary>💻 Hacker News</summary>
 
-- [Netflix viewers to pay BBC license fee even if they don't watch BBC](https://www.theguardian.com/politics/live/2026/nov/29/labour-bbc-iplayer-licence-fee-netflix-disney-amazon-prime-education-misinformation-curriculum-latest-news-updates) (2026-11-29)
-- [Google account banned due to Gemini usage](https://twitter.com/complex_maths/status/2126864616538165581) (2026-11-29)
-- [Crowdsourcing AI Agents to Solve P Equals NP](https://pequalnp.com/pnp) (2026-11-29)
-- [Your family should have a shared two-factor authentication code](https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/) (2026-11-29)
-- [Borland's DOS compilers, rebuilt from their own binaries](https://github.com/abedegno/borland-reborn) (2026-11-29)
+- [Banned from Google?](https://bannedfromgoogle.com/) (2026-11-29)
+- [ICE Is Spiking Its Use of Flock Cameras to Apprehend Immigrants](https://futurism.com/future-society/ice-immigration-enforcement-flock-alpr-surveillance-cops) (2026-11-29)
+- [The End of Robot Learning and the Last Research Agenda](https://vedder.io/misc/end_of_robot_learning.html) (2026-11-29)
+- [MIT cryptography workshop had a panel on "Understanding the Anthropic results"](https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3) (2026-11-29)
+- [How the US Economy Works – an interactive map](https://economy.fogpier.com/) (2026-11-29)
 
 </details>
 
 <details>
 <summary>📱 The Verge</summary>
 
-- [GTA VI’s Instagram clone is a time waster that’s worth your time](https://www.theverge.com/games/1043287/gta-6-instagram-snapmatic-doomscrolling-memes-quests) (2026-11-29)
-- [The AO3 outage that threw the fanfic world into chaos](https://www.theverge.com/column/1042107/ao3-outage-fanfic) (2026-11-29)
 - [The best Cyber Monday deals you can already shop](https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas) (2026-11-29)
-- [Almost every great Black Friday deal is still available](https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas) (2026-11-29)
-- [Govee’s smart outdoor lights are 30 percent off just in time for the holidays](https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale) (2026-11-28)
+- [Jensen Huang scheduled to testify before Congress this week](https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week) (2026-11-29)
+- [Lip Critic’s Theft World is a thrilling blast of electro-punk](https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review) (2026-11-29)
+- [My Frame TV died on Black Friday, so I bought a Hisense instead](https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday) (2026-11-29)
+- [RuneScape breached, dev says change your password ASAP](https://www.theverge.com/tech/1045947/runescape-breach) (2026-11-29)
 
 </details>
 
 <details>
 <summary>🔬 Ars Technica</summary>
 
+- [Review: VisionQuest is a satisfying end to WandaVision trilogy](https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/) (2026-11-29)
 - [2026 Kindle Paperwhite review: Page-turn buttons are back, for a price](https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/) (2026-11-28)
 - [The best Black Friday deals Ars could find](https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/) (2026-11-27)
 - [Intel faced a choice: Give Trump 10% or face the consequences](https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/) (2026-11-27)
 - [Books, bikes, and The Burbs: These are Ars staff’s holiday gift picks for 2026](https://arstechnica.com/shopping/2026/11/books-bikes-and-the-burbs-these-are-ars-staffs-holiday-gift-picks-for-2026/) (2026-11-27)
-- [Volvo's big batteries: We drive its updated 2028 plug-in hybrids](https://arstechnica.com/cars/2026/11/volvos-big-batteries-we-drive-its-updated-2028-plug-in-hybrids/) (2026-11-27)
 
 </details>
 
@@ -75,22 +75,22 @@
 <details>
 <summary>👨‍💻 Dev.to</summary>
 
-- [Why I Built a Physics-Checking Workflow (/physgate) for AI Coding Agents](https://dev.to/oldsixxiaolv/why-i-built-a-physics-checking-workflow-physgate-for-ai-coding-agents-4egb) (2026-11-29)
-- [Why UI Screenshots Make Cursor & Claude Hallucinate (And How I Built a 64KB Shadow-DOM Inspector to Fix It)](https://dev.to/krolbuilds/why-ui-screenshots-make-cursor-claude-hallucinate-and-how-i-built-a-64kb-shadow-dom-inspector-to-1dhh) (2026-11-29)
-- [Let one AI review another AI's work](https://dev.to/owlmem-team/let-one-ai-review-another-ais-work-dc8) (2026-11-29)
-- [Production deployment — Fastify with TypeScript (part 18/18)](https://dev.to/tony133/production-deployment-fastify-with-typescript-part-1818-1be5) (2026-11-29)
-- [Salary to Hourly: The 2,080-Hour Assumption and When It Lies](https://dev.to/mobeenahmedgondal/salary-to-hourly-the-2080-hour-assumption-and-when-it-lies-226h) (2026-11-29)
+- [Claude Code Desktop, CLI, or VS Code: You Need to Install Only 1](https://dev.to/sungwoo_lee_e0f26be4a29fd/claude-code-desktop-cli-or-vs-code-you-need-to-install-only-1-1c4f) (2026-11-29)
+- [Building a bilingual Arabic and English site with Astro: RTL, fonts, and SEO notes](https://dev.to/webinoo/building-a-bilingual-arabic-and-english-site-with-astro-rtl-fonts-and-seo-notes-586m) (2026-11-29)
+- [Hello: what this blog is, and how I'll write it](https://dev.to/ai_measured/hello-what-this-blog-is-and-how-ill-write-it-1b6g) (2026-11-29)
+- [AI-Generated Image Storage: Private Objects, Streaming Uploads, and Expiring Downloads](https://dev.to/godfreysterling1574/ai-generated-image-storage-private-objects-streaming-uploads-and-expiring-downloads-2lk0) (2026-11-29)
+- [사진으로 찍은 다국어 문서를 AI는 얼마나 정확히 읽나: MDPBench 리더보드 1위 Darwin-180B-RSI 83.65점을 API로 직접 확인하는 법](https://dev.to/vidraft_lab/sajineuro-jjigeun-dagugeo-munseoreul-aineun-eolmana-jeonghwaghi-ilgna-mdpbench-rideobodeu-1wi-darwin-180b-rsi-8365jeomeul-apiro-jigjeob-hwaginhaneun-beob-1bin) (2026-11-29)
 
 </details>
 
 <details>
 <summary>✍️ Medium - Programming</summary>
 
-- [Workstation: Discrete Math Plugin — Chapter 8, Part 8](https://medium.com/@rantnrave31/workstation-discrete-math-plugin-chapter-8-part-8-01fd9a4bd35b?source=rss------programming-5) (2026-11-29)
-- [Bruce part 3](https://medium.com/@AdityaZ/bruce-part-3-c6d6085a70b6?source=rss------programming-5) (2026-11-29)
-- [Workstation: Discrete Math Plugin — Chapter 8, Part 7](https://medium.com/@rantnrave31/workstation-discrete-math-plugin-chapter-8-part-7-adab62a2a8d4?source=rss------programming-5) (2026-11-29)
-- [Workstation: Discrete Math Plugin — Chapter 8, Part 6](https://medium.com/@rantnrave31/workstation-discrete-math-plugin-chapter-8-part-6-f7b1c258a74e?source=rss------programming-5) (2026-11-29)
-- [Is Vibe Coding Bad? 2 Disasters, 3 Studies, and the One Rule That Separates Them](https://medium.com/@sourabh52.singh/is-vibe-coding-bad-2-disasters-3-studies-and-the-one-rule-that-separates-them-00582bf11bc2?source=rss------programming-5) (2026-11-29)
+- [10 Python CLI Libraries for Typed Commands, Pretty Help, Tab Completion and Shells](https://python.plainenglish.io/10-python-cli-libraries-for-typed-commands-pretty-help-tab-completion-and-shells-edd0ecb99b8f?source=rss------programming-5) (2026-11-29)
+- [Solarized, meet the other alternatives](https://itnext.io/solarized-meet-the-other-alternatives-8c2fc6ee8c62?source=rss------programming-5) (2026-11-29)
+- [The New AI Jobs Booming Behind Inference](https://medium.com/the-ai-brief/the-new-ai-jobs-booming-behind-inference-8614dc3b57af?source=rss------programming-5) (2026-11-29)
+- [Git’s Object Model: What Is Really Inside .git](https://liu-111.medium.com/gits-object-model-what-is-really-inside-git-92525206f122?source=rss------programming-5) (2026-11-29)
+- [Thinking of leaving Docker Desktop? What Kiri keeps, and what it doesn’t](https://medium.com/@i_did_my_own/thinking-of-leaving-docker-desktop-what-kiri-keeps-and-what-it-doesnt-6ec477461f03?source=rss------programming-5) (2026-11-29)
 
 </details>
 
