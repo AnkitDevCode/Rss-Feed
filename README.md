@@ -9,22 +9,22 @@
 <details>
 <summary>💻 Hacker News</summary>
 
-- [Attention Kmart shoppers – music played over the store PA](https://www.attentionshoppers.net/) (2026-11-29)
-- [Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan](https://adamgreenough.net/blog/wordpress-php-versions/) (2026-11-29)
-- [Cryptography Incident Review Group](https://cirg.org/) (2026-11-29)
-- [Lua as a Query Language](https://remy.wang/blog/lua-ql.html) (2026-11-29)
-- [Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19](https://github.com/Zabaca/peat) (2026-11-28)
+- [Netflix viewers to pay BBC license fee even if they don't watch BBC](https://www.theguardian.com/politics/live/2026/nov/29/labour-bbc-iplayer-licence-fee-netflix-disney-amazon-prime-education-misinformation-curriculum-latest-news-updates) (2026-11-29)
+- [Google account banned due to Gemini usage](https://twitter.com/complex_maths/status/2126864616538165581) (2026-11-29)
+- [Crowdsourcing AI Agents to Solve P Equals NP](https://pequalnp.com/pnp) (2026-11-29)
+- [Your family should have a shared two-factor authentication code](https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/) (2026-11-29)
+- [Borland's DOS compilers, rebuilt from their own binaries](https://github.com/abedegno/borland-reborn) (2026-11-29)
 
 </details>
 
 <details>
 <summary>📱 The Verge</summary>
 
+- [GTA VI’s Instagram clone is a time waster that’s worth your time](https://www.theverge.com/games/1043287/gta-6-instagram-snapmatic-doomscrolling-memes-quests) (2026-11-29)
+- [The AO3 outage that threw the fanfic world into chaos](https://www.theverge.com/column/1042107/ao3-outage-fanfic) (2026-11-29)
+- [The best Cyber Monday deals you can already shop](https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas) (2026-11-29)
 - [Almost every great Black Friday deal is still available](https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas) (2026-11-29)
 - [Govee’s smart outdoor lights are 30 percent off just in time for the holidays](https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale) (2026-11-28)
-- [A tech girlie’s Black Friday guide to fabulous nails](https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday) (2026-11-28)
-- [People are pissed about Shrek 5’s new look](https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look) (2026-11-28)
-- [Birdbuddy’s latest smart feeders are still at their low Black Friday prices](https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale) (2026-11-28)
 
 </details>
 
@@ -75,22 +75,22 @@
 <details>
 <summary>👨‍💻 Dev.to</summary>
 
-- [Four Browser Games Where the Whole Design Fits in One Sentence](https://dev.to/leo_wong_12555ba8c901c8ce/four-browser-games-where-the-whole-design-fits-in-one-sentence-1ddo) (2026-11-29)
-- [Debug Customer Reports Without Copying Private Data Everywhere](https://dev.to/acadify_fef2ecf72cca30a3d/debug-customer-reports-without-copying-private-data-everywhere-17h) (2026-11-29)
-- [Detecting Cross-Scope Data Leaks with Canary Tokens in Python](https://dev.to/ragleap/detecting-cross-scope-data-leaks-with-canary-tokens-in-python-4ei8) (2026-11-29)
-- [Gmail kills Send as in January: $60/yr to keep your domain](https://dev.to/frankchu/gmail-kills-send-as-in-january-60yr-to-keep-your-domain-530m) (2026-11-29)
-- [The reviewer gets tired before the agent does](https://dev.to/robertpaschal/the-reviewer-gets-tired-before-the-agent-does-3kk5) (2026-11-29)
+- [Why I Built a Physics-Checking Workflow (/physgate) for AI Coding Agents](https://dev.to/oldsixxiaolv/why-i-built-a-physics-checking-workflow-physgate-for-ai-coding-agents-4egb) (2026-11-29)
+- [Why UI Screenshots Make Cursor & Claude Hallucinate (And How I Built a 64KB Shadow-DOM Inspector to Fix It)](https://dev.to/krolbuilds/why-ui-screenshots-make-cursor-claude-hallucinate-and-how-i-built-a-64kb-shadow-dom-inspector-to-1dhh) (2026-11-29)
+- [Let one AI review another AI's work](https://dev.to/owlmem-team/let-one-ai-review-another-ais-work-dc8) (2026-11-29)
+- [Production deployment — Fastify with TypeScript (part 18/18)](https://dev.to/tony133/production-deployment-fastify-with-typescript-part-1818-1be5) (2026-11-29)
+- [Salary to Hourly: The 2,080-Hour Assumption and When It Lies](https://dev.to/mobeenahmedgondal/salary-to-hourly-the-2080-hour-assumption-and-when-it-lies-226h) (2026-11-29)
 
 </details>
 
 <details>
 <summary>✍️ Medium - Programming</summary>
 
-- [How to Become an AI Engineer in 2026: The Complete Learning Roadmap](https://medium.com/@farid.reactheme/how-to-become-an-ai-engineer-in-2026-the-complete-learning-roadmap-a25f463e0e0e?source=rss------programming-5) (2026-11-29)
-- [Berapa WA Bank INA?](https://medium.com/@Masjoni/berapa-wa-bank-ina-b5c8d97459a2?source=rss------programming-5) (2026-11-29)
-- [Data Structures and Algorithms in Python #2: Stack](https://medium.com/@parkpoom.wisedsri.socialmedia/data-structures-and-algorithms-in-python-2-stack-1b967dc22914?source=rss------programming-5) (2026-11-29)
-- [ I’m Joining Appwrite Init 5.0 — Five Days of Exciting Developer Innovations!](https://medium.com/@shabihazsite/im-joining-appwrite-init-5-0-five-days-of-exciting-developer-innovations-d0c2dd86ff57?source=rss------programming-5) (2026-11-29)
-- [Why Blocking Calls Can Break an Otherwise Good Async Python App](https://medium.com/skillstuff/why-blocking-calls-can-break-an-otherwise-good-async-python-app-d85dff726acf?source=rss------programming-5) (2026-11-29)
+- [Workstation: Discrete Math Plugin — Chapter 8, Part 8](https://medium.com/@rantnrave31/workstation-discrete-math-plugin-chapter-8-part-8-01fd9a4bd35b?source=rss------programming-5) (2026-11-29)
+- [Bruce part 3](https://medium.com/@AdityaZ/bruce-part-3-c6d6085a70b6?source=rss------programming-5) (2026-11-29)
+- [Workstation: Discrete Math Plugin — Chapter 8, Part 7](https://medium.com/@rantnrave31/workstation-discrete-math-plugin-chapter-8-part-7-adab62a2a8d4?source=rss------programming-5) (2026-11-29)
+- [Workstation: Discrete Math Plugin — Chapter 8, Part 6](https://medium.com/@rantnrave31/workstation-discrete-math-plugin-chapter-8-part-6-f7b1c258a74e?source=rss------programming-5) (2026-11-29)
+- [Is Vibe Coding Bad? 2 Disasters, 3 Studies, and the One Rule That Separates Them](https://medium.com/@sourabh52.singh/is-vibe-coding-bad-2-disasters-3-studies-and-the-one-rule-that-separates-them-00582bf11bc2?source=rss------programming-5) (2026-11-29)
 
 </details>
 
@@ -600,6 +600,17 @@ https://www.twilio.com/en-us/blog/insights/compliance/opt-in-opt-out-text-messag
 </details>
 
 <details>
+<summary>💎 KDnuggets</summary>
+
+- [Blending Unsupervised Clustering Tasks with Scikit-LLM](https://www.kdnuggets.com/blending-unsupervised-clustering-tasks-with-scikit-llm) (2026-11-27)
+- [10 GitHub Repositories to Master AI Decision Models](https://www.kdnuggets.com/10-github-repositories-to-master-ai-decision-models) (2026-11-27)
+- [How to Future-Proof Your Data Career as Coding Agents Take Over Routine Work](https://www.kdnuggets.com/how-to-future-proof-your-data-career-as-coding-agents-take-over-routine-work) (2026-11-26)
+- [Top 5 Open-Source Alternatives to OpenAI Dots](https://www.kdnuggets.com/top-5-open-source-alternatives-to-openai-dots) (2026-11-26)
+- [Vibe Coding for Business Analytics: Custom CRM Dashboards, Reporting Apps, and AI Agents](https://www.kdnuggets.com/2026/11/vibe-coding-for-business-analytics-custom-crm-dashboards-reporting-apps-and-ai-agents) (2026-11-25)
+
+</details>
+
+<details>
 <summary>🎯 Machine Learning Mastery</summary>
 
 - [Long-Context Inference](https://machinelearningmastery.com/long-context-inference/) (2026-11-28)
@@ -618,6 +629,17 @@ https://www.twilio.com/en-us/blog/insights/compliance/opt-in-opt-out-text-messag
 - [Distill Hiatus](https://distill.pub/2021/distill-hiatus) (2021-07-02)
 - [Adversarial Reprogramming of Neural Cellular Automata](https://distill.pub/selforg/2021/adversarial) (2021-05-06)
 - [Weight Banding](https://distill.pub/2020/circuits/weight-banding) (2021-04-08)
+
+</details>
+
+<details>
+<summary>🧠 DeepMind Blog</summary>
+
+- [From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity](https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/) (2026-11-24)
+- [Finding faster quantum algorithms with agents and formal verification](https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/) (2026-11-23)
+- [Introducing Gemini 4 Neon](https://deepmind.google/blog/introducing-gemini-4-neon/) (2026-11-18)
+- [Genie 4 is now available](https://deepmind.google/blog/genie-4-is-now-available/) (2026-11-18)
+- [Introducing Gemini 4 Hydrogen](https://deepmind.google/blog/introducing-gemini-4-hydrogen/) (2026-11-12)
 
 </details>
 <!-- BLOG-POST-LIST:END -->
