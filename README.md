@@ -9,11 +9,11 @@
 <details>
 <summary>💻 Hacker News</summary>
 
-- [Banned from Google?](https://bannedfromgoogle.com/) (2026-11-29)
-- [ICE Is Spiking Its Use of Flock Cameras to Apprehend Immigrants](https://futurism.com/future-society/ice-immigration-enforcement-flock-alpr-surveillance-cops) (2026-11-29)
-- [The End of Robot Learning and the Last Research Agenda](https://vedder.io/misc/end_of_robot_learning.html) (2026-11-29)
-- [MIT cryptography workshop had a panel on "Understanding the Anthropic results"](https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3) (2026-11-29)
-- [How the US Economy Works – an interactive map](https://economy.fogpier.com/) (2026-11-29)
+- [Emulator for Symbolics XL-1200 Lisp machine](https://unya.github.io/xl1200-emu/) (2026-11-30)
+- [Sudoku's Hidden Rule](https://cyrusjavan.com/posts/solving-with-uniqueness/) (2026-11-30)
+- [Lessons from Charlie Munger's Harvard School Commencement Speech](https://www.umr.io/blog/charlie-munger-harvard-speech) (2026-11-30)
+- [Looped Models are Fast Multi-Token Predictors](https://arxiv.org/abs/2611.33896) (2026-11-30)
+- [Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4](https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4) (2026-11-30)
 
 </details>
 
@@ -75,22 +75,22 @@
 <details>
 <summary>👨‍💻 Dev.to</summary>
 
-- [Claude Code Desktop, CLI, or VS Code: You Need to Install Only 1](https://dev.to/sungwoo_lee_e0f26be4a29fd/claude-code-desktop-cli-or-vs-code-you-need-to-install-only-1-1c4f) (2026-11-29)
-- [Building a bilingual Arabic and English site with Astro: RTL, fonts, and SEO notes](https://dev.to/webinoo/building-a-bilingual-arabic-and-english-site-with-astro-rtl-fonts-and-seo-notes-586m) (2026-11-29)
-- [Hello: what this blog is, and how I'll write it](https://dev.to/ai_measured/hello-what-this-blog-is-and-how-ill-write-it-1b6g) (2026-11-29)
-- [AI-Generated Image Storage: Private Objects, Streaming Uploads, and Expiring Downloads](https://dev.to/godfreysterling1574/ai-generated-image-storage-private-objects-streaming-uploads-and-expiring-downloads-2lk0) (2026-11-29)
-- [사진으로 찍은 다국어 문서를 AI는 얼마나 정확히 읽나: MDPBench 리더보드 1위 Darwin-180B-RSI 83.65점을 API로 직접 확인하는 법](https://dev.to/vidraft_lab/sajineuro-jjigeun-dagugeo-munseoreul-aineun-eolmana-jeonghwaghi-ilgna-mdpbench-rideobodeu-1wi-darwin-180b-rsi-8365jeomeul-apiro-jigjeob-hwaginhaneun-beob-1bin) (2026-11-29)
+- [How I Built Zero-Dependency Concrete Calculators with Plain HTML/JS and Deployed Them Free on Cloudflare](https://dev.to/rraufraisys/how-i-built-zero-dependency-concrete-calculators-with-plain-htmljs-and-deployed-them-free-on-3f93) (2026-11-30)
+- [Turn Your Hosting into a File Storage API](https://dev.to/usamadanbaiwa/turn-your-hosting-into-a-file-storage-api-11fn) (2026-11-30)
+- [Your AI Doesn't Need More Memory. It Needs Context. Why Enterprise AI Needs More Than Vector Search](https://dev.to/praveen_govi_ai/your-ai-doesnt-need-more-memory-it-needs-contextwhy-enterprise-ai-needs-more-than-vector-search-1i6b) (2026-11-30)
+- [Cybersecurity Tips for Small Businesses](https://dev.to/qnayds_fahmitha_60422091d/cybersecurity-tips-for-small-businesses-4n9g) (2026-11-30)
+- [Stop Claude Code from running rm -rf while you sleep: a 40-line PreToolUse hook](https://dev.to/nathan_falter_a13bee41781/stop-claude-code-from-running-rm-rf-while-you-sleep-a-40-line-pretooluse-hook-2cia) (2026-11-30)
 
 </details>
 
 <details>
 <summary>✍️ Medium - Programming</summary>
 
-- [10 Python CLI Libraries for Typed Commands, Pretty Help, Tab Completion and Shells](https://python.plainenglish.io/10-python-cli-libraries-for-typed-commands-pretty-help-tab-completion-and-shells-edd0ecb99b8f?source=rss------programming-5) (2026-11-29)
-- [Solarized, meet the other alternatives](https://itnext.io/solarized-meet-the-other-alternatives-8c2fc6ee8c62?source=rss------programming-5) (2026-11-29)
-- [The New AI Jobs Booming Behind Inference](https://medium.com/the-ai-brief/the-new-ai-jobs-booming-behind-inference-8614dc3b57af?source=rss------programming-5) (2026-11-29)
-- [Git’s Object Model: What Is Really Inside .git](https://liu-111.medium.com/gits-object-model-what-is-really-inside-git-92525206f122?source=rss------programming-5) (2026-11-29)
-- [Thinking of leaving Docker Desktop? What Kiri keeps, and what it doesn’t](https://medium.com/@i_did_my_own/thinking-of-leaving-docker-desktop-what-kiri-keeps-and-what-it-doesnt-6ec477461f03?source=rss------programming-5) (2026-11-29)
+- [The AI Projects That Helped Me Understand How Artificial Intelligence Really Works](https://python.plainenglish.io/the-ai-projects-that-helped-me-understand-how-artificial-intelligence-really-works-dc37c5dcfc98?source=rss------programming-5) (2026-11-30)
+- [GPT-6.2 Astra vs Claude Fable 5.2: The Price Tag Lies](https://python.plainenglish.io/gpt-6-2-astra-vs-claude-fable-5-2-the-price-tag-lies-d54178579b03?source=rss------programming-5) (2026-11-30)
+- [Rate Limiting Explained With a Jar of Arcade Tokens](https://sahilkhaire.medium.com/rate-limiting-explained-with-a-jar-of-arcade-tokens-3277a4f4307b?source=rss------programming-5) (2026-11-30)
+- [Flutter Under the Hood | Story 78 | Flutter Plugin Architecture Under the Hood: How FlutterPlugin…](https://medium.com/fludev/flutter-under-the-hood-story-78-flutter-plugin-architecture-under-the-hood-how-flutterplugin-37b73ebd4430?source=rss------programming-5) (2026-11-30)
+- [Key Strategies for Production Python: Docker Hardening to Prevent Source Code Exposure](https://bigcodegen.medium.com/key-strategies-for-production-python-docker-hardening-to-prevent-source-code-exposure-29f5489aaad6?source=rss------programming-5) (2026-11-30)
 
 </details>
 
