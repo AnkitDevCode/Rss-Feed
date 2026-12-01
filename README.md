@@ -9,44 +9,44 @@
 <details>
 <summary>💻 Hacker News</summary>
 
-- [Compare AI models side by side in a spreadsheet format](https://gentable.ai/) (2026-11-30)
-- [Artex, go hack yourself: How we got RCE in ARTEX](https://baldur.dk/blog/artex-go-hack-yourself/) (2026-11-30)
-- [US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud](https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud) (2026-11-30)
-- [Georgia Waffle House cuts cooling energy use 40% with new salt-based A/C system](https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html) (2026-11-30)
-- [The TV Mahjong Game: Straight and to the Point](https://nicole.express/2026/girlfriend-mode-activated.html) (2026-11-30)
+- [Squashfs: Fix a lot of AI issues and AI style issues](https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html) (2026-12-01)
+- [Baggins End](https://www.bagginsend.net/) (2026-12-01)
+- [Show HN: A GUI for polishing the text your coding agent writes](https://draftmux.raine.dev/) (2026-12-01)
+- [Goals don't work. Rely on your values](https://adam.ci/train/goals-do-not-work/) (2026-12-01)
+- [Hetzner Inference API](https://www.hetzner.com/ai/inference-api/) (2026-12-01)
 
 </details>
 
 <details>
 <summary>📱 The Verge</summary>
 
-- [The best Cyber Monday Apple deals on watches, iPads, and other gear](https://www.theverge.com/gadgets/1046473/apple-cyber-monday-deals-2026) (2026-11-30)
-- [Star Wars: Starfighter’s first trailer kicks off ‘an entirely new era’](https://www.theverge.com/entertainment/1046815/star-wars-starfighter-trailer-ryan-gosling) (2026-11-30)
-- [We found 50-ish Cyber Monday deals you can snag for $30 or less](https://www.theverge.com/gadgets/1039645/black-friday-best-cheap-tech-deals-under-30-2026) (2026-11-30)
-- [iFixit’s teardown of the revised Switch 2 reveals how easy battery swaps will be for some](https://www.theverge.com/tech/1046647/ifixit-nintendo-switch-2-joy-con-teardown-battery-swap) (2026-11-30)
-- [The best Cyber Monday deals we’ve found so far](https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas) (2026-11-30)
+- [This car really sucks](https://www.theverge.com/transportation/1046365/mcmurtry-speirling-pure-tesla-roadster-fan-car-suction-downforce) (2026-12-01)
+- [Valve cancels indie game showcase amid a deluge of AI slop](https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop) (2026-12-01)
+- [Is this working?](https://www.theverge.com/cs/features/1038425/human-resources-conference-hr) (2026-12-01)
+- [Ikea’s new Bluetooth speaker looks like a curvy sculpture wrapped in shiny chrome](https://www.theverge.com/tech/1046778/ikea-kulturell-bluetooth-speaker-billy-kallax-shelf) (2026-12-01)
+- [Some of the best Sony, LG, and TCL TVs are still over 50 percent off for Cyber Monday](https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026) (2026-12-01)
 
 </details>
 
 <details>
 <summary>🔬 Ars Technica</summary>
 
-- [Google announces expansion of SMS verification to unlock suspended accounts](https://arstechnica.com/google/2026/11/google-announces-expansion-of-sms-verification-to-unlock-suspended-accounts/) (2026-11-30)
-- [Anthropic delays AI model training to address safety, "self improvement" concerns](https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/) (2026-11-30)
-- [F1 in Qatar: You can tell this track was made for motorbikes](https://arstechnica.com/cars/2026/11/f1-in-qatar-you-can-tell-this-track-was-made-for-motorbikes/) (2026-11-30)
-- [OpenAI says Apple is trying to crush its hardware ambitions](https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/) (2026-11-30)
-- [After 15 months with GrapheneOS, I won't go back to stock Android](https://arstechnica.com/gadgets/2026/11/after-15-months-with-grapheneos-i-wont-go-back-to-stock-android/) (2026-11-30)
+- [VMware migration reduces Romanoff Renovations' IT costs by 40 percent](https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/) (2026-11-30)
+- [February's Steam Next Fest is canceled as Valve is swamped by AI slop](https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/) (2026-11-30)
+- [China’s new export rules may block US access to robotics hardware](https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/) (2026-11-30)
+- [Apple launches its first (RED) products in three years](https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/) (2026-11-30)
+- [Amazon takes another shot at productivity software, this time with AI agents](https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/) (2026-11-30)
 
 </details>
 
 <details>
 <summary>🎓 MIT Technology Review</summary>
 
-- [Here’s what you need to know about AI’s potential threat to encryption](https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/) (2026-11-30)
-- [The Download: AI’s prediction revolution and Starlink’s Iran controversy](https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/) (2026-11-30)
-- [Greater Zurich: A frontier lab for physical AI](https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/) (2026-11-30)
-- [AI learns from us. How can we learn from AI?](https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/) (2026-11-30)
-- [The Download: Innovators Under 35 nominations are open, and a bionic window into the mind](https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/) (2026-11-27)
+- [The Download: AI’s impacts on cryptography and medicine](https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/) (2026-12-01)
+- [Securing the enterprise with AI detection and response](https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/) (2026-12-01)
+- [Raising the stakes for enterprise networks with AI modernization](https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/) (2026-12-01)
+- [Anthropic’s bombshell cryptography breakthrough is kind of fine, actually](https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/) (2026-12-01)
+- [AI has helped crack the No. 1 problem in math. What now?](https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/) (2026-11-30)
 
 </details>
 
@@ -64,44 +64,44 @@
 <details>
 <summary>📚 Stack Overflow Blog</summary>
 
+- [How can you trust your code when you didn’t write it?](https://stackoverflow.blog/2026/12/01/trust-your-code-when-you-didn-t-write-it/) (2026-12-01)
 - [Sandboxes, secure inference, and keeping agents from going rogue](https://stackoverflow.blog/2026/11/27/sandboxes-secure-inference-and-rogue-agents/) (2026-11-27)
 - [When AI Writes the Code, What Counts as Evidence?](https://stackoverflow.blog/2026/11/25/when-ai-writes-the-code-what-counts-as-evidence/) (2026-11-25)
 - [Idempotency when you don't control the other end](https://stackoverflow.blog/2026/11/24/idempotency-when-you-don-t-control-the-other-end/) (2026-11-24)
 - [Prompt Injection Fixes Need Regression Tests](https://stackoverflow.blog/2026/11/24/prompt-injection-fixes-need-regression-tests/) (2026-11-24)
-- [A Reboot Is Still a Deployment](https://stackoverflow.blog/2026/11/24/a-reboot-is-still-a-deployment/) (2026-11-24)
 
 </details>
 
 <details>
 <summary>👨‍💻 Dev.to</summary>
 
-- [Which simulators support sand and granular materials for robot learning?](https://dev.to/pranay_argon/which-simulators-support-sand-and-granular-materials-for-robot-learning-3oic) (2026-11-30)
-- [Packing 79,463 CNAME-Cloaked sGTM Domains Into a <5ms Cloudflare Worker Blocklist Checker](https://dev.to/ordesign/packing-79463-cname-cloaked-sgtm-domains-into-a-5ms-cloudflare-worker-blocklist-checker-3p6m) (2026-11-30)
-- [I built Bug to Test to turn browser recordings into Playwright regression tests](https://dev.to/techsfc/i-built-bug-to-test-to-turn-browser-recordings-into-playwright-regression-tests-4026) (2026-11-30)
-- [Build a Prophets & Companions Reader CLI in Tcl 8.6 with tcllib JSON, TLS, a 24h Cache and 9 Languages](https://dev.to/sunnahsource/build-a-prophets-companions-reader-cli-in-tcl-86-with-tcllib-json-tls-a-24h-cache-and-9-1cda) (2026-11-30)
-- [The Secure Code Review Challenge — Solution #10: Ticketee (Every ID Needs Its Own Check)](https://dev.to/mohamed_aboelkheir/the-secure-code-review-challenge-solution-10-ticketee-every-id-needs-its-own-check-4ca7) (2026-11-30)
+- [AI Prompt Builders: How to Write Better Prompts and Get More Useful AI Responses](https://dev.to/noahwilliam12w3/ai-prompt-builders-how-to-write-better-prompts-and-get-more-useful-ai-responses-fhc) (2026-12-01)
+- [Kiến trúc AIDR: Giải bài toán quan sát runtime khi AI Agent trực tiếp điều khiển hệ điều hành](https://dev.to/tintucai/kien-truc-aidr-giai-bai-toan-quan-sat-runtime-khi-ai-agent-truc-tiep-dieu-khien-he-dieu-hanh-4c0l) (2026-12-01)
+- [Employee Onboarding Services for Engineering Teams | From Day One to the First PR](https://dev.to/gurukiran_mg_a8590f45e579/employee-onboarding-services-for-engineering-teams-from-day-one-to-the-first-pr-4obk) (2026-12-01)
+- [resilience4cata 1.1.1: what the first weeks of 1.0 fixed](https://dev.to/fabiangftech/resilience4cata-111-what-the-first-weeks-of-10-fixed-5gni) (2026-12-01)
+- [Best Time to Launch an App: Plan Around Release Delays](https://dev.to/extensionbooster/best-time-to-launch-an-app-plan-around-release-delays-ine) (2026-12-01)
 
 </details>
 
 <details>
 <summary>✍️ Medium - Programming</summary>
 
-- [FastAPI Deployment Guide (2026): SQLite, VPS vs Render — What Actually Works](https://medium.com/@anam_ahmed/fastapi-deployment-guide-2026-sqlite-vps-vs-render-what-actually-works-12be53e06c68?source=rss------programming-5) (2026-11-30)
-- [AI Is Changing How We Write Code, But Developers Still Need to Think](https://sumeetpanchal-21.medium.com/ai-is-changing-how-we-write-code-but-developers-still-need-to-think-066693a7ec68?source=rss------programming-5) (2026-11-30)
-- [Microsoft Had 11,000 Messages About Its Outage. What It Needed Was a Shared Source of Truth.](https://medium.com/@elias.codeforge/microsoft-365-outage-incident-response-916da637101b?source=rss------programming-5) (2026-11-30)
-- [44 Hard SQL Interview Problems: 7 Patterns Every Data Engineer Should Master](https://medium.com/@sabyasachisome.de/44-hard-sql-interview-problems-7-patterns-every-data-engineer-should-master-386bd657ac0f?source=rss------programming-5) (2026-11-30)
-- [[1998] A hacker zine explained this bug on Christmas Day. It just hit software for 2 billion people](https://medium.com/@asish_kumar/1998-a-hacker-zine-explained-this-bug-on-christmas-day-it-just-hit-software-for-2-billion-people-fdde9e553ceb?source=rss------programming-5) (2026-11-30)
+- [curl: The Request You Think You Are Sending](https://liu-111.medium.com/curl-the-request-you-think-you-are-sending-b6c49bd98ef8?source=rss------programming-5) (2026-12-01)
+- [Agents do not need to be smarter, they need to share memory](https://ilyanevolin.medium.com/agents-do-not-need-to-be-smarter-they-need-to-share-memory-4090640c7195?source=rss------programming-5) (2026-12-01)
+- [Why Most Machine Learning Models Fail Before Training Even Begins](https://medium.com/data-science-collective/why-most-machine-learning-models-fail-before-training-even-begins-d781ac06b87d?source=rss------programming-5) (2026-12-01)
+- [Building the Same Backend in Rust, Go, and Python: What Changes?](https://medium.com/@thyzmile24/building-the-same-backend-in-rust-go-and-python-what-changes-a15e8b13c28a?source=rss------programming-5) (2026-12-01)
+- [What Changed for .NET Developers in 2026: 7 Shifts to Understand Before 2027](https://medium.com/@bharat.chandera/what-changed-for-net-developers-in-2026-7-shifts-to-understand-before-2027-c3cc813817b0?source=rss------programming-5) (2026-12-01)
 
 </details>
 
 <details>
 <summary>☁️ AWS News</summary>
 
+- [AWS builds new paths from idea to app for developers](https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/) (2026-12-01)
 - [AWS Weekly Roundup: Local Zone in Bogotá, 30-minute Lambda timeout, and more (November 24, 2026)](https://aws.amazon.com/blogs/aws/aws-weekly-roundup-local-zone-in-bogota-30-minute-lambda-timeout-and-more-november-24-2026/) (2026-11-24)
 - [AWS Lambda now supports GPU instances for Event Functions on Lambda Managed Instances](https://aws.amazon.com/blogs/aws/aws-lambda-now-supports-gpu-instances-for-event-functions-on-lambda-managed-instances/) (2026-11-18)
 - [Four Continents, Four New AWS Heroes: Closing Out 2026](https://aws.amazon.com/blogs/aws/four-continents-four-new-aws-heroes-closing-out-2026/) (2026-11-17)
 - [AWS Weekly Roundup: AWS Nitro Sandboxes, AWS Emulator, and more (November 16, 2026)](https://aws.amazon.com/blogs/aws/aws-weekly-roundup-aws-nitro-sandboxes-aws-emulator-and-more-november-16-2026/) (2026-11-16)
-- [Test your applications against AWS locally with AWS Emulator](https://aws.amazon.com/blogs/aws/test-your-applications-against-aws-locally-with-aws-emulator/) (2026-11-11)
 
 </details>
 
@@ -119,11 +119,11 @@
 <details>
 <summary>🎮 NVIDIA Blog</summary>
 
-- [Come for the Games, Stay for the Community With GeForce NOW](https://blogs.nvidia.com/blog/geforce-now-thursday-community-war-thunder-reward/) (2026-11-26)
-- [Merry Making: Play, Build and Create With NVIDIA Technologies This Holiday Season](https://blogs.nvidia.com/blog/nvidia-technologies-holidays-2026/) (2026-11-23)
-- [NVIDIA and Microsoft Expand Accelerated Computing From Azure to Windows PCs](https://blogs.nvidia.com/blog/microsoft-ignite-accelerated-computing-azure-windows-pcs/) (2026-11-19)
-- [Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents](https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/) (2026-11-19)
-- [Season’s Streamings and Savings: Black Friday Deals Come to GeForce NOW](https://blogs.nvidia.com/blog/geforce-now-thursday-black-friday-2026/) (2026-11-19)
+- [NVIDIA Advances Wireless Networks as Platforms for Physical AI](https://blogs.nvidia.com/blog/wireless-networks-physical-ai/) (2026-12-01)
+- [NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit](https://blogs.nvidia.com/blog/geonemo-open-toolkit/) (2026-12-01)
+- [NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources](https://blogs.nvidia.com/blog/genesis-mission-fusion-research/) (2026-12-01)
+- [Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research](https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/) (2026-12-01)
+- [From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies](https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/) (2026-12-01)
 
 </details>
 
@@ -174,11 +174,11 @@
 <details>
 <summary>🟩 Node.js Blog</summary>
 
+- [Node.js 24.23.0 (LTS)](https://nodejs.org/en/blog/release/v24.23.0) (2026-11-30)
+- [Node.js 26.14.0 (LTS)](https://nodejs.org/en/blog/release/v26.14.0) (2026-11-30)
 - [Node.js 27.0.0-alpha.0.2.0 (Alpha)](https://nodejs.org/en/blog/release/v27.0.0-alpha.0.2.0) (2026-11-26)
 - [Node.js 27.0.0-alpha.0.1.1 (Alpha)](https://nodejs.org/en/blog/release/v27.0.0-alpha.0.1.1) (2026-11-17)
 - [Node.js 27.0.0-alpha.0.1.0 (Alpha)](https://nodejs.org/en/blog/release/v27.0.0-alpha.0.1.0) (2026-11-12)
-- [Node.js 26.13.1 (LTS)](https://nodejs.org/en/blog/release/v26.13.1) (2026-11-11)
-- [Node.js 24.22.3 (LTS)](https://nodejs.org/en/blog/release/v24.22.3) (2026-11-11)
 
 </details>
 
@@ -306,11 +306,11 @@
 <details>
 <summary>💎 JetBrains Blog</summary>
 
+- [Control Agents in JetBrains IDEs Right From Your Phone](https://blog.jetbrains.com/air/2026/12/air-mobile-app/) (2026-12-01)
 - [Kodee’s Kotlin Roundup: Build Your Next App With One Prompt, a New Coroutines Course, and Kotlin on LinkedIn](https://blog.jetbrains.com/kotlin/2026/11/kodee-s-kotlin-roundup-build-your-next-app-with-one-prompt-a-new-coroutines-course-and-kotlin-on-linkedin/) (2026-11-30)
 - [Getting Started With Air in RustRover](https://blog.jetbrains.com/rust/2026/11/30/air-in-rustrover/) (2026-11-30)
-- [Getting Started With QNX® Projects in CLion](https://blog.jetbrains.com/clion/2026/11/getting-started-with-qnx/) (2026-11-30)
+- [Getting Started With QNX Projects in CLion](https://blog.jetbrains.com/clion/2026/11/getting-started-with-qnx/) (2026-11-30)
 - [Sunsetting the R plugin](https://blog.jetbrains.com/platform/2026/11/sunsetting-the-r-plugin/) (2026-11-30)
-- [JetBrains Subscription Prices Will Increase on February 1, 2027](https://blog.jetbrains.com/blog/2026/11/30/jetbrains-subscription-prices-will-increase-on-february-1-2027/) (2026-11-30)
 
 </details>
 
@@ -350,22 +350,22 @@
 <details>
 <summary>▲ Vercel Blog</summary>
 
-- [Vercel CI now supports public GitHub repositories](https://vercel.com/changelog/vercel-ci-now-supports-public-github-repositories) (2026-11-30)
+- [Bring your own backend for Vercel Board](https://vercel.com/changelog/bring-your-own-backend-for-vercel-board) (2026-11-30)
 - [Agents can now investigate and manage Vercel Firewall from the CLI](https://vercel.com/changelog/agents-can-now-investigate-and-manage-vercel-firewall-from-the-cli) (2026-11-30)
-- [Standard builds for existing Pro teams have moved to usage-based billing](https://vercel.com/changelog/standard-builds-for-existing-pro-teams-have-moved-to-usage-based-billing) (2026-11-25)
-- [How Cozey turns its operators into software builders on Vercel](https://vercel.com/blog/how-cozey-turns-its-operators-into-software-builders-on-vercel) (2026-11-25)
-- [Workflow is 10x faster, again](https://vercel.com/changelog/workflows-speculative-execution) (2026-11-25)
+- [Stream a Vercel Sandbox desktop to your browser](https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser) (2026-11-30)
+- [Vercel Connect adds a managed AWS connector](https://vercel.com/changelog/vercel-connect-adds-a-managed-aws-connector) (2026-11-30)
+- [Vercel Sandbox adds session lifecycle webhooks](https://vercel.com/changelog/vercel-sandbox-adds-session-lifecycle-webhooks) (2026-11-30)
 
 </details>
 
 <details>
 <summary>🔶 Cloudflare Blog</summary>
 
+- [Post-quantum cryptography is still safe](https://blog.cloudflare.com/pq-is-still-safe/) (2026-12-01)
 - [Introducing Search for Agents](https://blog.cloudflare.com/search-for-agents/) (2026-11-25)
 - [Probing DNS at Cloudflare](https://blog.cloudflare.com/probing-dns-at-cloudflare/) (2026-11-23)
 - [How Cloudflare WAF protects against ruby2shell (CVE-2026-132825)](https://blog.cloudflare.com/ruby2shell-waf-protection/) (2026-11-20)
 - [How Cloudflare WAF helps protect against phpAfterShell and other critical PHP flaws](https://blog.cloudflare.com/phpaftershell-waf-protection/) (2026-11-20)
-- [nginx2root: Five new nginx vulnerabilities, and how Cloudflare protects origins from the worst of them](https://blog.cloudflare.com/nginx2root/) (2026-11-20)
 
 </details>
 
@@ -503,21 +503,21 @@ https://www.twilio.com/en-us/blog/insights/compliance/opt-in-opt-out-text-messag
 <summary>⚡ Zapier Blog</summary>
 
 - [Superhuman Docs (formerly Coda) vs. Notion: Which is best? [2026]](https://zapier.com/blog/coda-vs-notion) (2027-11-10)
-- [What happens when every engineer on the team runs their own software factory](https://zapier.com/blog/software-factory-every-engineer) (2026-11-30)
-- [How Panoramic Properties caught a missing field in its leasing workflow](https://zapier.com/blog/panoramic-properties-next-gen-zaps) (2026-11-25)
-- [Pipedream Workflows is shutting down: How to export workflows and move to Zapier](https://zapier.com/blog/pipedream-workflows) (2026-11-25)
-- [The best document management software in 2027](https://zapier.com/blog/best-document-management-software) (2026-11-25)
+- [What are webhooks?](https://zapier.com/blog/what-are-webhooks) (2026-12-01)
+- [Zapier Copilot: Build Zaps with AI](https://zapier.com/blog/zapier-copilot-guide) (2026-12-01)
+- [Zapier AI: Build workflows with your AI agent, and run them on Zapier](https://zapier.com/blog/zapier-ai-guide) (2026-12-01)
+- [AI by Zapier: Add agentic AI steps to your workflows](https://zapier.com/blog/ai-by-zapier-guide) (2026-12-01)
 
 </details>
 
 <details>
 <summary>🧡 HubSpot Developer</summary>
 
+- [HubSpot's CRM is Going Headless: Now Choose Your Own Adventure](https://developers.hubspot.com/blog/hubspots-crm-is-going-headless-now-choose-your-own-adventure) (2026-12-01)
 - [Connect HubSpot's MCP Server With Any AI Tool Securely](https://developers.hubspot.com/blog/connect-hubspots-mcp-server-with-any-ai-tool-securely) (2026-11-12)
 - [BUILD MODE SF & LA: Building with AI shouldn’t mean building alone](https://developers.hubspot.com/blog/build-mode-sf-la-building-with-ai-shouldnt-mean-building-alone) (2026-10-29)
 - [Building the Builder Bar: Challenging Attendees, Built on HubSpot](https://developers.hubspot.com/blog/building-the-builder-bar) (2026-10-26)
 - [Build with Confidence: App Governance, Access, and Accountability at HubSpot](https://developers.hubspot.com/blog/build-with-confidence-app-governance) (2026-09-15)
-- [Using dry run to change workflows safely with Agent CLI](https://developers.hubspot.com/blog/using-dry-run-to-change-workflows-safely-with-agent-cli) (2026-09-11)
 
 </details>
 
@@ -557,55 +557,55 @@ https://www.twilio.com/en-us/blog/insights/compliance/opt-in-opt-out-text-messag
 <details>
 <summary>🔥 PyTorch Blog</summary>
 
+- [TLX.ops: Bridging Kernel Research and Real-World Performance](https://pytorch.org/blog/tlx-ops-bridging-kernel-research-and-real-world-performance/) (2026-12-01)
 - [Explore the PyTorch Day China 2026 Schedule](https://pytorch.org/blog/explore-the-pytorch-day-china-2026-schedule/) (2026-11-26)
 - [vLLM Singapore Meetup: Faster Prefill, Agent-Written Kernels and the Road to Vera Rubin](https://pytorch.org/blog/vllm-singapore-meetup-faster-prefill-agent-written-kernels-and-the-road-to-vera-rubin/) (2026-11-25)
 - [ExecuTorch-TensorRT: PyTorch Robot Policies at NVIDIA TensorRT Speed](https://pytorch.org/blog/executorch-tensorrt-pytorch-robot-policies-at-nvidia-tensorrt-speed/) (2026-11-24)
 - [Celebrating the 2026 PyTorch Foundation Contributor Award Winners and Nominees](https://pytorch.org/blog/2026-pytorch-foundation-contributor-awards/) (2026-11-16)
-- [PyTorch Foundation Ambassador Community Highlights November 2026](https://pytorch.org/blog/pytorch-ambassador-community-highlights-november-2026/) (2026-11-16)
 
 </details>
 
 <details>
 <summary>🤗 Hugging Face</summary>
 
+- [State of Open Source on Hugging Face: Fall 2026](https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026) (2026-11-30)
 - [Introducing Olmicro: Small, efficient hybrid models built in the open](https://huggingface.co/blog/allenai/olmicro) (2026-11-30)
 - [Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion](https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models) (2026-11-30)
 - [AutoFA: Towards Targeted AI Improvement](https://huggingface.co/blog/nvidia/autofa) (2026-11-30)
 - [Edge AI in wonderland](https://huggingface.co/blog/Arm/edge-ai-in-wonderland) (2026-11-30)
-- [Taking Trainium3 to the Track: Generating Videos with LTX-2.5](https://huggingface.co/blog/video-trainium3) (2026-11-27)
 
 </details>
 
 <details>
 <summary>📊 Towards Data Science</summary>
 
+- [A/B Testing Explained: Three Methods, One 0.82-Point Retention Drop](https://towardsdatascience.com/ab-testing-explained-three-methods-one-082-point-retention-drop/) (2026-12-01)
+- [Superposition vs. Clean Neurons Tested in a 40-Neuron Toy Model](https://towardsdatascience.com/superposition-vs-clean-neurons-tested-in-a-40-neuron-toy-model/) (2026-11-30)
 - [Why a Weekday Average Beat SARIMAX on Buckethead’s Wikipedia Traffic](https://towardsdatascience.com/why-a-weekday-average-beat-sarimax-on-bucketheads-wikipedia-traffic/) (2026-11-30)
 - [GPT-6.2 Sol vs. Gemini 4 Neon for Coding in Codex and Antigravity](https://towardsdatascience.com/gpt-62-sol-vs-gemini-4-neon-for-coding-in-codex-and-antigravity/) (2026-11-30)
 - [How to Test LLM State Tracking With a StateBench-Style Deployment Log](https://towardsdatascience.com/how-to-test-llm-state-tracking-with-a-statebench-style-deployment-log/) (2026-11-28)
-- [Speculative Decoding Makes Tool Calls Faster. Agents Need a Cache.](https://towardsdatascience.com/speculative-decoding-makes-tool-calls-faster-agents-need-a-cache/) (2026-11-27)
-- [Code Mode vs. Tool Calling Benchmarks Find a 16-Tool Crossover](https://towardsdatascience.com/code-mode-vs-tool-calling-benchmarks-find-a-16-tool-crossover/) (2026-11-27)
 
 </details>
 
 <details>
 <summary>📈 Analytics Vidhya</summary>
 
+- [Top 10 Open-Weight LLM Architectures of 2026](https://www.analyticsvidhya.com/blog/2026/12/open-weight-llm-architectures/) (2026-12-01)
 - [Top 10 GitHub Repositories Trending in November 2026 ](https://www.analyticsvidhya.com/blog/2026/11/top-github-repositories-november-2026/) (2026-11-30)
 - [Building Self-Correcting AI Agents with Opik](https://www.analyticsvidhya.com/blog/2026/11/self-correcting-ai-agents-opik/) (2026-11-27)
 - [World Models: Why Yann LeCun Believes LLMs Are a Dead End](https://www.analyticsvidhya.com/blog/2026/11/world-models-llm-limitations/) (2026-11-26)
 - [Soup: Fine-Tune a Small LLM with One YAML File](https://www.analyticsvidhya.com/blog/2026/11/fine-tune-small-llm-locally-with-soup/) (2026-11-24)
-- [Positional Embeddings Explained: How LLMs Understand Word Order](https://www.analyticsvidhya.com/blog/2026/11/positional-embeddings-explained-llm-word-order/) (2026-11-22)
 
 </details>
 
 <details>
-<summary>🎯 Machine Learning Mastery</summary>
+<summary>💎 KDnuggets</summary>
 
-- [Building an MCP Client in Python from Scratch](https://machinelearningmastery.com/building-an-mcp-client-in-python-from-scratch/) (2026-11-30)
-- [Long-Context Inference](https://machinelearningmastery.com/long-context-inference/) (2026-11-28)
-- [Building a Multi-Agent Verification Loop in Python with Small Open Models](https://machinelearningmastery.com/building-a-multi-agent-verification-loop-in-python-with-small-open-models/) (2026-11-27)
-- [Prefix Caching and Prompt Reuse](https://machinelearningmastery.com/prefix-caching-and-prompt-reuse/) (2026-11-26)
-- [Running 1-Bit LLMs Locally: A Practical Guide to BitNet Inference](https://machinelearningmastery.com/running-1-bit-llms-locally-a-practical-guide-to-bitnet-inference/) (2026-11-26)
+- [7 Best Rust Packages for Building AI Agents in 2026](https://www.kdnuggets.com/7-best-rust-packages-for-building-ai-agents-in-2026) (2026-12-01)
+- [The Roadmap to Becoming a Data Scientist in 2026 (The Role Has Changed)](https://www.kdnuggets.com/the-roadmap-to-becoming-a-data-scientist-in-2026-the-role-has-changed) (2026-11-30)
+- [5 Useful Python Scripts for Building Your First AI Agent](https://www.kdnuggets.com/5-useful-python-scripts-for-building-your-first-ai-agent) (2026-11-30)
+- [Blending Unsupervised Clustering Tasks with Scikit-LLM](https://www.kdnuggets.com/blending-unsupervised-clustering-tasks-with-scikit-llm) (2026-11-27)
+- [10 GitHub Repositories to Master AI Decision Models](https://www.kdnuggets.com/10-github-repositories-to-master-ai-decision-models) (2026-11-27)
 
 </details>
 
