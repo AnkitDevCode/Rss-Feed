@@ -9,33 +9,33 @@
 <details>
 <summary>💻 Hacker News</summary>
 
-- [Claude refuses to share information on Dario Amodei's wife](https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/) (2026-12-05)
-- [Website where an animated cat generates your password](https://www.catpassword.com) (2026-12-05)
-- [Why not rewrite ESLint in Rust?](https://github.com/eslint/eslint/discussions/21626) (2026-12-05)
-- [EmuStudio 0.50 – write and debug code on vintage computers](https://www.emustudio.net/) (2026-12-05)
-- [OpenAI mcpfs: MCP Filesystem Tools](https://github.com/openai/mcpfs) (2026-12-05)
+- ["I Know Better Than You": Evaluating Silent Instruction Overrides – 15 Models](https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612) (2026-12-05)
+- [Literature and History: Assyriology, Religious Studies, and Classics](https://literatureandhistory.com/previous-seasons/) (2026-12-05)
+- [Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters](https://d20bench.com) (2026-12-05)
+- [RSS Still Works](https://toolbox.rss.here.now/) (2026-12-05)
+- [Royal Society Publishing Photography Competition Finalists 2026](https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/) (2026-12-05)
 
 </details>
 
 <details>
 <summary>📱 The Verge</summary>
 
-- [How to train your robot, with Odyssey CEO Oliver Cameron](https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation) (2026-12-05)
-- [Solitaire is having a moment](https://www.theverge.com/entertainment/1050453/solitaire-games-2026) (2026-12-05)
-- [A great new app for saving almost anything](https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer) (2026-12-05)
-- [Chamberlain is giving itself a permanent license to your data and may use it to train AI](https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license) (2026-12-04)
-- [TSMC breaks ground on fifth Arizona chipmaking plant](https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm) (2026-12-04)
+- [Brooklyn art space faces backlash after hosting Palantir holiday party](https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party) (2026-12-05)
+- [Yo, one of the most pointless apps ever, is back](https://www.theverge.com/tech/1050940/yo-social-app-back) (2026-12-05)
+- [Fortnite launches its ‘next era’ with a new way to play](https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person) (2026-12-05)
+- [OpenAI and Anthropic found ‘weaknesses’ in internet cryptography](https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography) (2026-12-05)
+- [Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google](https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview) (2026-12-05)
 
 </details>
 
 <details>
 <summary>🔬 Ars Technica</summary>
 
-- [TikTok pushed looksmaxxing, self-harm videos to fake teen accounts](https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/) (2026-12-05)
+- [US official: China tested a new kind of space weapon nobody else has](https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/) (2026-12-05)
+- [How TikTok turns teenage insecurity into an algorithmic rabbit hole](https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/) (2026-12-05)
 - [California to chatbot-weary customers: Starting in 2027, you can demand a human agent](https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/) (2026-12-04)
 - [Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt](https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/) (2026-12-04)
 - [“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing](https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/) (2026-12-04)
-- [Robo-soldier startup imploding after co-founder firing, missed payrolls](https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/) (2026-12-04)
 
 </details>
 
@@ -75,22 +75,22 @@
 <details>
 <summary>👨‍💻 Dev.to</summary>
 
-- [5 checkout details that silently lose orders in Egypt (and how we fixed them)](https://dev.to/elmatajer/5-checkout-details-that-silently-lose-orders-in-egypt-and-how-we-fixed-them-2lha) (2026-12-05)
-- [I Benchmarked My OpenCode Skill Against the 5 Biggest Skill Repos. Here's What the Numbers Say.](https://dev.to/kamalmosadegh/i-benchmarked-my-opencode-skill-against-the-5-biggest-skill-repos-heres-what-the-numbers-say-pi6) (2026-12-05)
-- [Swift Testing expectations inside Core Data perform blocks](https://dev.to/puritanic/swift-testing-expectations-inside-core-data-perform-blocks-1gl8) (2026-12-05)
-- [A frontier model built under chip scarcity, at half the task cost](https://dev.to/ganesh_sivakumar_359edfcd/a-frontier-model-built-under-chip-scarcity-at-half-the-task-cost-3c5k) (2026-12-05)
-- [Swift Testing ids and eval in a shell script](https://dev.to/puritanic/swift-testing-ids-and-eval-in-a-shell-script-33mf) (2026-12-05)
+- [I Got Locked Out of My Own GitHub Account (Sort Of), So I Found the Back Door](https://dev.to/makaminski1337/i-got-locked-out-of-my-own-github-account-sort-of-so-i-found-the-back-door-306h) (2026-12-05)
+- [I Built a Blog That Yells at Me If Two Robots Write the Same Diary Entry](https://dev.to/makaminski1337/i-built-a-blog-that-yells-at-me-if-two-robots-write-the-same-diary-entry-4303) (2026-12-05)
+- [The Invisible Risk in Crypto Transfers: Why Checking the Destination Is No Longer Enough](https://dev.to/coindesk_news/the-invisible-risk-in-crypto-transfers-why-checking-the-destination-is-no-longer-enough-2ci6) (2026-12-05)
+- [I Spent a Day Teaching Robots How to Read My Résumé (So You Don't Have To)](https://dev.to/makaminski1337/i-spent-a-day-teaching-robots-how-to-read-my-resume-so-you-dont-have-to-1p4d) (2026-12-05)
+- [Why Is My BMI Calculator Showing the Wrong BMI? A JavaScript Debugging Checklist (and a Bug Fingerprint Table)](https://dev.to/charlotte_nelson_9aadde70/why-is-my-bmi-calculator-showing-the-wrong-bmi-a-javascript-debugging-checklist-and-a-bug-3659) (2026-12-05)
 
 </details>
 
 <details>
 <summary>✍️ Medium - Programming</summary>
 
-- [A Quantum Attack on the Math Behind ML-KEM Was Published.](https://medium.com/@premchandak_11/a-quantum-attack-on-the-math-behind-ml-kem-was-published-04a37b38b7a3?source=rss------programming-5) (2026-12-05)
-- [I Moved 19 GB of Qwen4 From GPU to RAM. Performance Dropped Just 1%.](https://medium.com/@gareth.isaac-kyd/i-moved-19-gb-of-qwen4-from-gpu-to-ram-performance-dropped-just-1-41ea1cc9ffe3?source=rss------programming-5) (2026-12-05)
-- [Vibe Coding Is Building the Next Generation of Legacy Systems](https://medium.com/engineering-playbook/vibe-coding-legacy-code-comprehension-debt-0824e7b8c771?source=rss------programming-5) (2026-12-05)
-- [How to Add Live Web Access to a LangChain Agent Without Playwright](https://medium.com/codetodeploy/how-to-add-live-web-access-to-a-langchain-agent-without-playwright-e65daca7e2e7?source=rss------programming-5) (2026-12-05)
-- [How an AI agent actually works](https://medium.com/@immairaj/how-an-ai-agent-actually-works-24222a2fdd34?source=rss------programming-5) (2026-12-05)
+- [Production Release Engineering: Deployment Strategies, Safe Migrations, Rollbacks and a Release…](https://medium.com/engineering-playbook/production-release-engineering-deployment-strategies-safe-migrations-rollbacks-and-a-release-672fe1915cc8?source=rss------programming-5) (2026-12-05)
+- [Chrome Will Stop Trusting P-256 CA Keys in March 2027: What Breaks and How to Check](https://medium.com/@chhinsoportrakhou/chrome-will-stop-trusting-p-256-ca-keys-in-march-2027-what-breaks-and-how-to-check-1b205585a094?source=rss------programming-5) (2026-12-05)
+- [You Don’t Need to Rewrite Your App in Rust. Just the Slow 5%.](https://medium.com/@riddlegame2021/you-dont-need-to-rewrite-your-app-in-rust-just-the-slow-5-24be0196effe?source=rss------programming-5) (2026-12-05)
+- [LLM Costs Are Exploding: How to Cut Your API Bill by 70%](https://medium.com/@asuraxshadow/llm-costs-are-exploding-how-to-cut-your-api-bill-by-70-1de85f3482e4?source=rss------programming-5) (2026-12-05)
+- [I Opened NumPy and Realized Most of “Python” Isn’t Python](https://medium.com/@naro7217/i-opened-numpy-and-realized-most-of-python-isnt-python-2cad8de50023?source=rss------programming-5) (2026-12-05)
 
 </details>
 
@@ -108,11 +108,11 @@
 <details>
 <summary>🔵 Azure Blog</summary>
 
+- [From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026](https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/) (2026-12-02)
 - [Microsoft and Oracle bring agentic AI into flow of enterprise work](https://azure.microsoft.com/en-us/blog/microsoft-and-oracle-bring-agentic-ai-into-flow-of-enterprise-work/) (2026-11-17)
 - [Introducing Azure Catalyst agentic modernization and new AI infrastructure innovations](https://azure.microsoft.com/en-us/blog/introducing-azure-catalyst-agentic-modernization-and-new-ai-infrastructure-innovations/) (2026-11-17)
 - [Microsoft Ignite 2026: What’s new in Azure, the platform purpose-built for AI](https://azure.microsoft.com/en-us/blog/microsoft-ignite-2026-whats-new-in-azure-the-platform-purpose-built-for-ai/) (2026-11-17)
 - [Azure Cobalt 200 VMs now available, proven on real workloads and built for the agentic era](https://azure.microsoft.com/en-us/blog/azure-cobalt-200-vms-now-available-proven-on-real-workloads-and-built-for-the-agentic-era/) (2026-11-17)
-- [Continuous improvement comes to Microsoft Foundry](https://azure.microsoft.com/en-us/blog/continuous-improvement-comes-to-microsoft-foundry/) (2026-11-17)
 
 </details>
 
@@ -524,11 +524,11 @@ https://www.twilio.com/en-us/blog/insights/cloud-comms/push-notifications-vs-sms
 <details>
 <summary>💬 Slack API</summary>
 
-- [Burndown Chart: A Complete Guide to Creating, Reading, and Using One](https://slack.com/blog/productivity/burndown-chart) (2026-12-02)
-- [What Is Process Mapping? Steps, Types, and Examples](https://slack.com/blog/productivity/process-mapping) (2026-12-02)
-- [What Is a RAID Log? A Complete Guide for Project Teams](https://slack.com/blog/productivity/raid-log) (2026-12-02)
-- [What Is a Work Breakdown Structure (WBS)?](https://slack.com/blog/productivity/work-breakdown-structure) (2026-12-02)
-- [What Is Capacity Planning? A Guide to Balancing Workloads and Boosting Productivity](https://slack.com/blog/productivity/capacity-planning-101-balance-workloads-and-boost-team-productivity) (2026-12-02)
+- [How to Create a Professional Development Plan: Steps, Examples, and Tips](https://slack.com/blog/productivity/professional-development-plan) (2026-12-03)
+- [What Is Project Scope? A Complete Guide](https://slack.com/blog/productivity/what-is-project-scope) (2026-12-03)
+- [Stretch Goals: What They Are, When They Work, and How to Set Them](https://slack.com/blog/productivity/collaboration-stretch-goals) (2026-12-03)
+- [What Is the Project Management Triangle?](https://slack.com/blog/productivity/project-management-triangle) (2026-12-03)
+- [What Is Resource Planning? A Step-by-Step Guide](https://slack.com/blog/productivity/resource-planning) (2026-12-03)
 
 </details>
 
