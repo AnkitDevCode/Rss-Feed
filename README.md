@@ -9,33 +9,33 @@
 <details>
 <summary>💻 Hacker News</summary>
 
-- [How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519](https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys) (2026-12-04)
-- [Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls](https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645) (2026-12-04)
-- [Post-Quantum GitHub SSH](https://bauer.codes/post/2026/12/post-quantum-github-ssh/) (2026-12-04)
-- [I just heard from a reliable source that ECC P-256 was broken](https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html) (2026-12-04)
-- [Show HN: AI tools that run in browser via WebGPU with no uploads](https://offlaneai.com/) (2026-12-04)
+- [Claude refuses to share information on Dario Amodei's wife](https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/) (2026-12-05)
+- [Website where an animated cat generates your password](https://www.catpassword.com) (2026-12-05)
+- [Why not rewrite ESLint in Rust?](https://github.com/eslint/eslint/discussions/21626) (2026-12-05)
+- [EmuStudio 0.50 – write and debug code on vintage computers](https://www.emustudio.net/) (2026-12-05)
+- [OpenAI mcpfs: MCP Filesystem Tools](https://github.com/openai/mcpfs) (2026-12-05)
 
 </details>
 
 <details>
 <summary>📱 The Verge</summary>
 
+- [How to train your robot, with Odyssey CEO Oliver Cameron](https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation) (2026-12-05)
+- [Solitaire is having a moment](https://www.theverge.com/entertainment/1050453/solitaire-games-2026) (2026-12-05)
+- [A great new app for saving almost anything](https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer) (2026-12-05)
 - [Chamberlain is giving itself a permanent license to your data and may use it to train AI](https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license) (2026-12-04)
 - [TSMC breaks ground on fifth Arizona chipmaking plant](https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm) (2026-12-04)
-- [Drugs aren’t good for everyone](https://www.theverge.com/tldr/1050779/dare-for-adults) (2026-12-04)
-- [Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook](https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook) (2026-12-04)
-- [The Verge’s 2026 holiday gift guide](https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026) (2026-12-04)
 
 </details>
 
 <details>
 <summary>🔬 Ars Technica</summary>
 
+- [TikTok pushed looksmaxxing, self-harm videos to fake teen accounts](https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/) (2026-12-05)
 - [California to chatbot-weary customers: Starting in 2027, you can demand a human agent](https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/) (2026-12-04)
 - [Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt](https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/) (2026-12-04)
 - [“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing](https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/) (2026-12-04)
 - [Robo-soldier startup imploding after co-founder firing, missed payrolls](https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/) (2026-12-04)
-- [Chrome will stop trusting popular HTTPS certificates in March](https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/) (2026-12-04)
 
 </details>
 
@@ -75,22 +75,22 @@
 <details>
 <summary>👨‍💻 Dev.to</summary>
 
-- [CNC Firewood Rack, Kindling Caddy, Porch Bench & 7ga/11ga Steel Hearth Racks & 2x4 Brackets — 6 Free R12 DXFs](https://dev.to/cutpathcad/cnc-firewood-rack-kindling-caddy-porch-bench-7ga11ga-steel-hearth-racks-2x4-brackets-6-5i9) (2026-12-05)
-- [Human in the Loop Breaks at the Fiftieth Approval](https://dev.to/steve-o/human-in-the-loop-breaks-at-the-fiftieth-approval-2i71) (2026-12-05)
-- [Hemant Rohera on lamination thickness: why eddy-current loss in a motor core rises with thickness squared and frequency squared](https://dev.to/hemantrohera/hemant-rohera-on-lamination-thickness-why-eddy-current-loss-in-a-motor-core-rises-with-thickness-1ecg) (2026-12-05)
-- [Your library mod updated. What broke? Diff two mod jars and find every addon call site that hits it](https://dev.to/mohammadmd1383/your-library-mod-updated-what-broke-diff-two-mod-jars-and-find-every-addon-call-site-that-hits-it-eo8) (2026-12-05)
-- [Read the Android manifest before you open a proxy](https://dev.to/rockyyy/read-the-android-manifest-before-you-open-a-proxy-1j89) (2026-12-05)
+- [5 checkout details that silently lose orders in Egypt (and how we fixed them)](https://dev.to/elmatajer/5-checkout-details-that-silently-lose-orders-in-egypt-and-how-we-fixed-them-2lha) (2026-12-05)
+- [I Benchmarked My OpenCode Skill Against the 5 Biggest Skill Repos. Here's What the Numbers Say.](https://dev.to/kamalmosadegh/i-benchmarked-my-opencode-skill-against-the-5-biggest-skill-repos-heres-what-the-numbers-say-pi6) (2026-12-05)
+- [Swift Testing expectations inside Core Data perform blocks](https://dev.to/puritanic/swift-testing-expectations-inside-core-data-perform-blocks-1gl8) (2026-12-05)
+- [A frontier model built under chip scarcity, at half the task cost](https://dev.to/ganesh_sivakumar_359edfcd/a-frontier-model-built-under-chip-scarcity-at-half-the-task-cost-3c5k) (2026-12-05)
+- [Swift Testing ids and eval in a shell script](https://dev.to/puritanic/swift-testing-ids-and-eval-in-a-shell-script-33mf) (2026-12-05)
 
 </details>
 
 <details>
 <summary>✍️ Medium - Programming</summary>
 
-- [The Tyranny of the Clean Slate: Why Manifestos Arrest Human Flourishing](https://medium.com/@aludanyi/the-tyranny-of-the-clean-slate-why-manifestos-arrest-human-flourishing-5f7391f0667e?source=rss------programming-5) (2026-12-05)
-- [Rewrite Your Code Like a Pro With Math Tricks](https://medium.com/@programmingpassion/rewrite-your-code-like-a-pro-with-math-tricks-b11a9e240d14?source=rss------programming-5) (2026-12-05)
-- [Exact Conversion Between Continuous ODEs and Discrete Difference Equations (Part II): Stepping…](https://medium.com/@tomkob99_89317/exact-conversion-between-continuous-odes-and-discrete-difference-equations-part-ii-stepping-ed53d14c7f6e?source=rss------programming-5) (2026-12-04)
-- [The Real Bottleneck in AI-Assisted Coding Isn’t Writing Code. It’s Reviewing It.](https://medium.com/@navyloeng/the-real-bottleneck-in-ai-assisted-coding-isnt-writing-code-it-s-reviewing-it-8300c47fa836?source=rss------programming-5) (2026-12-04)
-- [How I Built a Code Reviewer Bot with an LLM (and What It Caught That I Missed)](https://medium.com/@rothyyorn99/how-i-built-a-code-reviewer-bot-with-an-llm-and-what-it-caught-that-i-missed-a50410f92833?source=rss------programming-5) (2026-12-04)
+- [A Quantum Attack on the Math Behind ML-KEM Was Published.](https://medium.com/@premchandak_11/a-quantum-attack-on-the-math-behind-ml-kem-was-published-04a37b38b7a3?source=rss------programming-5) (2026-12-05)
+- [I Moved 19 GB of Qwen4 From GPU to RAM. Performance Dropped Just 1%.](https://medium.com/@gareth.isaac-kyd/i-moved-19-gb-of-qwen4-from-gpu-to-ram-performance-dropped-just-1-41ea1cc9ffe3?source=rss------programming-5) (2026-12-05)
+- [Vibe Coding Is Building the Next Generation of Legacy Systems](https://medium.com/engineering-playbook/vibe-coding-legacy-code-comprehension-debt-0824e7b8c771?source=rss------programming-5) (2026-12-05)
+- [How to Add Live Web Access to a LangChain Agent Without Playwright](https://medium.com/codetodeploy/how-to-add-live-web-access-to-a-langchain-agent-without-playwright-e65daca7e2e7?source=rss------programming-5) (2026-12-05)
+- [How an AI agent actually works](https://medium.com/@immairaj/how-an-ai-agent-actually-works-24222a2fdd34?source=rss------programming-5) (2026-12-05)
 
 </details>
 
@@ -108,11 +108,11 @@
 <details>
 <summary>🔵 Azure Blog</summary>
 
-- [From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026](https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/) (2026-12-02)
 - [Microsoft and Oracle bring agentic AI into flow of enterprise work](https://azure.microsoft.com/en-us/blog/microsoft-and-oracle-bring-agentic-ai-into-flow-of-enterprise-work/) (2026-11-17)
 - [Introducing Azure Catalyst agentic modernization and new AI infrastructure innovations](https://azure.microsoft.com/en-us/blog/introducing-azure-catalyst-agentic-modernization-and-new-ai-infrastructure-innovations/) (2026-11-17)
 - [Microsoft Ignite 2026: What’s new in Azure, the platform purpose-built for AI](https://azure.microsoft.com/en-us/blog/microsoft-ignite-2026-whats-new-in-azure-the-platform-purpose-built-for-ai/) (2026-11-17)
 - [Azure Cobalt 200 VMs now available, proven on real workloads and built for the agentic era](https://azure.microsoft.com/en-us/blog/azure-cobalt-200-vms-now-available-proven-on-real-workloads-and-built-for-the-agentic-era/) (2026-11-17)
+- [Continuous improvement comes to Microsoft Foundry](https://azure.microsoft.com/en-us/blog/continuous-improvement-comes-to-microsoft-foundry/) (2026-11-17)
 
 </details>
 
@@ -306,11 +306,11 @@
 <details>
 <summary>💎 JetBrains Blog</summary>
 
+- [Java Annotated Monthly – December 2026](https://blog.jetbrains.com/idea/2026/12/java-annotated-monthly-december-2026/) (2026-12-05)
 - [YouTrack: We’re Continuing to Build for the Long Term](https://blog.jetbrains.com/youtrack/2026/12/youtrack-we-re-continuing-to-build-for-the-long-term/) (2026-12-04)
 - [Kotlin Ecosystem Security Digest #1](https://blog.jetbrains.com/kotlin/2026/12/kotlin-ecosystem-security-digest-1-copy/) (2026-12-04)
 - [Running Inkling-2-Mini with 500k context on a 16 GB GPU](https://blog.jetbrains.com/junie/2026/12/inkling-2-mini-junie-local/) (2026-12-03)
 - [Forecasting AI in Software Development: What the Results Show](https://blog.jetbrains.com/research/2026/12/forecasting-ai-swe/) (2026-12-03)
-- [What Spring AI Agent Means for Koog Users ](https://blog.jetbrains.com/kotlin/2026/12/what-spring-ai-agent-means-for-koog-users/) (2026-12-03)
 
 </details>
 
@@ -350,11 +350,11 @@
 <details>
 <summary>▲ Vercel Blog</summary>
 
+- [Amazon Ergo 1.0 is now available in Token Pass](https://vercel.com/changelog/amazon-ergo-1-0-is-now-available-in-token-pass) (2026-12-04)
 - [Vercel Drives now supports named snapshots](https://vercel.com/changelog/vercel-drives-now-supports-named-snapshots) (2026-12-04)
 - [Elastic build machines can now select a 14 vCPU machine](https://vercel.com/changelog/elastic-build-machines-can-now-select-a-14-vcpu-machine) (2026-12-04)
 - [Vercel CLI supports OIDC token exchange](https://vercel.com/changelog/vercel-cli-supports-oidc-token-exchange) (2026-12-04)
-- [Vercel Sandbox now supports Arm®](https://vercel.com/changelog/vercel-sandbox-now-supports-arm) (2026-12-04)
-- [Vercel Connect adds Jira webhook events](https://vercel.com/changelog/vercel-connect-adds-jira-webhook-events) (2026-12-04)
+- [Tinsel Alpha is now available in stealth for free on AI Gateway](https://vercel.com/changelog/tinsel-alpha-is-now-available-in-stealth-for-free-on-ai-gateway) (2026-12-04)
 
 </details>
 
@@ -579,11 +579,11 @@ https://www.twilio.com/en-us/blog/insights/cloud-comms/push-notifications-vs-sms
 <details>
 <summary>📊 Towards Data Science</summary>
 
+- [Why Softmax Classifiers Never Say "None" Until You Train on No-Answer Cases](https://towardsdatascience.com/why-softmax-classifiers-never-say-none-until-you-train-on-no-answer-cases/) (2026-12-05)
+- [Why Robust PCA Needs More Than Covariance: A 0.25° Error Flips the Line](https://towardsdatascience.com/why-robust-pca-needs-more-than-covariance-a-025-error-flips-the-line/) (2026-12-05)
 - [Build a PDF Chatbot for Your Website with Gradio and Hugging Face ZeroGPU](https://towardsdatascience.com/build-a-pdf-chatbot-for-your-website-with-gradio-and-hugging-face-zerogpu/) (2026-12-04)
 - [QLoRA Fine-Tuning on One RTX 4090 Doubled Qwen's Working Blender Scripts](https://towardsdatascience.com/qlora-fine-tuning-on-one-rtx-4090-doubled-qwens-working-blender-scripts/) (2026-12-04)
 - [The Quantum Computing Stack, Explained](https://towardsdatascience.com/the-quantum-computing-stack-explained/) (2026-12-03)
-- [AI Agent Memory Explained: Trimming vs. Summarization With the OpenAI API](https://towardsdatascience.com/ai-agent-memory-explained-trimming-vs-summarization-with-the-openai-api/) (2026-12-03)
-- [Bayesian VECM for Long-Term Brand Effects, Explained and Stress-Tested](https://towardsdatascience.com/bayesian-vecm-for-long-term-brand-effects-explained-and-stress-tested/) (2026-12-02)
 
 </details>
 
@@ -601,11 +601,11 @@ https://www.twilio.com/en-us/blog/insights/cloud-comms/push-notifications-vs-sms
 <details>
 <summary>💎 KDnuggets</summary>
 
+- [12 Python Libraries You Need to Try by Year End](https://www.kdnuggets.com/12-python-libraries-you-need-to-try-by-year-end) (2026-12-05)
 - [Forget LLMs: Next-Concept Modeling Could Change AI Forever](https://www.kdnuggets.com/forget-llms-next-concept-modeling-could-change-ai-forever) (2026-12-04)
 - [5 Useful Python Scripts to Automate Your Local LLM Workflows with Ollama](https://www.kdnuggets.com/5-useful-python-scripts-to-automate-your-local-llm-workflows) (2026-12-04)
 - [Meet Laya: A Fast, Open-Source TypeSafe Jev Alternative That Runs Without a GPU](https://www.kdnuggets.com/meet-laya-a-fast-open-source-typesafe-jev-alternative-that-runs-without-a-gpu) (2026-12-03)
 - [10 AI DevTools You’ll Wish You Discovered Earlier](https://www.kdnuggets.com/10-ai-devtools-youll-wish-you-discovered-earlier) (2026-12-03)
-- [Can Your Model Admit When It’s Unsure? A Guide to Conformal Prediction](https://www.kdnuggets.com/a-guide-to-conformal-prediction) (2026-12-02)
 
 </details>
 
@@ -628,17 +628,6 @@ https://www.twilio.com/en-us/blog/insights/cloud-comms/push-notifications-vs-sms
 - [Distill Hiatus](https://distill.pub/2021/distill-hiatus) (2021-07-02)
 - [Adversarial Reprogramming of Neural Cellular Automata](https://distill.pub/selforg/2021/adversarial) (2021-05-06)
 - [Weight Banding](https://distill.pub/2020/circuits/weight-banding) (2021-04-08)
-
-</details>
-
-<details>
-<summary>🧠 DeepMind Blog</summary>
-
-- [CellGemma: Predicting cell responses to help accelerate cancer research](https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/) (2026-12-01)
-- [Accurate scientific data curation and citation verification with Google Antigravity](https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/) (2026-12-01)
-- [From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity](https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/) (2026-11-24)
-- [Finding faster quantum algorithms with agents and formal verification](https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/) (2026-11-23)
-- [Introducing Gemini 4 Neon](https://deepmind.google/blog/introducing-gemini-4-neon/) (2026-11-18)
 
 </details>
 <!-- BLOG-POST-LIST:END -->
