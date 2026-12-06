@@ -9,33 +9,33 @@
 <details>
 <summary>💻 Hacker News</summary>
 
-- [LLM UI Smells and How to Avoid Them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) (2026-12-06)
-- [An Antikythera Field Trip](https://analogue.press/p/an-antikythera-field-trip) (2026-12-06)
-- [Local models are good enough now](https://www.potluria.com/blog/local-models-are-good-enough-now) (2026-12-06)
-- [Intel confirms Hyper-Threading flaw in several CPUs](https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m) (2026-12-06)
-- [Minisign 2 Is Here](https://00f.net/2026/12/04/minisign2/) (2026-12-06)
+- [Claude now burns your own tokens preparing bug reports for Anthropic](https://twitter.com/game00dev/status/2129709935953076495) (2026-12-06)
+- [Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts](https://twitter.com/rohanpaul_ai/status/2128994665320079536) (2026-12-06)
+- [Show HN: German Enigma Machine Walkthrough](https://raemond.com/enigma/) (2026-12-06)
+- [Lisp machines refuse to stay consigned to the parentheses of history](https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377) (2026-12-06)
+- [Open source firmware for MediaTek MT7601U USB WiFi cards](https://github.com/matu6968/open-mt7601u-fw) (2026-12-06)
 
 </details>
 
 <details>
 <summary>📱 The Verge</summary>
 
+- [Apple could build an App Store for AI agents](https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store) (2026-12-06)
+- [The uncredited father of the CD has died](https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died) (2026-12-06)
+- [YouTube is demonetizing AI music](https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music) (2026-12-06)
 - [Framework’s Laptop 12 is still flawed but it’s more fun with Linux](https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review) (2026-12-06)
 - [There are too many yearly app recaps](https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many) (2026-12-06)
-- [Brooklyn art space faces backlash after hosting Palantir holiday party](https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party) (2026-12-05)
-- [Yo, one of the most pointless apps ever, is back](https://www.theverge.com/tech/1050940/yo-social-app-back) (2026-12-05)
-- [Fortnite launches its ‘next era’ with a new way to play](https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person) (2026-12-05)
 
 </details>
 
 <details>
 <summary>🔬 Ars Technica</summary>
 
+- [Prime Video drops Vought Rising trailer at CCXP Brazil](https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/) (2026-12-06)
 - [Steam's canceled Next Fest leaves indie developers scrambling to survive](https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/) (2026-12-06)
 - [US official: China tested a new kind of space weapon nobody else has](https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/) (2026-12-05)
 - [How TikTok turns teenage insecurity into an algorithmic rabbit hole](https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/) (2026-12-05)
 - [California to chatbot-weary customers: Starting in 2027, you can demand a human agent](https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/) (2026-12-04)
-- [Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt](https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/) (2026-12-04)
 
 </details>
 
@@ -75,22 +75,22 @@
 <details>
 <summary>👨‍💻 Dev.to</summary>
 
-- [Moving Beyond YubiKey 5 to Post-Quantum Cryptography Means Re-Enrolling With Each Service](https://dev.to/joho_todai/moving-beyond-yubikey-5-to-post-quantum-cryptography-means-re-enrolling-with-each-service-47e7) (2026-12-06)
-- [How to Orchestrate 100+ Agents With Claude Code](https://dev.to/eivindkjosbakken/how-to-orchestrate-100-agents-with-claude-code-3jeb) (2026-12-06)
-- [What Is a Social Media MCP Server? How It Works, With Examples](https://dev.to/clienzodotco/what-is-a-social-media-mcp-server-how-it-works-with-examples-12jn) (2026-12-06)
-- [A robots.txt I never wrote broke Facebook videos](https://dev.to/jonas_nguyen/a-robotstxt-i-never-wrote-broke-facebook-videos-53p1) (2026-12-06)
-- [How an AI agent runs a print-on-demand shop through the Fourthwall MCP server](https://dev.to/markedasdupe/how-an-ai-agent-runs-a-print-on-demand-shop-through-the-fourthwall-mcp-server-363a) (2026-12-06)
+- [Migrating Arabic online stores to WooCommerce: broken encodings, variations and 301s](https://dev.to/ahmed-abdelhamed/migrating-arabic-online-stores-to-woocommerce-broken-encodings-variations-and-301s-2ll8) (2026-12-06)
+- [The casino bonus EV formula everyone uses is a zero-variance limit](https://dev.to/kuldar-k/the-casino-bonus-ev-formula-everyone-uses-is-a-zero-variance-limit-3jj0) (2026-12-06)
+- [Vista de longe: o Bitcoin subiu quase 6% no domingo e eu nem consegui abrir a conta (#36)](https://dev.to/leovbranco/vista-de-longe-o-bitcoin-subiu-quase-6-no-domingo-e-eu-nem-consegui-abrir-a-conta-36-12np) (2026-12-06)
+- [Sixty-one relics. Twenty blessings. Nineteen pacts.](https://dev.to/studioashbell/sixty-one-relics-twenty-blessings-nineteen-pacts-ga7) (2026-12-06)
+- [After the swap: how to verify a cross-chain swap actually settled correctly](https://dev.to/arnold_tsing_a825ab9106cb/after-the-swap-how-to-verify-a-cross-chain-swap-actually-settled-correctly-4e7o) (2026-12-06)
 
 </details>
 
 <details>
 <summary>✍️ Medium - Programming</summary>
 
-- [How Quants Fool William Gosset’s t Table With the Best of 50 Sharpe Ratios](https://medium.com/@navnoorbawa/how-quants-fool-william-gossets-t-table-with-the-best-of-50-sharpe-ratios-66314774449a?source=rss------programming-5) (2026-12-06)
-- [Good Food Was Going in the Bin. All It Needed Was a Clear Sentence.](https://medium.com/@aryanmouli.ch/good-food-was-going-in-the-bin-all-it-needed-was-a-clear-sentence-00dd10d6a75b?source=rss------programming-5) (2026-12-06)
-- [The Same AI Model Fixed 2 Bugs, Then All 10. Only My Setup Changed.](https://medium.com/@vanshaj.kakkar/the-same-ai-model-fixed-2-bugs-then-all-10-only-my-setup-changed-2992ac5ffba1?source=rss------programming-5) (2026-12-06)
-- [5 Projects You Can Build to Learn Spring Boot in Depth](https://medium.com/javarevisited/5-projects-you-can-build-to-learn-spring-boot-in-depth-8d5e090663ff?source=rss------programming-5) (2026-12-06)
-- [A 1977 System Beat Java by 18 Years — Then Lost the PC Era](https://pub.huizhou92.com/a-1977-system-beat-java-by-18-years-then-lost-the-pc-era-34f082a9f680?source=rss------programming-5) (2026-12-06)
+- [Claude Code Plan Mode: Review the Plan Before the Code](https://pub.towardsai.net/claude-code-plan-mode-review-the-plan-before-the-code-19ceb632b102?source=rss------programming-5) (2026-12-06)
+- [How to run 6 coding agents at once without losing track](https://medium.com/@mashchenkods/how-to-run-6-coding-agents-at-once-without-losing-track-ed2e768b241a?source=rss------programming-5) (2026-12-06)
+- [10 Free GitHub Tools That Fix What Claude Code Can’t Do](https://medium.com/@amuythida/10-free-github-tools-that-fix-what-claude-code-cant-do-5d95202e8411?source=rss------programming-5) (2026-12-06)
+- [RAG Explained Simply: Why AI Makes Up Answers and How to Fix It](https://medium.com/@naro7217/rag-explained-simply-why-ai-makes-up-answers-and-how-to-fix-it-d0625a11547f?source=rss------programming-5) (2026-12-06)
+- [Migrating from Ingress NGINX to Cilium Gateway API: A Practical Walkthrough](https://medium.com/@chhinsoportrakhou/migrating-from-ingress-nginx-to-cilium-gateway-api-a-practical-walkthrough-3cd711c4ff62?source=rss------programming-5) (2026-12-06)
 
 </details>
 
@@ -524,11 +524,11 @@ https://www.twilio.com/en-us/blog/insights/cloud-comms/push-notifications-vs-sms
 <details>
 <summary>💬 Slack API</summary>
 
-- [Burndown Chart: A Complete Guide to Creating, Reading, and Using One](https://slack.com/blog/productivity/burndown-chart) (2026-12-02)
-- [What Is Process Mapping? Steps, Types, and Examples](https://slack.com/blog/productivity/process-mapping) (2026-12-02)
-- [What Is a RAID Log? A Complete Guide for Project Teams](https://slack.com/blog/productivity/raid-log) (2026-12-02)
-- [What Is a Work Breakdown Structure (WBS)?](https://slack.com/blog/productivity/work-breakdown-structure) (2026-12-02)
-- [What Is Capacity Planning? A Guide to Balancing Workloads and Boosting Productivity](https://slack.com/blog/productivity/capacity-planning-101-balance-workloads-and-boost-team-productivity) (2026-12-02)
+- [How to Create a Professional Development Plan: Steps, Examples, and Tips](https://slack.com/blog/productivity/professional-development-plan) (2026-12-03)
+- [What Is Project Scope? A Complete Guide](https://slack.com/blog/productivity/what-is-project-scope) (2026-12-03)
+- [Stretch Goals: What They Are, When They Work, and How to Set Them](https://slack.com/blog/productivity/collaboration-stretch-goals) (2026-12-03)
+- [What Is the Project Management Triangle?](https://slack.com/blog/productivity/project-management-triangle) (2026-12-03)
+- [What Is Resource Planning? A Step-by-Step Guide](https://slack.com/blog/productivity/resource-planning) (2026-12-03)
 
 </details>
 
@@ -612,11 +612,11 @@ https://www.twilio.com/en-us/blog/insights/cloud-comms/push-notifications-vs-sms
 <details>
 <summary>🎯 Machine Learning Mastery</summary>
 
+- [KV Cache Memory Management](https://machinelearningmastery.com/kv-cache-memory-management/) (2026-12-06)
 - [Continuous Batching and Scheduling: An Introduction](https://machinelearningmastery.com/continuous-batching-and-scheduling/) (2026-12-04)
 - [Model Routing for AI Agents: Send Each Step to the Right LLM in Python](https://machinelearningmastery.com/model-routing-for-ai-agents-send-each-step-to-the-right-llm-in-python/) (2026-12-04)
 - [Calibrating Scikit-LLM Classifiers: Knowing When to Trust an LLM Prediction](https://machinelearningmastery.com/calibrating-scikit-llm-classifiers-knowing-when-to-trust-an-llm-prediction/) (2026-12-03)
 - [Build a Lightweight LLM Evaluation Harness in Python](https://machinelearningmastery.com/build-a-lightweight-llm-evaluation-harness-in-python/) (2026-12-02)
-- [Anatomy of an LLM Serving Engine](https://machinelearningmastery.com/anatomy-of-an-llm-serving-engine/) (2026-12-01)
 
 </details>
 
