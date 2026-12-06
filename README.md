@@ -9,33 +9,33 @@
 <details>
 <summary>💻 Hacker News</summary>
 
-- [New York court bars Kalshi from offering sports bets to users under 21](https://www.reuters.com/legal/government/new-york-ag-says-court-bars-kalshi-offering-sports-bets-user-under-21-2026-12-02/) (2026-12-06)
-- [MAI Transcribe 2.5: The new frontier of speech recognition](https://microsoft.ai/news/mai-transcribe-2-5/) (2026-12-06)
-- [Practical Quantum Safe Bitcoin](https://github.com/EspressoSystems/PQSB) (2026-12-06)
-- [Plato's Key-a rotation and a global scale let an LLM use other's representations](https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key) (2026-12-06)
-- [Gaia unveils two-billion-star map of our galaxy and beyond](https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond) (2026-12-06)
+- [LLM UI Smells and How to Avoid Them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) (2026-12-06)
+- [An Antikythera Field Trip](https://analogue.press/p/an-antikythera-field-trip) (2026-12-06)
+- [Local models are good enough now](https://www.potluria.com/blog/local-models-are-good-enough-now) (2026-12-06)
+- [Intel confirms Hyper-Threading flaw in several CPUs](https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m) (2026-12-06)
+- [Minisign 2 Is Here](https://00f.net/2026/12/04/minisign2/) (2026-12-06)
 
 </details>
 
 <details>
 <summary>📱 The Verge</summary>
 
+- [Framework’s Laptop 12 is still flawed but it’s more fun with Linux](https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review) (2026-12-06)
+- [There are too many yearly app recaps](https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many) (2026-12-06)
 - [Brooklyn art space faces backlash after hosting Palantir holiday party](https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party) (2026-12-05)
 - [Yo, one of the most pointless apps ever, is back](https://www.theverge.com/tech/1050940/yo-social-app-back) (2026-12-05)
 - [Fortnite launches its ‘next era’ with a new way to play](https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person) (2026-12-05)
-- [OpenAI and Anthropic found ‘weaknesses’ in internet cryptography](https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography) (2026-12-05)
-- [Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google](https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview) (2026-12-05)
 
 </details>
 
 <details>
 <summary>🔬 Ars Technica</summary>
 
+- [Steam's canceled Next Fest leaves indie developers scrambling to survive](https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/) (2026-12-06)
 - [US official: China tested a new kind of space weapon nobody else has](https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/) (2026-12-05)
 - [How TikTok turns teenage insecurity into an algorithmic rabbit hole](https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/) (2026-12-05)
 - [California to chatbot-weary customers: Starting in 2027, you can demand a human agent](https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/) (2026-12-04)
 - [Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt](https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/) (2026-12-04)
-- [“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing](https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/) (2026-12-04)
 
 </details>
 
@@ -75,22 +75,22 @@
 <details>
 <summary>👨‍💻 Dev.to</summary>
 
-- [How to Fix Broken Text Copied from a PDF (Free, in Your Browser)](https://dev.to/sujalkhatri/how-to-fix-broken-text-copied-from-a-pdf-free-in-your-browser-lcg) (2026-12-06)
-- [How We Packed 51-State U.S. ZIP-Code Territory Maps Into Browser TopoJSON (Zero Map API Bills)](https://dev.to/rickzhang/how-we-packed-51-state-us-zip-code-territory-maps-into-browser-topojson-zero-map-api-bills-4onn) (2026-12-06)
-- [Three ways your browser game's score lies about how well the player did](https://dev.to/scottbuilds/three-ways-your-browser-games-score-lies-about-how-well-the-player-did-2lf2) (2026-12-06)
-- [Playwright: Debug Email Tests With Event Evidence](https://dev.to/silviutech/playwright-debug-email-tests-with-event-evidence-5789) (2026-12-06)
-- [How Container Number Validation Works (ISO 6346) — And Why Carrier Identification Gets Tricky](https://dev.to/linestracking/how-container-number-validation-works-iso-6346-and-why-carrier-identification-gets-tricky-1l82) (2026-12-06)
+- [Moving Beyond YubiKey 5 to Post-Quantum Cryptography Means Re-Enrolling With Each Service](https://dev.to/joho_todai/moving-beyond-yubikey-5-to-post-quantum-cryptography-means-re-enrolling-with-each-service-47e7) (2026-12-06)
+- [How to Orchestrate 100+ Agents With Claude Code](https://dev.to/eivindkjosbakken/how-to-orchestrate-100-agents-with-claude-code-3jeb) (2026-12-06)
+- [What Is a Social Media MCP Server? How It Works, With Examples](https://dev.to/clienzodotco/what-is-a-social-media-mcp-server-how-it-works-with-examples-12jn) (2026-12-06)
+- [A robots.txt I never wrote broke Facebook videos](https://dev.to/jonas_nguyen/a-robotstxt-i-never-wrote-broke-facebook-videos-53p1) (2026-12-06)
+- [How an AI agent runs a print-on-demand shop through the Fourthwall MCP server](https://dev.to/markedasdupe/how-an-ai-agent-runs-a-print-on-demand-shop-through-the-fourthwall-mcp-server-363a) (2026-12-06)
 
 </details>
 
 <details>
 <summary>✍️ Medium - Programming</summary>
 
-- [I Built 7 AI Projects That Taught Me More Than 100 Tutorials](https://python.plainenglish.io/i-built-7-ai-projects-that-taught-me-more-than-100-tutorials-a3e2f06a4435?source=rss------programming-5) (2026-12-06)
-- [35 Most Asked Java Streams Interview Questions for SDE-2 Developers](https://medium.com/@preetjit82/35-most-asked-java-streams-interview-questions-for-sde-2-developers-172c4e8cec08?source=rss------programming-5) (2026-12-06)
-- [How I Cut Chatbot Response Time by 60% Without Changing the LLM](https://medium.com/@nedunooria/how-i-cut-chatbot-response-time-by-60-without-changing-the-llm-6dc133b934a0?source=rss------programming-5) (2026-12-06)
-- [OpenAI Shipped 1M Lines With Zero Hand-Written Code. Here’s the Harness.](https://medium.com/@coolercoder/openai-shipped-1m-lines-with-zero-hand-written-code-heres-the-harness-2b9193d0bef0?source=rss------programming-5) (2026-12-06)
-- [How System Design Interviews Have Changed with AI? (and How to Prepare in 2026/2027)](https://medium.com/javarevisited/how-system-design-interviews-have-changed-with-ai-and-how-to-prepare-in-2026-2027-362b70901c7f?source=rss------programming-5) (2026-12-06)
+- [How Quants Fool William Gosset’s t Table With the Best of 50 Sharpe Ratios](https://medium.com/@navnoorbawa/how-quants-fool-william-gossets-t-table-with-the-best-of-50-sharpe-ratios-66314774449a?source=rss------programming-5) (2026-12-06)
+- [Good Food Was Going in the Bin. All It Needed Was a Clear Sentence.](https://medium.com/@aryanmouli.ch/good-food-was-going-in-the-bin-all-it-needed-was-a-clear-sentence-00dd10d6a75b?source=rss------programming-5) (2026-12-06)
+- [The Same AI Model Fixed 2 Bugs, Then All 10. Only My Setup Changed.](https://medium.com/@vanshaj.kakkar/the-same-ai-model-fixed-2-bugs-then-all-10-only-my-setup-changed-2992ac5ffba1?source=rss------programming-5) (2026-12-06)
+- [5 Projects You Can Build to Learn Spring Boot in Depth](https://medium.com/javarevisited/5-projects-you-can-build-to-learn-spring-boot-in-depth-8d5e090663ff?source=rss------programming-5) (2026-12-06)
+- [A 1977 System Beat Java by 18 Years — Then Lost the PC Era](https://pub.huizhou92.com/a-1977-system-beat-java-by-18-years-then-lost-the-pc-era-34f082a9f680?source=rss------programming-5) (2026-12-06)
 
 </details>
 
@@ -579,11 +579,11 @@ https://www.twilio.com/en-us/blog/insights/cloud-comms/push-notifications-vs-sms
 <details>
 <summary>📊 Towards Data Science</summary>
 
+- [Co-Locate LLM Inference and Training on Shared GPUs with NVIDIA MPS](https://towardsdatascience.com/co-locate-llm-inference-and-training-on-shared-gpus-with-nvidia-mps/) (2026-12-06)
+- [A Practitioner's Guide to 6 Enterprise AI Architecture Patterns](https://towardsdatascience.com/a-practitioners-guide-to-6-enterprise-ai-architecture-patterns/) (2026-12-06)
 - [Why Softmax Classifiers Never Say "None" Until You Train on No-Answer Cases](https://towardsdatascience.com/why-softmax-classifiers-never-say-none-until-you-train-on-no-answer-cases/) (2026-12-05)
 - [Why Robust PCA Needs More Than Covariance: A 0.25° Error Flips the Line](https://towardsdatascience.com/why-robust-pca-needs-more-than-covariance-a-025-error-flips-the-line/) (2026-12-05)
 - [Build a PDF Chatbot for Your Website with Gradio and Hugging Face ZeroGPU](https://towardsdatascience.com/build-a-pdf-chatbot-for-your-website-with-gradio-and-hugging-face-zerogpu/) (2026-12-04)
-- [QLoRA Fine-Tuning on One RTX 4090 Doubled Qwen's Working Blender Scripts](https://towardsdatascience.com/qlora-fine-tuning-on-one-rtx-4090-doubled-qwens-working-blender-scripts/) (2026-12-04)
-- [The Quantum Computing Stack, Explained](https://towardsdatascience.com/the-quantum-computing-stack-explained/) (2026-12-03)
 
 </details>
 
@@ -628,17 +628,6 @@ https://www.twilio.com/en-us/blog/insights/cloud-comms/push-notifications-vs-sms
 - [Distill Hiatus](https://distill.pub/2021/distill-hiatus) (2021-07-02)
 - [Adversarial Reprogramming of Neural Cellular Automata](https://distill.pub/selforg/2021/adversarial) (2021-05-06)
 - [Weight Banding](https://distill.pub/2020/circuits/weight-banding) (2021-04-08)
-
-</details>
-
-<details>
-<summary>🧠 DeepMind Blog</summary>
-
-- [CellGemma: Predicting cell responses to help accelerate cancer research](https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/) (2026-12-01)
-- [Accurate scientific data curation and citation verification with Google Antigravity](https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/) (2026-12-01)
-- [From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity](https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/) (2026-11-24)
-- [Finding faster quantum algorithms with agents and formal verification](https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/) (2026-11-23)
-- [Introducing Gemini 4 Neon](https://deepmind.google/blog/introducing-gemini-4-neon/) (2026-11-18)
 
 </details>
 <!-- BLOG-POST-LIST:END -->
