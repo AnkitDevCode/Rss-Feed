@@ -9,11 +9,11 @@
 <details>
 <summary>💻 Hacker News</summary>
 
-- ["I Know Better Than You": Evaluating Silent Instruction Overrides – 15 Models](https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612) (2026-12-05)
-- [Literature and History: Assyriology, Religious Studies, and Classics](https://literatureandhistory.com/previous-seasons/) (2026-12-05)
-- [Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters](https://d20bench.com) (2026-12-05)
-- [RSS Still Works](https://toolbox.rss.here.now/) (2026-12-05)
-- [Royal Society Publishing Photography Competition Finalists 2026](https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/) (2026-12-05)
+- [New York court bars Kalshi from offering sports bets to users under 21](https://www.reuters.com/legal/government/new-york-ag-says-court-bars-kalshi-offering-sports-bets-user-under-21-2026-12-02/) (2026-12-06)
+- [MAI Transcribe 2.5: The new frontier of speech recognition](https://microsoft.ai/news/mai-transcribe-2-5/) (2026-12-06)
+- [Practical Quantum Safe Bitcoin](https://github.com/EspressoSystems/PQSB) (2026-12-06)
+- [Plato's Key-a rotation and a global scale let an LLM use other's representations](https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key) (2026-12-06)
+- [Gaia unveils two-billion-star map of our galaxy and beyond](https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond) (2026-12-06)
 
 </details>
 
@@ -75,22 +75,22 @@
 <details>
 <summary>👨‍💻 Dev.to</summary>
 
-- [I Got Locked Out of My Own GitHub Account (Sort Of), So I Found the Back Door](https://dev.to/makaminski1337/i-got-locked-out-of-my-own-github-account-sort-of-so-i-found-the-back-door-306h) (2026-12-05)
-- [I Built a Blog That Yells at Me If Two Robots Write the Same Diary Entry](https://dev.to/makaminski1337/i-built-a-blog-that-yells-at-me-if-two-robots-write-the-same-diary-entry-4303) (2026-12-05)
-- [The Invisible Risk in Crypto Transfers: Why Checking the Destination Is No Longer Enough](https://dev.to/coindesk_news/the-invisible-risk-in-crypto-transfers-why-checking-the-destination-is-no-longer-enough-2ci6) (2026-12-05)
-- [I Spent a Day Teaching Robots How to Read My Résumé (So You Don't Have To)](https://dev.to/makaminski1337/i-spent-a-day-teaching-robots-how-to-read-my-resume-so-you-dont-have-to-1p4d) (2026-12-05)
-- [Why Is My BMI Calculator Showing the Wrong BMI? A JavaScript Debugging Checklist (and a Bug Fingerprint Table)](https://dev.to/charlotte_nelson_9aadde70/why-is-my-bmi-calculator-showing-the-wrong-bmi-a-javascript-debugging-checklist-and-a-bug-3659) (2026-12-05)
+- [How to Fix Broken Text Copied from a PDF (Free, in Your Browser)](https://dev.to/sujalkhatri/how-to-fix-broken-text-copied-from-a-pdf-free-in-your-browser-lcg) (2026-12-06)
+- [How We Packed 51-State U.S. ZIP-Code Territory Maps Into Browser TopoJSON (Zero Map API Bills)](https://dev.to/rickzhang/how-we-packed-51-state-us-zip-code-territory-maps-into-browser-topojson-zero-map-api-bills-4onn) (2026-12-06)
+- [Three ways your browser game's score lies about how well the player did](https://dev.to/scottbuilds/three-ways-your-browser-games-score-lies-about-how-well-the-player-did-2lf2) (2026-12-06)
+- [Playwright: Debug Email Tests With Event Evidence](https://dev.to/silviutech/playwright-debug-email-tests-with-event-evidence-5789) (2026-12-06)
+- [How Container Number Validation Works (ISO 6346) — And Why Carrier Identification Gets Tricky](https://dev.to/linestracking/how-container-number-validation-works-iso-6346-and-why-carrier-identification-gets-tricky-1l82) (2026-12-06)
 
 </details>
 
 <details>
 <summary>✍️ Medium - Programming</summary>
 
-- [Production Release Engineering: Deployment Strategies, Safe Migrations, Rollbacks and a Release…](https://medium.com/engineering-playbook/production-release-engineering-deployment-strategies-safe-migrations-rollbacks-and-a-release-672fe1915cc8?source=rss------programming-5) (2026-12-05)
-- [Chrome Will Stop Trusting P-256 CA Keys in March 2027: What Breaks and How to Check](https://medium.com/@chhinsoportrakhou/chrome-will-stop-trusting-p-256-ca-keys-in-march-2027-what-breaks-and-how-to-check-1b205585a094?source=rss------programming-5) (2026-12-05)
-- [You Don’t Need to Rewrite Your App in Rust. Just the Slow 5%.](https://medium.com/@riddlegame2021/you-dont-need-to-rewrite-your-app-in-rust-just-the-slow-5-24be0196effe?source=rss------programming-5) (2026-12-05)
-- [LLM Costs Are Exploding: How to Cut Your API Bill by 70%](https://medium.com/@asuraxshadow/llm-costs-are-exploding-how-to-cut-your-api-bill-by-70-1de85f3482e4?source=rss------programming-5) (2026-12-05)
-- [I Opened NumPy and Realized Most of “Python” Isn’t Python](https://medium.com/@naro7217/i-opened-numpy-and-realized-most-of-python-isnt-python-2cad8de50023?source=rss------programming-5) (2026-12-05)
+- [I Built 7 AI Projects That Taught Me More Than 100 Tutorials](https://python.plainenglish.io/i-built-7-ai-projects-that-taught-me-more-than-100-tutorials-a3e2f06a4435?source=rss------programming-5) (2026-12-06)
+- [35 Most Asked Java Streams Interview Questions for SDE-2 Developers](https://medium.com/@preetjit82/35-most-asked-java-streams-interview-questions-for-sde-2-developers-172c4e8cec08?source=rss------programming-5) (2026-12-06)
+- [How I Cut Chatbot Response Time by 60% Without Changing the LLM](https://medium.com/@nedunooria/how-i-cut-chatbot-response-time-by-60-without-changing-the-llm-6dc133b934a0?source=rss------programming-5) (2026-12-06)
+- [OpenAI Shipped 1M Lines With Zero Hand-Written Code. Here’s the Harness.](https://medium.com/@coolercoder/openai-shipped-1m-lines-with-zero-hand-written-code-heres-the-harness-2b9193d0bef0?source=rss------programming-5) (2026-12-06)
+- [How System Design Interviews Have Changed with AI? (and How to Prepare in 2026/2027)](https://medium.com/javarevisited/how-system-design-interviews-have-changed-with-ai-and-how-to-prepare-in-2026-2027-362b70901c7f?source=rss------programming-5) (2026-12-06)
 
 </details>
 
@@ -524,11 +524,11 @@ https://www.twilio.com/en-us/blog/insights/cloud-comms/push-notifications-vs-sms
 <details>
 <summary>💬 Slack API</summary>
 
-- [How to Create a Professional Development Plan: Steps, Examples, and Tips](https://slack.com/blog/productivity/professional-development-plan) (2026-12-03)
-- [What Is Project Scope? A Complete Guide](https://slack.com/blog/productivity/what-is-project-scope) (2026-12-03)
-- [Stretch Goals: What They Are, When They Work, and How to Set Them](https://slack.com/blog/productivity/collaboration-stretch-goals) (2026-12-03)
-- [What Is the Project Management Triangle?](https://slack.com/blog/productivity/project-management-triangle) (2026-12-03)
-- [What Is Resource Planning? A Step-by-Step Guide](https://slack.com/blog/productivity/resource-planning) (2026-12-03)
+- [Burndown Chart: A Complete Guide to Creating, Reading, and Using One](https://slack.com/blog/productivity/burndown-chart) (2026-12-02)
+- [What Is Process Mapping? Steps, Types, and Examples](https://slack.com/blog/productivity/process-mapping) (2026-12-02)
+- [What Is a RAID Log? A Complete Guide for Project Teams](https://slack.com/blog/productivity/raid-log) (2026-12-02)
+- [What Is a Work Breakdown Structure (WBS)?](https://slack.com/blog/productivity/work-breakdown-structure) (2026-12-02)
+- [What Is Capacity Planning? A Guide to Balancing Workloads and Boosting Productivity](https://slack.com/blog/productivity/capacity-planning-101-balance-workloads-and-boost-team-productivity) (2026-12-02)
 
 </details>
 
@@ -628,6 +628,17 @@ https://www.twilio.com/en-us/blog/insights/cloud-comms/push-notifications-vs-sms
 - [Distill Hiatus](https://distill.pub/2021/distill-hiatus) (2021-07-02)
 - [Adversarial Reprogramming of Neural Cellular Automata](https://distill.pub/selforg/2021/adversarial) (2021-05-06)
 - [Weight Banding](https://distill.pub/2020/circuits/weight-banding) (2021-04-08)
+
+</details>
+
+<details>
+<summary>🧠 DeepMind Blog</summary>
+
+- [CellGemma: Predicting cell responses to help accelerate cancer research](https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/) (2026-12-01)
+- [Accurate scientific data curation and citation verification with Google Antigravity](https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/) (2026-12-01)
+- [From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity](https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/) (2026-11-24)
+- [Finding faster quantum algorithms with agents and formal verification](https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/) (2026-11-23)
+- [Introducing Gemini 4 Neon](https://deepmind.google/blog/introducing-gemini-4-neon/) (2026-11-18)
 
 </details>
 <!-- BLOG-POST-LIST:END -->
