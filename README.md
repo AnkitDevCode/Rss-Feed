@@ -9,22 +9,22 @@
 <details>
 <summary>💻 Hacker News</summary>
 
-- [Claude now burns your own tokens preparing bug reports for Anthropic](https://twitter.com/game00dev/status/2129709935953076495) (2026-12-06)
-- [Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts](https://twitter.com/rohanpaul_ai/status/2128994665320079536) (2026-12-06)
-- [Show HN: German Enigma Machine Walkthrough](https://raemond.com/enigma/) (2026-12-06)
-- [Lisp machines refuse to stay consigned to the parentheses of history](https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377) (2026-12-06)
-- [Open source firmware for MediaTek MT7601U USB WiFi cards](https://github.com/matu6968/open-mt7601u-fw) (2026-12-06)
+- [A dispute over a startup CEO’s $4.6M loan leads to wrongful-termination lawsuit](https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246) (2026-12-07)
+- [Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>](https://chetaslua.github.io/pelican-ride/) (2026-12-07)
+- [FreeCAD 26.3 released, moving to three releases a year](https://github.com/FreeCAD/FreeCAD/releases/tag/26.3) (2026-12-07)
+- [I spent $715 trying to claim the Pangram bounty using the LessWrong corpus](https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the) (2026-12-07)
+- [Sovereign Agents: The Pathway to Irreversible Loss of Control](https://www.cnas.org/publications/reports/sovereign-agents) (2026-12-07)
 
 </details>
 
 <details>
 <summary>📱 The Verge</summary>
 
+- [Trump reportedly used TikTok settlement to fund DC arch and ballroom projects](https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover) (2026-12-07)
 - [Apple could build an App Store for AI agents](https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store) (2026-12-06)
 - [The uncredited father of the CD has died](https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died) (2026-12-06)
 - [YouTube is demonetizing AI music](https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music) (2026-12-06)
 - [Framework’s Laptop 12 is still flawed but it’s more fun with Linux](https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review) (2026-12-06)
-- [There are too many yearly app recaps](https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many) (2026-12-06)
 
 </details>
 
@@ -75,22 +75,22 @@
 <details>
 <summary>👨‍💻 Dev.to</summary>
 
-- [Migrating Arabic online stores to WooCommerce: broken encodings, variations and 301s](https://dev.to/ahmed-abdelhamed/migrating-arabic-online-stores-to-woocommerce-broken-encodings-variations-and-301s-2ll8) (2026-12-06)
-- [The casino bonus EV formula everyone uses is a zero-variance limit](https://dev.to/kuldar-k/the-casino-bonus-ev-formula-everyone-uses-is-a-zero-variance-limit-3jj0) (2026-12-06)
-- [Vista de longe: o Bitcoin subiu quase 6% no domingo e eu nem consegui abrir a conta (#36)](https://dev.to/leovbranco/vista-de-longe-o-bitcoin-subiu-quase-6-no-domingo-e-eu-nem-consegui-abrir-a-conta-36-12np) (2026-12-06)
-- [Sixty-one relics. Twenty blessings. Nineteen pacts.](https://dev.to/studioashbell/sixty-one-relics-twenty-blessings-nineteen-pacts-ga7) (2026-12-06)
-- [After the swap: how to verify a cross-chain swap actually settled correctly](https://dev.to/arnold_tsing_a825ab9106cb/after-the-swap-how-to-verify-a-cross-chain-swap-actually-settled-correctly-4e7o) (2026-12-06)
+- [When Forensic Confidence Depends on Who Gets Reviewed](https://dev.to/naquibhatami/when-forensic-confidence-depends-on-who-gets-reviewed-1n3k) (2026-12-07)
+- [How ListHelm crosslists and delists inventory across marketplaces](https://dev.to/listhelm/how-listhelm-crosslists-and-delists-inventory-across-marketplaces-33mc) (2026-12-07)
+- [How Foodtech Startups Turn Customer Discovery Into Decisions](https://dev.to/punit_sharma_ce8a542502f2/how-foodtech-startups-turn-customer-discovery-into-decisions-dl0) (2026-12-07)
+- [How Scenario-Based Learning Helps Beginners Understand Cloud Services](https://dev.to/marketify/how-scenario-based-learning-helps-beginners-understand-cloud-services-13jl) (2026-12-07)
+- [A clean environment and a clean home are two tests for an agent tool](https://dev.to/tgbaggio/a-clean-environment-and-a-clean-home-are-two-tests-for-an-agent-tool-bf1) (2026-12-07)
 
 </details>
 
 <details>
 <summary>✍️ Medium - Programming</summary>
 
-- [Claude Code Plan Mode: Review the Plan Before the Code](https://pub.towardsai.net/claude-code-plan-mode-review-the-plan-before-the-code-19ceb632b102?source=rss------programming-5) (2026-12-06)
-- [How to run 6 coding agents at once without losing track](https://medium.com/@mashchenkods/how-to-run-6-coding-agents-at-once-without-losing-track-ed2e768b241a?source=rss------programming-5) (2026-12-06)
-- [10 Free GitHub Tools That Fix What Claude Code Can’t Do](https://medium.com/@amuythida/10-free-github-tools-that-fix-what-claude-code-cant-do-5d95202e8411?source=rss------programming-5) (2026-12-06)
-- [RAG Explained Simply: Why AI Makes Up Answers and How to Fix It](https://medium.com/@naro7217/rag-explained-simply-why-ai-makes-up-answers-and-how-to-fix-it-d0625a11547f?source=rss------programming-5) (2026-12-06)
-- [Migrating from Ingress NGINX to Cilium Gateway API: A Practical Walkthrough](https://medium.com/@chhinsoportrakhou/migrating-from-ingress-nginx-to-cilium-gateway-api-a-practical-walkthrough-3cd711c4ff62?source=rss------programming-5) (2026-12-06)
+- [How Netflix works: streaming to millions at 8 pm](https://learninglm.medium.com/how-netflix-works-streaming-to-millions-at-8-pm-167930f7c768?source=rss------programming-5) (2026-12-07)
+- [Claude Code Without the Chat Window: How I Script It With claude -p](https://sahilkhaire.medium.com/claude-code-without-the-chat-window-how-i-script-it-with-claude-p-52820bb81c98?source=rss------programming-5) (2026-12-07)
+- [I Ran a 57B AI Model on My 16GB MacBook. It Fit, Then It Built a Broken Game](https://medium.com/@aditi.kloe/i-ran-a-57b-ai-model-on-my-16gb-macbook-it-fit-then-it-built-a-broken-game-91d784bc721a?source=rss------programming-5) (2026-12-07)
+- [5 Best PopClip Alternatives for Mac in 2026](https://ahmedgagan.medium.com/5-best-popclip-alternatives-for-mac-in-2026-60bfe1d3f191?source=rss------programming-5) (2026-12-07)
+- [Lacking Details of My Great-Grandfather’s Death, I Directed Claude Opus to Search 1,100 Pages of…](https://generativeai.pub/lacking-details-of-my-great-grandfathers-death-i-directed-claude-opus-to-search-1-100-pages-of-002a90ba0527?source=rss------programming-5) (2026-12-07)
 
 </details>
 
@@ -628,6 +628,17 @@ https://www.twilio.com/en-us/blog/insights/cloud-comms/push-notifications-vs-sms
 - [Distill Hiatus](https://distill.pub/2021/distill-hiatus) (2021-07-02)
 - [Adversarial Reprogramming of Neural Cellular Automata](https://distill.pub/selforg/2021/adversarial) (2021-05-06)
 - [Weight Banding](https://distill.pub/2020/circuits/weight-banding) (2021-04-08)
+
+</details>
+
+<details>
+<summary>🧠 DeepMind Blog</summary>
+
+- [CellGemma: Predicting cell responses to help accelerate cancer research](https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/) (2026-12-01)
+- [Accurate scientific data curation and citation verification with Google Antigravity](https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/) (2026-12-01)
+- [From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity](https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/) (2026-11-24)
+- [Finding faster quantum algorithms with agents and formal verification](https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/) (2026-11-23)
+- [Introducing Gemini 4 Neon](https://deepmind.google/blog/introducing-gemini-4-neon/) (2026-11-18)
 
 </details>
 <!-- BLOG-POST-LIST:END -->
