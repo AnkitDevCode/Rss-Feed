@@ -9,44 +9,44 @@
 <details>
 <summary>💻 Hacker News</summary>
 
-- [Ask HN: Is Learning a Waste of Time?](https://news.ycombinator.com/item?id=50797973) (2026-12-07)
-- [Berkshire Hathaway Busted for Gas Price Manipulation the Day Warren Buffett Died](https://www.thebignewsletter.com/p/warren-buffett-was-caught-manipulating) (2026-12-07)
-- [Converge (YC S23) is hiring a product engineer (NYC)](https://www.runconverge.com/careers/product-engineer) (2026-12-07)
-- [They are vibecoding in the field](https://fig.blue/posts/they-are-vibecoding-in-the-field/) (2026-12-07)
-- [GitHub needs collective moderation primitives](https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives) (2026-12-07)
+- [Ten years ago I asked HN for help](https://news.ycombinator.com/item?id=50805617) (2026-12-08)
+- [Zeit AI (YC S24) is hiring a product engineer (London)](https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593) (2026-12-08)
+- [Neural Deformable Optimizer: a learned iterative solver for cloth simulation](https://zhoujingyu.com/nedo/) (2026-12-08)
+- [Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'](https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/) (2026-12-08)
+- [Finding a zero-day RCE in Zoom's custom video codec](https://mrbruh.com/zoom/) (2026-12-08)
 
 </details>
 
 <details>
 <summary>📱 The Verge</summary>
 
-- [The PlayStation 5 is back in stock](https://www.theverge.com/games/1048488/playstation-5-restock-where-to-buy) (2026-12-07)
-- [Analogue’s gorgeous DAC finally puts Game Boy on your CRT](https://www.theverge.com/games/1051347/analogue-dac-retro-gaming-hdmi-to-rgb-bnc-component-composite-s-video) (2026-12-07)
-- [Nvidia, Microsoft, and OpenAI team up to connect AI agents](https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect) (2026-12-07)
-- [Xbox now lets you sign in with a Google or Apple account](https://www.theverge.com/news/1051349/xbox-account-google-apple-support-sign-in) (2026-12-07)
-- [Reddit is now using age prediction globally](https://www.theverge.com/tech/1051315/reddit-age-prediction-teen-restrictions) (2026-12-07)
+- [Lego is beginning to ship 3D-printed parts, like this working clock gearbox](https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox) (2026-12-08)
+- [Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true](https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike) (2026-12-07)
+- [Here are the first photos from NASA’s new Roman Space Telescope](https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos) (2026-12-07)
+- [The Verge’s 2026 fitness and wellness gift guide](https://www.theverge.com/gadgets/1021241/best-fitness-wellness-gifts-2026) (2026-12-07)
+- [The Verge’s favorite holiday gifts that cost $50 or less](https://www.theverge.com/gadgets/1023471/best-gifts-under-50-2026) (2026-12-07)
 
 </details>
 
 <details>
 <summary>🔬 Ars Technica</summary>
 
-- [Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious](https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/) (2026-12-07)
-- [F1 in Abu Dhabi: Now no one has to drive these cars again](https://arstechnica.com/cars/2026/12/f1-in-abu-dhabi-an-unexpectedly-good-race-even-if-the-stakes-were-low/) (2026-12-07)
-- [Ars Live: How to make sure AI benefits society](https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/) (2026-12-07)
-- [2027 Lucid Gravity GT-S first drive: another 1,000 hp electric SUV](https://arstechnica.com/cars/2026/12/2027-lucid-gravity-gt-s-first-drive-another-1000-hp-electric-suv/) (2026-12-07)
-- [A love letter to arcades: How I helped make Arcade Dreams](https://arstechnica.com/gaming/2026/12/how-i-helped-make-a-documentary-about-the-history-of-arcades/) (2026-12-07)
+- [NASA's Roman telescope opens its eyes to an infinitude of galactic wonders](https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/) (2026-12-08)
+- [Recovered files expose years of bar exam tampering in Arkansas](https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/) (2026-12-07)
+- [New obesity drug, retatrutide, confirmed as most powerful yet in head-to-head](https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/) (2026-12-07)
+- [California orders wireless carriers to publish accurate signal strength maps](https://arstechnica.com/tech-policy/2026/12/california-orders-wireless-carriers-to-publish-accurate-signal-strength-maps/) (2026-12-07)
+- [Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz](https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/) (2026-12-07)
 
 </details>
 
 <details>
 <summary>🎓 MIT Technology Review</summary>
 
+- [AI’s cryptography scare exposed a communication problem that isn’t going away](https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/) (2026-12-07)
 - [The Download: OpenAI’s chief scientist has an AI slowdown plan](https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/) (2026-12-07)
 - [OpenAI’s chief scientist: “We must establish a stopping point”](https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/) (2026-12-07)
 - [The Download: Air-breathing satellites and AI’s drug industry takeover](https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/) (2026-12-04)
 - [Here’s how AI is hijacking the drug industry from the inside](https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/) (2026-12-04)
-- [Air-breathing engines are in a race for the lowest Earth orbits](https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/) (2026-12-04)
 
 </details>
 
@@ -64,33 +64,33 @@
 <details>
 <summary>📚 Stack Overflow Blog</summary>
 
+- [The real economics of AI inference](https://stackoverflow.blog/2026/12/08/the-real-economics-of-ai-inference/) (2026-12-08)
+- [Why git blame is not enough to trace a production bug](https://stackoverflow.blog/2026/12/07/why-git-blame-is-not-enough-to-trace-a-production-bug/) (2026-12-07)
 - [AI won't replace project managers, but it is reshaping how work gets done](https://stackoverflow.blog/2026/12/07/ai-won-t-replace-project-managers-but-it-is-reshaping-how-work-gets-done/) (2026-12-07)
 - [Why Most Tabletop Exercises Fail, and What an AI Version Has to Get Right](https://stackoverflow.blog/2026/12/07/why-most-tabletop-exercises-fail-and-what-an-ai-version-has-to-get-right/) (2026-12-07)
 - [Escaping the "large language molasses" of the agentic web](https://stackoverflow.blog/2026/12/04/large-language-molasses-of-the-agentic-web/) (2026-12-04)
-- [Making an AI agent cite a source for every claim](https://stackoverflow.blog/2026/12/03/making-an-ai-agent-cite-a-source-for-every-claim/) (2026-12-03)
-- [Closing the knowledge loop](https://stackoverflow.blog/2026/12/02/closing-the-knowledge-loop/) (2026-12-02)
 
 </details>
 
 <details>
 <summary>👨‍💻 Dev.to</summary>
 
-- [Block disposable emails and VPN signups in Node or Python with one API call](https://dev.to/signetsentry/block-disposable-emails-and-vpn-signups-in-node-or-python-with-one-api-call-mdp) (2026-12-07)
-- [How to Build a Pause & Persistent Settings Menu in Godot 4 (MIT Free Project)](https://dev.to/yaotao3000/how-to-build-a-pause-persistent-settings-menu-in-godot-4-mit-free-project-5cig) (2026-12-07)
-- [Building a Remote Work Dashboard with React and Real Job Data](https://dev.to/alex-kos-443/building-a-remote-work-dashboard-with-react-and-real-job-data-3k0o) (2026-12-07)
-- [# Pythos: From an AI Math Tutor to a Verification-First Reasoning System](https://dev.to/jonscott79/-pythos-from-an-ai-math-tutor-to-a-verification-first-reasoning-system-4i4i) (2026-12-07)
-- [Building a Lean Growth Stack for Climate Tech Startups: A Technical Guide](https://dev.to/kbordoloi_heloix/building-a-lean-growth-stack-for-climate-tech-startups-a-technical-guide-28lp) (2026-12-07)
+- [Django Tutorial #8: Understanding Authentication in Django | Login and User Management](https://dev.to/sp_randhawa/django-tutorial-8-understanding-authentication-in-django-login-and-user-management-2d77) (2026-12-08)
+- [Human in the Loop Is Just Babysitting With a Better Job Title](https://dev.to/yasirurf/human-in-the-loop-is-just-babysitting-with-a-better-job-title-aic) (2026-12-08)
+- [Show DEV: Appraise domain names from your AI agent with the DomainEthos MCP server](https://dev.to/domainethos/show-dev-appraise-domain-names-from-your-ai-agent-with-the-domainethos-mcp-server-le9) (2026-12-08)
+- [Seu agente de IA deve reenviar depois de um timeout?](https://dev.to/knowvore/seu-agente-de-ia-deve-reenviar-depois-de-um-timeout-46l) (2026-12-08)
+- [CISSP vs OSCP vs Security+ (Dec 2026): Live Employer Demand & Median Pay Across 3,781 Security Jobs](https://dev.to/cyberjobscc/cissp-vs-oscp-vs-security-dec-2026-live-employer-demand-median-pay-across-3781-security-jobs-3287) (2026-12-08)
 
 </details>
 
 <details>
 <summary>✍️ Medium - Programming</summary>
 
-- [How do I automatically consolidate duplicate instructions in my AI agent’s knowledge base?](https://medium.com/@izgorodin/how-do-i-automatically-consolidate-duplicate-instructions-in-my-ai-agents-knowledge-base-b1a37561fa1c?source=rss------programming-5) (2026-12-07)
-- [Definitely Not, or Probably Yes: Bloom Filters, Explained](https://medium.com/@cdemir/definitely-not-or-probably-yes-bloom-filters-explained-51dff397766b?source=rss------programming-5) (2026-12-07)
-- [ArrayList! LinkedList! Wait a Minute, Who Are You?!](https://medium.com/@ahmedhesham122000/arraylist-linkedlist-wait-a-minute-who-are-you-78a719752191?source=rss------programming-5) (2026-12-07)
-- [Your Application Is Slow. Do You Really Need to Rewrite It?](https://maheshwarimrinal.medium.com/software-rewrite-vs-performance-optimization-ai-5e07e2bb438b?source=rss------programming-5) (2026-12-07)
-- [7 Programming Legends on AI Coding. Their Predictions Are More Complicated Than You Think.](https://ai.plainenglish.io/7-programming-legends-on-ai-coding-their-predictions-are-more-complicated-than-you-think-6d58815b88fa?source=rss------programming-5) (2026-12-07)
+- [Authentication and Compliance Hydration: An Architectural Review of High-Throughput Casino Nodes](https://medium.com/@chasfrxzq83/authentication-and-compliance-hydration-an-architectural-review-of-high-throughput-casino-nodes-3d7ba04ba700?source=rss------programming-5) (2026-12-08)
+- [Military Homecoming: His Family’s Reaction Says It All! ❤️](https://medium.com/@Militarycoming/military-homecoming-his-familys-reaction-says-it-all-%EF%B8%8F-16e63bb64cd7?source=rss------programming-5) (2026-12-08)
+- [Authentication and Compliance Hydration: An Architectural Review of High-Throughput Casino Nodes](https://medium.com/@ehopocema922/authentication-and-compliance-hydration-an-architectural-review-of-high-throughput-casino-nodes-fe6fe5cab0bf?source=rss------programming-5) (2026-12-08)
+- [Authentication and Compliance Hydration: An Architectural Review of High-Throughput Casino Nodes](https://medium.com/@ukuhonunit206/authentication-and-compliance-hydration-an-architectural-review-of-high-throughput-casino-nodes-38ce1591d550?source=rss------programming-5) (2026-12-08)
+- [git bisect Finds the Bad Commit Faster Than Your Debugger](https://medium.com/@tl77/git-bisect-finds-the-bad-commit-faster-than-your-debugger-ce6c232bd93a?source=rss------programming-5) (2026-12-08)
 
 </details>
 
@@ -119,11 +119,11 @@
 <details>
 <summary>🎮 NVIDIA Blog</summary>
 
+- [American Manufacturing Needs You, NVIDIA’s Suppliers Say](https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/) (2026-12-07)
+- [NVIDIA Open Models Invite Researchers to Break Ground Across Fields](https://blogs.nvidia.com/blog/neurips-open-models-research/) (2026-12-07)
 - [NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’](https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/) (2026-12-03)
 - [Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid](https://blogs.nvidia.com/blog/grid-data-centers/) (2026-12-03)
 - [NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline](https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/) (2026-12-03)
-- [NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench](https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/) (2026-12-03)
-- [‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year](https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/) (2026-12-02)
 
 </details>
 
@@ -295,22 +295,22 @@
 <details>
 <summary>📌 Pinterest Engineering</summary>
 
+- [How Pinterest Scales Safety Measurement Across Thousands of A/B Experiments](https://medium.com/pinterest-engineering/how-pinterest-scales-safety-measurement-across-thousands-of-a-b-experiments-1d588b772f1e?source=rss-ef81ef829bcb------2) (2026-12-07)
 - [Shared Pools, Individual Limits: How Pinterest Budgets AI Tools](https://medium.com/pinterest-engineering/shared-pools-individual-limits-how-pinterest-budgets-ai-tools-d2d35f4390ae?source=rss-ef81ef829bcb------2) (2026-12-01)
 - [Rebuilding Guardian: How Pinterest Upgraded Its Real-Time Abuse Platform to Modern Infrastructure…](https://medium.com/pinterest-engineering/rebuilding-guardian-how-pinterest-upgraded-its-real-time-abuse-platform-to-modern-infrastructure-56e45ee8f471?source=rss-ef81ef829bcb------2) (2026-11-16)
 - [How Pinterest Improved Analytics Agent Compliance with Loop Engineering](https://medium.com/pinterest-engineering/how-pinterest-improved-analytics-agent-compliance-with-loop-engineering-d3c52d0abaa2?source=rss-ef81ef829bcb------2) (2026-11-12)
 - [Safe and Efficient Multi-Epoch Embedding Training](https://medium.com/pinterest-engineering/safe-and-efficient-multi-epoch-embedding-training-103bec2abc83?source=rss-ef81ef829bcb------2) (2026-11-06)
-- [Scaling Model Evaluation at Pinterest with Ray (Part 4)](https://medium.com/pinterest-engineering/scaling-model-evaluation-at-pinterest-with-ray-part-4-4a96cd12cc11?source=rss-ef81ef829bcb------2) (2026-11-04)
 
 </details>
 
 <details>
 <summary>💎 JetBrains Blog</summary>
 
+- [The MPS 2026.3 Early Access Program Has Started](https://blog.jetbrains.com/mps/2026/12/the-mps-2026-3-eap-has-started/) (2026-12-08)
 - [Stop Grepping SQL logs – Ask the Hibernate Debugger Instead](https://blog.jetbrains.com/idea/2026/12/stop-grepping-sql-logs-ask-the-hibernate-debugger-instead/) (2026-12-07)
 - [Rider 2026.3.1 Is Here: Unity for AI Agents, Chrome DevTools for Agents, and Support for Unit Tests in Native Mode for WSL](https://blog.jetbrains.com/dotnet/2026/12/07/rider-263-1/) (2026-12-07)
 - [Test Automation Frameworks in 2026: What The Survey Data Shows](https://blog.jetbrains.com/teamcity/2026/12/test-automation-frameworks/) (2026-12-07)
 - [You Can Now Update the MPS Projectional Agent Toolkit Between Official MPS Releases](https://blog.jetbrains.com/mps/2026/12/mps-projectional-agent-plugin-marketplace/) (2026-12-07)
-- [Java Annotated Monthly – December 2026](https://blog.jetbrains.com/idea/2026/12/java-annotated-monthly-december-2026/) (2026-12-05)
 
 </details>
 
@@ -502,11 +502,11 @@ https://www.twilio.com/en-us/blog/insights/cloud-comms/push-notifications-vs-sms
 <details>
 <summary>⚡ Zapier Blog</summary>
 
-- [The 6 best AI image generators in 2027](https://zapier.com/blog/best-ai-image-generator) (2026-12-07)
+- [ChatGPT automation: How to use the Zapier ChatGPT integration (GPT-6 + more)](https://zapier.com/blog/automate-chatgpt) (2026-12-07)
+- [The 6 best Pipedream alternatives in 2027](https://zapier.com/blog/pipedream-alternatives) (2026-12-07)
+- [Behind the scenes on AutomationBench 1.5](https://zapier.com/blog/behind-the-scenes-automationbench-1-5) (2026-12-07)
 - [The 4 best ChatGPT alternatives in 2027](https://zapier.com/blog/chatgpt-alternatives) (2026-12-07)
-- [The 8 best enterprise workflow automation platforms in 2027](https://zapier.com/blog/enterprise-workflow-automation) (2026-12-07)
-- [The 7 best URL shorteners in 2027](https://zapier.com/blog/best-url-shorteners) (2026-12-04)
-- [Workers spend less time fixing AI workslop than a year ago, but fewer say AI boosts their productivity](https://zapier.com/blog/ai-workslop) (2026-12-04)
+- [Introducing AutomationBench 1.5: which AI models can you actually rely on?](https://zapier.com/blog/introducing-automationbench-1-5) (2026-12-07)
 
 </details>
 
@@ -568,11 +568,11 @@ https://www.twilio.com/en-us/blog/insights/cloud-comms/push-notifications-vs-sms
 <details>
 <summary>🤗 Hugging Face</summary>
 
+- [Post-quantum SSH on the Hub](https://huggingface.co/blog/ssh-post-quantum) (2026-12-08)
 - [Harness Adapters for All, Now!](https://huggingface.co/blog/harness-adapters-for-all) (2026-12-07)
 - [Ash: a leading Physical AI model built for the edge](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model) (2026-12-04)
 - [Welcome Qwen 4: Cutting-edge intelligence on-device](https://huggingface.co/blog/qwen4) (2026-12-04)
 - [Molmo 3: Bringing 3D understanding and grounding to an open vision-language model](https://huggingface.co/blog/allenai/molmo3) (2026-12-03)
-- [VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs](https://huggingface.co/blog/qvac/visionpsy2-blog) (2026-12-03)
 
 </details>
 
@@ -628,17 +628,6 @@ https://www.twilio.com/en-us/blog/insights/cloud-comms/push-notifications-vs-sms
 - [Distill Hiatus](https://distill.pub/2021/distill-hiatus) (2021-07-02)
 - [Adversarial Reprogramming of Neural Cellular Automata](https://distill.pub/selforg/2021/adversarial) (2021-05-06)
 - [Weight Banding](https://distill.pub/2020/circuits/weight-banding) (2021-04-08)
-
-</details>
-
-<details>
-<summary>🧠 DeepMind Blog</summary>
-
-- [CellGemma: Predicting cell responses to help accelerate cancer research](https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/) (2026-12-01)
-- [Accurate scientific data curation and citation verification with Google Antigravity](https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/) (2026-12-01)
-- [From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity](https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/) (2026-11-24)
-- [Finding faster quantum algorithms with agents and formal verification](https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/) (2026-11-23)
-- [Introducing Gemini 4 Neon](https://deepmind.google/blog/introducing-gemini-4-neon/) (2026-11-18)
 
 </details>
 <!-- BLOG-POST-LIST:END -->
