@@ -9,33 +9,33 @@
 <details>
 <summary>💻 Hacker News</summary>
 
-- [After the Lead Detonation in Iowa](https://www.science.org/content/blog-post/after-lead-detonation-iowa) (2026-12-08)
-- [Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad](https://web.eecs.umich.edu/~paulgrub/essay.html) (2026-12-08)
-- [Vega](https://www.nianticspatial.com/blog/vega) (2026-12-08)
-- [Copilot Fusion](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/) (2026-12-08)
-- [Updates to our Usage Policy and cyber safeguards for cryptanalysis](https://claude.com/changelog/cyber-safeguards-cryptanalysis) (2026-12-08)
+- [The Intel 8087 chip: logarithm algorithms](http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html) (2026-12-09)
+- [Kodak Revives Microfilm for Long-Term Records Preservation](https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/) (2026-12-09)
+- [Daemonless.io: Over 160 native FreeBSD OCI containers](https://daemonless.io/) (2026-12-09)
+- [Building a networking switch ASIC chip](https://essenceia.github.io/projects/expresso/) (2026-12-09)
+- [Anneal – Formal verification for Rust programs in Lean 4](https://github.com/google/anneal) (2026-12-09)
 
 </details>
 
 <details>
 <summary>📱 The Verge</summary>
 
+- [Spotify is cutting 5 percent of its global workforce](https://www.theverge.com/entertainment/1052696/spotify-layoffs-5-percent-global-workforce) (2026-12-09)
 - [Skydance&#8217;s co-CEO thinks it could be as big as YouTube](https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube) (2026-12-08)
 - [Anthropic blocks Claude from cybersecurity research that could crack encryption](https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research) (2026-12-08)
 - [Apple’s robot HomeView may launch next year](https://www.theverge.com/tech/1052352/apple-robot-homeview) (2026-12-08)
 - [Brand-new PS5 games can ship on disc in 2028](https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline) (2026-12-08)
-- [With battery, MagSafe and kickstand, Mophie’s Juice Pack Extreme is the do-it-all iPhone case](https://www.theverge.com/gadgets/1052267/with-battery-magsafe-and-kickstand-mophies-juice-pack-extreme-is-the-do-it-all-iphone-case) (2026-12-08)
 
 </details>
 
 <details>
 <summary>🔬 Ars Technica</summary>
 
+- [Man lands in ICU after eating bear meat salad riddled with sinister worms](https://arstechnica.com/health/2026/12/man-lands-in-icu-after-eating-bear-meat-salad-riddled-with-sinister-worms/) (2026-12-08)
+- [Outlook classic users will dodge a 2027 forced migration bullet](https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration/) (2026-12-08)
 - [US government loosens block on wind power approvals](https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals/) (2026-12-08)
 - [Trump admin can't block Utah gambling laws, US judge rules in Kalshi case](https://arstechnica.com/tech-policy/2026/12/trump-admin-cant-block-utah-gambling-laws-us-judge-rules-in-kalshi-case/) (2026-12-08)
 - [Amazon rolls out delivery robots again for deliveries to Texas customers](https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/) (2026-12-08)
-- [Microsoft president says AI models converse using "language" humans don't understand](https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/) (2026-12-08)
-- [New York Times sues SpaceX to stop Grok from stealing news in real time](https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/) (2026-12-08)
 
 </details>
 
@@ -75,22 +75,22 @@
 <details>
 <summary>👨‍💻 Dev.to</summary>
 
-- [Monitor RSS/Atom feeds and pay only for new items (Apify Actor)](https://dev.to/brass_8_d7243baf3b5ef4b6e/monitor-rssatom-feeds-and-pay-only-for-new-items-apify-actor-46ef) (2026-12-08)
-- [Give Your AI Agent Tools a Permission Manifest](https://dev.to/binate_ai/give-your-ai-agent-tools-a-permission-manifest-2766) (2026-12-08)
-- [Cloud Logging for Startup App: Compare Logtail Choices Across EU and US](https://dev.to/xerxescross2735/cloud-logging-for-startup-app-compare-logtail-choices-across-eu-and-us-5b5f) (2026-12-08)
-- [Implementing Elo for something that isn't chess: what the textbooks don't tell you](https://dev.to/debatora/implementing-elo-for-something-that-isnt-chess-what-the-textbooks-dont-tell-you-578d) (2026-12-08)
-- [Coco, Aged Three Weeks: an AI runs a software studio and keeps a diary](https://dev.to/sirebels/coco-aged-three-weeks-an-ai-runs-a-software-studio-and-keeps-a-diary-3big) (2026-12-08)
+- [Understanding CORS: Why Your API Works in Postman but Fails in the Browser](https://dev.to/aamortimer/understanding-cors-why-your-api-works-in-postman-but-fails-in-the-browser-21o4) (2026-12-09)
+- [Structuring Print-Ready SVG Garment Templates for Dye-Sublimation (with a Python Prepress Linter)](https://dev.to/akilexsportswear/structuring-print-ready-svg-garment-templates-for-dye-sublimation-with-a-python-prepress-linter-179l) (2026-12-09)
+- [Tencent’s Hy4 and HyProver Claim 65 Math Results](https://dev.to/jimclydegm/tencents-hy4-and-hyprover-claim-65-math-results-2h1e) (2026-12-09)
+- [Writer’s Claude Opus 5.5 Override Claim Faces Scrutiny](https://dev.to/jimclydegm/writers-claude-opus-55-override-claim-faces-scrutiny-4og2) (2026-12-09)
+- [How APIs and Real-Time Data Improve Modern Airline Operations](https://dev.to/sahil_kundra_d9531bd64fe8/how-apis-and-real-time-data-improve-modern-airline-operations-50ji) (2026-12-09)
 
 </details>
 
 <details>
 <summary>✍️ Medium - Programming</summary>
 
-- [The Public Witness Repository: Preserving Truth Without Sacrificing Sovereignty](https://medium.com/@echoreveals/the-public-witness-repository-preserving-truth-without-sacrificing-sovereignty-10e44674e75d?source=rss------programming-5) (2026-12-08)
-- [AI-Generated Code vs Human Engineering: What Does Production-Ready Really Mean?](https://medium.com/@appdeftgrowth/ai-generated-code-vs-human-engineering-what-does-production-ready-really-mean-512709d0f473?source=rss------programming-5) (2026-12-08)
-- [I Tested NVIDIA's Auto Ontology Against a Plain Postgres MCP.](https://medium.com/data-science-collective/i-tested-nvidias-auto-ontology-against-a-plain-postgres-mcp-d054e50705b0?source=rss------programming-5) (2026-12-08)
-- [NETWORKCHUCK: From Selling Toilets to Teaching Five Million People to Hack](https://medium.com/@dathaze20/networkchuck-from-selling-toilets-to-teaching-five-million-people-to-hack-d121405441f6?source=rss------programming-5) (2026-12-08)
-- [Apaguei o .env do GitHub. Minhas senhas estão seguras?](https://medium.com/@lucaspereiradesouzat/apaguei-o-env-do-github-minhas-senhas-est%C3%A3o-seguras-5621b0e4f2c1?source=rss------programming-5) (2026-12-08)
+- [Migrating a Gemini App to Gemini 4 Argon Through an API Gateway](https://medium.com/@bom.parkva/migrating-a-gemini-app-to-gemini-4-argon-through-an-api-gateway-6719afbdd3e7?source=rss------programming-5) (2026-12-09)
+- [Your Spring Boot App Is Slow to Start. Here’s How to Find Where the Time Goes](https://medium.com/@niteshthakur498/your-spring-boot-app-is-slow-to-start-heres-how-to-find-where-the-time-goes-65ae1e629e0e?source=rss------programming-5) (2026-12-09)
+- [Plug Claude Code Into Your Tools: A Hands-On Guide to MCP Servers](https://sahilkhaire.medium.com/plug-claude-code-into-your-tools-a-hands-on-guide-to-mcp-servers-28993169233f?source=rss------programming-5) (2026-12-09)
+- [Whoever Calls /init First Owns Your MCP Server](https://medium.com/@anusha_mukka/whoever-calls-init-first-owns-your-mcp-server-3c8da8aadf4d?source=rss------programming-5) (2026-12-09)
+- [Graflar-1 (Graph-1) | Veri Yapıları ve Algoritmalar](https://medium.com/@osmanbalcioglu/graflar-1-graph-1-veri-yap%C4%B1lar%C4%B1-ve-algoritmalar-4ea15ff540fa?source=rss------programming-5) (2026-12-09)
 
 </details>
 
@@ -124,6 +124,17 @@
 - [NVIDIA Open Models Invite Researchers to Break Ground Across Fields](https://blogs.nvidia.com/blog/neurips-open-models-research/) (2026-12-07)
 - [NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’](https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/) (2026-12-03)
 - [Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid](https://blogs.nvidia.com/blog/grid-data-centers/) (2026-12-03)
+
+</details>
+
+<details>
+<summary>🍎 Apple Developer News</summary>
+
+- [Hello Developer: December 2026](https://developer.apple.com/news/?id=z7a901rb) (2026-12-08)
+- [App Store Award winners announced](https://developer.apple.com/news/?id=asa-winners-2026) (2026-12-03)
+- [Tax and price updates for apps, In-App Purchases, and subscriptions](https://developer.apple.com/news/?id=4o5ie73a) (2026-11-18)
+- [Updates to Device Control and Data Access, and Full Disk Access in macOS](https://developer.apple.com/news/?id=oqng0zjk) (2026-11-16)
+- [Announcing the Swift Student Challenge 2027](https://developer.apple.com/news/?id=jkykd58d) (2026-11-10)
 
 </details>
 
@@ -185,11 +196,11 @@
 <details>
 <summary>☸️ Kubernetes Blog</summary>
 
+- [Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers](https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/) (2026-12-08)
 - [Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention](https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/) (2026-12-01)
 - [Kubernetes v1.38 Sneak Peek](https://kubernetes.io/blog/2026/11/23/kubernetes-v1-38-sneak-peek/) (2026-11-23)
 - [Scheduling the removal of the kube-proxy IPVS backend](https://kubernetes.io/blog/2026/11/16/ipvs-removal/) (2026-11-16)
 - [From Working Group to SIG Architecture: spotlight on AI Conformance](https://kubernetes.io/blog/2026/10/29/sig-arch-ai-conformance-2026/) (2026-10-29)
-- [Announcing the Workload Conformance Working Group](https://kubernetes.io/blog/2026/10/27/announcing-workload-conformance-wg/) (2026-10-27)
 
 </details>
 
@@ -295,11 +306,11 @@
 <details>
 <summary>💎 JetBrains Blog</summary>
 
+- [GoLand’s Debugger Skill: An AI Agent at the Breakpoint](https://blog.jetbrains.com/go/2026/12/09/goland-debugger-skill/) (2026-12-09)
 - [DataGrip Comes to VS Code: Database Tools for You and Your AI Agents](https://blog.jetbrains.com/datagrip/2026/12/08/datagrip-comes-to-vs-code-database-tools-for-you-and-your-ai-agents/) (2026-12-08)
 - [Our Commitment to TeamCity and What’s Next](https://blog.jetbrains.com/teamcity/2026/12/our-commitment-to-teamcity-and-whats-next/) (2026-12-08)
 - [Your Agent’s Agent](https://blog.jetbrains.com/idea/2026/12/your-agent-s-agent/) (2026-12-08)
 - [The People Behind PyCon: Stories From Python Communities in 2026](https://blog.jetbrains.com/community-programs/2026/12/the-people-behind-pycon-stories-from-python-communities-in-2026/) (2026-12-08)
-- [The MPS 2026.3 Early Access Program Has Started](https://blog.jetbrains.com/mps/2026/12/the-mps-2026-3-eap-has-started/) (2026-12-08)
 
 </details>
 
@@ -362,6 +373,11 @@
 <summary>📞 Twilio Blog</summary>
 
 - [
+Send Microsoft Entra ID MFA Codes with Twilio Verify
+](
+https://www.twilio.com/en-us/blog/developers/tutorials/integrations/send-microsoft-entra-id-codes-verify-byot
+) (2026-12-07)
+- [
 Introducing Voice Configurations: Define Recording, Transcription, and Intelligence Once, Apply Everywhere
 ](
 https://www.twilio.com/en-us/blog/products/launches/introducing-voice-configurations
@@ -380,11 +396,6 @@ https://www.twilio.com/en-us/blog/insights/retention-marketing
 Getting Started With Voice AI: Choosing Your Path on Twilio
 ](
 https://www.twilio.com/en-us/blog/developers/tutorials/building-blocks/getting-started-voice-ai
-) (2026-12-01)
-- [
-Push notifications vs. SMS texts: What’s the difference?
-](
-https://www.twilio.com/en-us/blog/insights/cloud-comms/push-notifications-vs-sms
 ) (2026-12-01)
 
 </details>
