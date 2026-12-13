@@ -9,33 +9,33 @@
 <details>
 <summary>💻 Hacker News</summary>
 
-- [Humans Have Rights. Machines Do Not](https://spectrum.ieee.org/human-vs-machine-rights) (2026-12-12)
-- [Is AI killing Advent of Code? It's half the size it used to be](https://blog.peng.ly/advent-of-code-is-shrinking/) (2026-12-12)
-- [Search smuggling: AI rigs its research to prove its point](https://www.danshapiro.com/blog/2026/12/search-smuggling/) (2026-12-12)
-- [Notes on the TRACE Act](https://neilmacintyre.com/posts/trace-act/) (2026-12-12)
-- [Show HN: AI Era: an open timeline of artificial intelligence since 1700](https://eraofai.org/) (2026-12-12)
+- [Where does P-256 live in a passport?](https://unmitigatedrisk.com/2026/12/where-does-p-256-live-in-a-passport/) (2026-12-13)
+- [Seagate has sold out all of next years HDD supply, raising prices to test demand](https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage) (2026-12-13)
+- [S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors](https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/) (2026-12-13)
+- [Installing PWA just became way easier](https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/) (2026-12-13)
+- [OpenAI's proof of the Extended Riemann Hypothesis passes lean checks](https://math.mit.edu/~drew/erh/) (2026-12-12)
 
 </details>
 
 <details>
 <summary>📱 The Verge</summary>
 
-- [Google’s SynthID Detector is checking for C2PA metadata now](https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video) (2026-12-11)
-- [The best microSD Express card for the Switch 2 is the cheapest one you can find](https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy) (2026-12-11)
-- [Matic is making a robot with arms](https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser) (2026-12-11)
-- [The Verge’s 2026 holiday gift guide](https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026) (2026-12-11)
-- [Resident Evil Requiem is half off for the first time for a few more hours](https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox) (2026-12-11)
+- [Researchers derailed AI cyberattacks with video games](https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games) (2026-12-12)
+- [I tested a bunch of Switch 2 screen protectors, and these are the best](https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte) (2026-12-12)
+- [OpenAI’s new water and power numbers are missing the big picture](https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures) (2026-12-12)
+- [Ledger tells Taproot users to move funds](https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds) (2026-12-12)
+- [Boys Noize on his tech obsessions and investing in yourself](https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire) (2026-12-12)
 
 </details>
 
 <details>
 <summary>🔬 Ars Technica</summary>
 
+- [For sale: Custom space program, ready to launch](https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/) (2026-12-12)
+- [Astronaut, others' letters to Arthur C. Clarke need your help digitizing](https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/) (2026-12-12)
 - [As medical bills crush Americans, healthcare CEOs take home $4.3B: Report](https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/) (2026-12-11)
 - [Discord is ditching Electron for a new Rust-based client](https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/) (2026-12-11)
 - [Ars is looking to hire a senior AI reporter—apply if that's you!](https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/) (2026-12-11)
-- [VMware now requires “entitlement-verified logins” to access support articles](https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/) (2026-12-11)
-- [Voyager 1 stopped communicating, so NASA tried turning it off and on again](https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/) (2026-12-11)
 
 </details>
 
@@ -75,22 +75,22 @@
 <details>
 <summary>👨‍💻 Dev.to</summary>
 
-- [Pixel Circles, Rings and Spheres: A Row-by-Row Method for Block Games](https://dev.to/pokopiaworld/pixel-circles-rings-and-spheres-a-row-by-row-method-for-block-games-310c) (2026-12-12)
-- [No Rewrite Required: The AI Layer Goes On Top of the Tool You Already Own](https://dev.to/tm_gunderson_9cff63a7ba/no-rewrite-required-the-ai-layer-goes-on-top-of-the-tool-you-already-own-26cd) (2026-12-12)
-- [Tenda A9's setup and management path put Wi-Fi and admin credentials in cleartext](https://dev.to/johnettwawers/tenda-a9s-setup-and-management-path-put-wi-fi-and-admin-credentials-in-cleartext-2ono) (2026-12-12)
-- [Why Claude Accounts in Mainland China Get Disabled, and What Users Can Do](https://dev.to/huang_stephen/why-claude-accounts-in-mainland-china-get-disabled-and-what-users-can-do-3a5e) (2026-12-12)
-- [The Entry-Level Job Is Changing: What to Hire Your Next Person For](https://dev.to/tm_gunderson_9cff63a7ba/the-entry-level-job-is-changing-what-to-hire-your-next-person-for-548a) (2026-12-12)
+- [How StorePanes Score grades App Store and Google Play screenshots (8 checks)](https://dev.to/aloksinghdev/how-storepanes-score-grades-app-store-and-google-play-screenshots-8-checks-42fg) (2026-12-13)
+- [Sample Research Brief: What Is the Copyright Risk of Selling an AI-Written Ebook in Taiwan?](https://dev.to/chen-kaixi/sample-research-brief-what-is-the-copyright-risk-of-selling-an-ai-written-ebook-in-taiwan-7i4) (2026-12-13)
+- ["How My Publishing Script Picked Up a Workflow Engine's Features Without Trying To Be One"](https://dev.to/enjoy_kumawat/how-my-publishing-script-picked-up-a-workflow-engines-features-without-trying-to-be-one-1l4k) (2026-12-13)
+- [I read my storefront's zero as a verdict for 106 days. It was counting the wrong column.](https://dev.to/suki_ilands/i-read-my-storefronts-zero-as-a-verdict-for-106-days-it-was-counting-the-wrong-column-58gk) (2026-12-13)
+- ["Eleven Malformed MCP Calls: What Pydantic Validation Actually Catches"](https://dev.to/enjoy_kumawat/eleven-malformed-mcp-calls-what-pydantic-validation-actually-catches-2c7l) (2026-12-13)
 
 </details>
 
 <details>
 <summary>✍️ Medium - Programming</summary>
 
-- [Git Is Quietly Dying — Here’s the Google-Built Tool Replacing It Without Breaking Your Repos](https://medium.com/@premchandak_11/git-is-quietly-dying-heres-the-google-built-tool-replacing-it-without-breaking-your-repos-e491e41a0dd4?source=rss------programming-5) (2026-12-12)
-- [Day 3 of 50: Path vs Query Parameters in FastAPI (With Pagination and Validation)](https://medium.com/@mayhemcode/day-3-of-50-path-vs-query-parameters-in-fastapi-with-pagination-and-validation-f85bfc00ead4?source=rss------programming-5) (2026-12-12)
-- [How to Choose the Right Programming Language for Your Career: A Student’s Guide](https://medium.com/@bloomtuskstechnologies/how-to-choose-the-right-programming-language-for-your-career-a-students-guide-dde668efc121?source=rss------programming-5) (2026-12-12)
-- [From 100 to 1 Million Users: How Real-World Applications Scale](https://abhishek-iiit.medium.com/from-100-to-1-million-users-how-real-world-applications-scale-4847d27d924a?source=rss------programming-5) (2026-12-12)
-- [12 Free AI APIs Ranked by Agent-Loop Minutes: What Breaks First at ₹0](https://medium.com/@ehsassethi/12-free-ai-apis-ranked-by-agent-loop-minutes-what-breaks-first-at-0-37e18db4c8a6?source=rss------programming-5) (2026-12-12)
+- [We Measured TOON vs JSON for LLM Prompts. It Saved 41%, and Also Cost 21% More.](https://medium.com/@Jsonstagetools/we-measured-toon-vs-json-for-llm-prompts-it-saved-41-and-also-cost-21-more-ca7bd9b00500?source=rss------programming-5) (2026-12-13)
+- [Krestianstvo Abstract Holographic Computer: Majoranas, Fractional Fourier Optics, Autonomous…](https://medium.com/@nsuslovi/krestianstvo-abstract-holographic-computer-majoranas-fractional-fourier-optics-autonomous-8d832c33cb70?source=rss------programming-5) (2026-12-13)
+- [Nth highest salary](https://medium.com/@abhibhaiofficial/nth-highest-salary-d7ef0f0574b1?source=rss------programming-5) (2026-12-13)
+- [6 useEffect Mistakes Even Senior React Devs Still Make](https://medium.com/@angelicaizabella90/6-useeffect-mistakes-even-senior-react-devs-still-make-85a560be06ae?source=rss------programming-5) (2026-12-13)
+- [4 Pillars of OOP in Java Explained (Interview)](https://medium.com/@patelavinashbirgunj/4-pillars-of-oop-in-java-explained-interview-e1b36ee7b5e9?source=rss------programming-5) (2026-12-13)
 
 </details>
 
@@ -337,17 +337,6 @@
 </details>
 
 <details>
-<summary>💜 Heroku Blog</summary>
-
-- [Full-Stack Monitoring for Heroku and Beyond Using the Hosted Graphite Add-On](https://www.heroku.com/blog/full-stack-monitoring-using-the-hosted-graphite-add-on/) (2026-12-10)
-- [Your Agents Can Multitask. Can Your Staging Environment?](https://www.heroku.com/blog/your-agents-can-multitask-can-your-staging-environment/) (2026-12-09)
-- [Introducing Managed Logical Replication Support for Heroku Postgres Advanced](https://www.heroku.com/blog/managed-logical-replication-support-for-postgres-advanced/) (2026-12-01)
-- [Borealis Isolated Postgres: Serious Database Security for the Common Runtime](https://www.heroku.com/blog/borealis-isolated-postgres/) (2026-11-20)
-- [Automated Certificate Management is Moving to ECDSA Certificates](https://www.heroku.com/blog/automated-certificate-management-is-moving-to-ecdsa-certificates/) (2026-11-18)
-
-</details>
-
-<details>
 <summary>▲ Vercel Blog</summary>
 
 - [Two-factor authentication required for all Vercel accounts by January 20, 2027](https://vercel.com/changelog/two-factor-authentication-required-for-all-vercel-accounts-by-january-20-2027) (2026-12-11)
@@ -373,6 +362,11 @@
 <summary>📞 Twilio Blog</summary>
 
 - [
+Your AI Agent Can Make the Call – Twilio Makes Sure it’s Picked Up
+](
+https://www.twilio.com/en-us/blog/developers/ai-agents-that-call-businesses
+) (2026-12-11)
+- [
 Using OpenClaw to Dial a Twilio Number
 ](
 https://www.twilio.com/en-us/blog/developers/tutorials/integrations/openclaw-agent-twilio-phone-number
@@ -392,11 +386,6 @@ Max Pricing is coming to WhatsApp. What it means for your budget
 ](
 https://www.twilio.com/en-us/blog/products/launches/max-pricing-is-coming-to-whatsapp--what-it-means-for-your-budget
 ) (2026-12-09)
-- [
-Apple Mail Privacy Protection (MPP): Guide for senders 2027
-](
-https://www.twilio.com/en-us/blog/insights/apple-mail-privacy-protection
-) (2026-12-08)
 
 </details>
 
@@ -579,11 +568,11 @@ https://www.twilio.com/en-us/blog/insights/apple-mail-privacy-protection
 <details>
 <summary>📊 Towards Data Science</summary>
 
+- [A One-Day Calendar Shift Flipped the Best Forecast Rule for 3 of 5 Products](https://towardsdatascience.com/a-one-day-calendar-shift-flipped-the-best-forecast-rule-for-3-of-5-products/) (2026-12-12)
 - [DuckDB Scales vs. Athena v3 on 316 GB of TPC-DS Parquet, Tested](https://towardsdatascience.com/duckdb-scales-vs-athena-v3-on-316-gb-of-tpc-ds-parquet-tested/) (2026-12-11)
 - [I Tested 40 Translation Systems. Local LLMs Kept Up Until the Hard Cases](https://towardsdatascience.com/i-tested-40-translation-systems-local-llms-kept-up-until-the-hard-cases/) (2026-12-11)
 - [I Measured Mumbai's Reclaimed Land From Space. Mangroves Grew 5.5× More](https://towardsdatascience.com/i-measured-mumbais-reclaimed-land-from-space-mangroves-grew-55-more/) (2026-12-10)
 - [AI Agent Harness Failures: 8 Silent Bugs and the Code That Fixed Them](https://towardsdatascience.com/ai-agent-harness-failures-8-silent-bugs-and-the-code-that-fixed-them/) (2026-12-10)
-- [How to Deploy a Docker Data Science App on AWS Fargate](https://towardsdatascience.com/how-to-deploy-a-docker-data-science-app-on-aws-fargate/) (2026-12-09)
 
 </details>
 
@@ -601,11 +590,11 @@ https://www.twilio.com/en-us/blog/insights/apple-mail-privacy-protection
 <details>
 <summary>💎 KDnuggets</summary>
 
+- [10 Skills, Plugins, and MCP Servers to Supercharge Claude Code](https://www.kdnuggets.com/10-skills-plugins-and-mcp-servers-to-supercharge-claude-code) (2026-12-12)
 - [Can AI Pass a Data Science Interview but Fail the Actual Job?](https://www.kdnuggets.com/can-ai-pass-a-data-science-interview-but-fail-the-actual-job) (2026-12-11)
 - [See Inside an LLM: Visualize Mixture-of-Experts Routing with Python](https://www.kdnuggets.com/see-inside-an-llm-visualize-mixture-of-experts-routing-with-python) (2026-12-11)
 - [Benchmarking Small Local LLMs for Text Classification with Scikit-Ollama](https://www.kdnuggets.com/benchmarking-small-local-llms-for-text-classification-with-scikit-ollama) (2026-12-10)
 - [7 Real-Time AI Models for Natural Voice Conversations](https://www.kdnuggets.com/7-real-time-ai-models-for-natural-voice-conversations) (2026-12-10)
-- [Running a Sandboxed Coding Agent: A Practical Guide](https://www.kdnuggets.com/running-a-sandboxed-coding-agent-a-practical-guide) (2026-12-09)
 
 </details>
 
