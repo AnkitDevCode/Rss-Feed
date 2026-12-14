@@ -9,44 +9,44 @@
 <details>
 <summary>💻 Hacker News</summary>
 
-- [Ask HN: What are you working on? (December 2026)](https://news.ycombinator.com/item?id=50880426) (2026-12-13)
-- [Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release](https://gravitylinux.org/blog/m4-release/) (2026-12-13)
-- [AI is writing the equivalent of the public internet every 15 days](https://www.sid.ai/research/llm-output-vs-human-text) (2026-12-13)
-- [Google Fi adds Verizon as a second 5G network](https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/) (2026-12-13)
-- [Consider the Lobster (2004) [pdf]](https://www.columbia.edu/~col8/lobsterarticle.pdf) (2026-12-13)
+- [Advent of NT4](https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html) (2026-12-14)
+- [Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log](https://github.com/google-antigravity/antigravity-cli/issues/1641) (2026-12-14)
+- [TortillaGit: TortoiseGit for Everyone!](https://tortillagit.org) (2026-12-14)
+- [Photographic VR at 30 FPS on a 90 MHz Pentium in 1994](https://colo.to/vtv.html) (2026-12-14)
+- [Be sure to clean up your SPF records when moving hosts](https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/) (2026-12-14)
 
 </details>
 
 <details>
 <summary>📱 The Verge</summary>
 
+- [The best games of 2026](https://www.theverge.com/entertainment/1048609/best-games-2026) (2026-12-14)
+- [Xbox walks back profanity suspensions over GTA 6 achievement](https://www.theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban) (2026-12-14)
 - [Justice made more music for GTA VI than the rest of their albums combined](https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview) (2026-12-13)
 - [Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays](https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026) (2026-12-13)
 - [My favorite albums of 2026](https://www.theverge.com/entertainment/1055235/best-albums-of-2026) (2026-12-13)
-- [Sega wants players to vote on what franchise to bring back in 2027](https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027) (2026-12-13)
-- [Boox’s Picco takes the tiny e-reader crown](https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on) (2026-12-13)
 
 </details>
 
 <details>
 <summary>🔬 Ars Technica</summary>
 
+- [AI vultures devour remains of bankrupt companies and feast on employee data](https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/) (2026-12-14)
 - [El Niños can trigger disease outbreaks. Can surveillance get ahead of it?](https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/) (2026-12-13)
 - [For sale: Custom space program, ready to launch](https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/) (2026-12-12)
 - [Astronaut, others' letters to Arthur C. Clarke need your help digitizing](https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/) (2026-12-12)
 - [As medical bills crush Americans, healthcare CEOs take home $4.3B: Report](https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/) (2026-12-11)
-- [Discord is ditching Electron for a new Rust-based client](https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/) (2026-12-11)
 
 </details>
 
 <details>
 <summary>🎓 MIT Technology Review</summary>
 
+- [Doctors are getting paid $500 an hour to create AI clones of themselves](https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/) (2026-12-14)
 - [Why dim software factories are the way forward](https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/) (2026-12-11)
 - [The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan](https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/) (2026-12-11)
 - [Four not-quite-breakthroughs that will shape 2027](https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/) (2026-12-11)
 - [AI is infiltrating IVF. We don’t know if it’s actually helping.](https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/) (2026-12-11)
-- [The Download: An AI doomsday forecast and the end of gas stations](https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/) (2026-12-10)
 
 </details>
 
@@ -75,22 +75,22 @@
 <details>
 <summary>👨‍💻 Dev.to</summary>
 
-- [serde(default) covers a missing field, not a null one. One streamed tool-call chunk ended a Goose turn on that difference.](https://dev.to/sarthak_bhardwaj_05aba55d/serdedefault-covers-a-missing-field-not-a-null-one-one-streamed-tool-call-chunk-ended-a-goose-37jj) (2026-12-13)
-- [Bare-metal programming vs an RTOS: when and why to use each](https://dev.to/embeddskills_50e419edd868/bare-metal-programming-vs-an-rtos-when-and-why-to-use-each-13ck) (2026-12-13)
-- [AWS re:Invent: ReCap de accesibilidad](https://dev.to/aws-builders/aws-reinvent-recap-de-accesibilidad-4cbe) (2026-12-13)
-- [Your agent does not need eyes: agent-desktop reads the accessibility tree instead of screenshots](https://dev.to/ryan2027/your-agent-does-not-need-eyes-agent-desktop-reads-the-accessibility-tree-instead-of-screenshots-16h5) (2026-12-13)
-- [Dioptra: pay-per-call XRPL token risk data for AI agents, over x402 in RLUSD](https://dev.to/dioptraxrpl/dioptra-pay-per-call-xrpl-token-risk-data-for-ai-agents-over-x402-in-rlusd-1a6h) (2026-12-13)
+- [Ten times narrower earns ten times the fee share, while the price stays inside](https://dev.to/autocatsol/ten-times-narrower-earns-ten-times-the-fee-share-while-the-price-stays-inside-2h1c) (2026-12-14)
+- [Building a Tactile 3D Wax-Sealed Winter Envelope & Zero-Login Holiday Tree with Vanilla Canvas + WebGL2](https://dev.to/hex_builder/building-a-tactile-3d-wax-sealed-winter-envelope-zero-login-holiday-tree-with-vanilla-canvas--4lmm) (2026-12-14)
+- [Using ViewState Markers to Find Classic ASP.NET Applications](https://dev.to/andreagomez/using-viewstate-markers-to-find-classic-aspnet-applications-4k2g) (2026-12-14)
+- [n8n adds three agent channels, while Agents remain in preview](https://dev.to/delimitter/n8n-adds-three-agent-channels-while-agents-remain-in-preview-3ngi) (2026-12-14)
+- [Why Mutable Interactors Cause Subtle Bugs in Rails (And How SolidInteractor Fixes It)](https://dev.to/eugene_do/why-mutable-interactors-cause-subtle-bugs-in-rails-and-how-solidinteractor-fixes-it-5g78) (2026-12-14)
 
 </details>
 
 <details>
 <summary>✍️ Medium - Programming</summary>
 
-- [This incredible open-source image tool cuts your Claude costs by 70%](https://medium.com/coding-beauty/pxpipe-tool-648cb051793e?source=rss------programming-5) (2026-12-13)
-- [Do every PDF job in your browser, free, with BentoPDF](https://medium.com/@karanluthra.inbox/do-every-pdf-job-in-your-browser-free-with-bentopdf-f87e5f16032a?source=rss------programming-5) (2026-12-13)
-- [Change Text Case Anywhere: A Cheat Sheet for Word, Excel, Google Docs and Code](https://medium.com/@eventstar374/change-text-case-anywhere-a-cheat-sheet-for-word-excel-google-docs-and-code-61670d311d5e?source=rss------programming-5) (2026-12-13)
-- [The Upside-Down USB Plug Wasn’t a Mistake — It Was a Budget](https://medium.com/it-chronicles/the-upside-down-usb-plug-wasnt-a-mistake-it-was-a-budget-c1a02e50d8c8?source=rss------programming-5) (2026-12-13)
-- [Array Destructuring in PHP: The [$a, $b] = … Patterns Worth Using](https://medium.com/@annxsa/array-destructuring-in-php-the-a-b-patterns-worth-using-2494153fca45?source=rss------programming-5) (2026-12-13)
+- [10 Advanced Spring Boot Transaction Interview Questions Every Senior Java Engineer Should Practice](https://medium.com/@prodrescue_engineering/10-advanced-spring-boot-transaction-interview-questions-every-senior-java-engineer-should-practice-58d4168aa06b?source=rss------programming-5) (2026-12-14)
+- [Qwen vs DeepSeek vs Llama for Python: Which Local AI Model Is Best?](https://medium.com/@rothyyorn999/qwen-vs-deepseek-vs-llama-for-python-which-local-ai-model-is-best-c2b73aceb701?source=rss------programming-5) (2026-12-14)
+- [7 More Security Mistakes Developers Make](https://medium.com/@rothyyorn99/7-more-security-mistakes-developers-make-e4f587d5928a?source=rss------programming-5) (2026-12-14)
+- [LLM Structured Outputs: Get Clean JSON Every Time](https://medium.com/@asuraxshadow/llm-structured-outputs-get-clean-json-every-time-c661a5a2abb1?source=rss------programming-5) (2026-12-14)
+- [7 Simple Cybersecurity Habits Everyone Should Follow](https://medium.com/@saksura84/7-simple-cybersecurity-habits-everyone-should-follow-a7492da9d34f?source=rss------programming-5) (2026-12-14)
 
 </details>
 
@@ -108,11 +108,11 @@
 <details>
 <summary>🔵 Azure Blog</summary>
 
+- [Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications](https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/) (2026-12-09)
 - [From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026](https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/) (2026-12-02)
 - [Microsoft and Oracle bring agentic AI into flow of enterprise work](https://azure.microsoft.com/en-us/blog/microsoft-and-oracle-bring-agentic-ai-into-flow-of-enterprise-work/) (2026-11-17)
 - [Introducing Azure Catalyst agentic modernization and new AI infrastructure innovations](https://azure.microsoft.com/en-us/blog/introducing-azure-catalyst-agentic-modernization-and-new-ai-infrastructure-innovations/) (2026-11-17)
 - [Microsoft Ignite 2026: What’s new in Azure, the platform purpose-built for AI](https://azure.microsoft.com/en-us/blog/microsoft-ignite-2026-whats-new-in-azure-the-platform-purpose-built-for-ai/) (2026-11-17)
-- [Azure Cobalt 200 VMs now available, proven on real workloads and built for the agentic era](https://azure.microsoft.com/en-us/blog/azure-cobalt-200-vms-now-available-proven-on-real-workloads-and-built-for-the-agentic-era/) (2026-11-17)
 
 </details>
 
@@ -447,11 +447,11 @@ https://www.twilio.com/en-us/blog/products/launches/max-pricing-is-coming-to-wha
 <details>
 <summary>🔷 Prisma Blog</summary>
 
+- [Railway alternatives for a full-stack TypeScript app with PostgreSQL (2026)](https://www.prisma.io/blog/railway-alternatives) (2026-12-07)
 - [Race conditions in serverless apps: fix them in Postgres](https://www.prisma.io/blog/race-conditions-in-serverless-apps) (2026-11-30)
 - [Prisma Postgres is now available in n8n](https://www.prisma.io/blog/prisma-postgres-is-now-available-in-n8n) (2026-11-24)
 - [How Prisma Compute reaches Prisma Postgres (2026)](https://www.prisma.io/blog/prisma-compute-postgres-same-region-networking) (2026-11-10)
 - [One ChatGPT Plugin To Deploy It All: the official Prisma plugin](https://www.prisma.io/blog/one-chatgpt-plugin-to-deploy-it-all) (2026-11-03)
-- [Zero-Downtime Postgres Migration from RDS to Prisma Postgres](https://www.prisma.io/blog/moving-prismas-control-plane-to-prisma-postgres) (2026-10-26)
 
 </details>
 
@@ -579,11 +579,11 @@ https://www.twilio.com/en-us/blog/products/launches/max-pricing-is-coming-to-wha
 <details>
 <summary>📊 Towards Data Science</summary>
 
+- [Turn Company Knowledge Into an AI Advantage With a 5-Level Expertise Layer](https://towardsdatascience.com/turn-company-knowledge-into-an-ai-advantage-with-a-5-level-expertise-layer/) (2026-12-14)
 - [I Simulated a 1% AI Detector. 97.8% of Repeat False Flags Hit 12% of Writers](https://towardsdatascience.com/i-simulated-a-1-ai-detector-978-of-repeat-false-flags-hit-12-of-writers/) (2026-12-13)
 - [A One-Day Calendar Shift Flipped the Best Forecast Rule for 3 of 5 Products](https://towardsdatascience.com/a-one-day-calendar-shift-flipped-the-best-forecast-rule-for-3-of-5-products/) (2026-12-12)
 - [DuckDB Scales vs. Athena v3 on 316 GB of TPC-DS Parquet, Tested](https://towardsdatascience.com/duckdb-scales-vs-athena-v3-on-316-gb-of-tpc-ds-parquet-tested/) (2026-12-11)
 - [I Tested 40 Translation Systems. Local LLMs Kept Up Until the Hard Cases](https://towardsdatascience.com/i-tested-40-translation-systems-local-llms-kept-up-until-the-hard-cases/) (2026-12-11)
-- [I Measured Mumbai's Reclaimed Land From Space. Mangroves Grew 5.5× More](https://towardsdatascience.com/i-measured-mumbais-reclaimed-land-from-space-mangroves-grew-55-more/) (2026-12-10)
 
 </details>
 
