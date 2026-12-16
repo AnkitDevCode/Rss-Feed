@@ -9,33 +9,33 @@
 <details>
 <summary>💻 Hacker News</summary>
 
-- [Principles of Loop Engineering](https://jonathannen.com/principles-of-loop-engineering/) (2026-12-15)
-- [The Xserve Raid Battery Module Has an iBook G3 Battery Inside](https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/) (2026-12-15)
-- [Beal's Conjecture Solved [pdf]](https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf) (2026-12-15)
-- [Kill Your Darlings: Your Network Edge Needs to Go](https://taggart-tech.com/edge/) (2026-12-15)
-- [Haiku Activity and Contract Report, November 2026](https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026) (2026-12-15)
+- [Panel Cutout Dimensions for USB, RJ45, M12, DB9 and XLR Connectors](https://mm7382.github.io/pec-ai-agent-training/connector-panel-cutouts.html) (2026-12-16)
+- [I don't want to brag but I solved cell phones in the classroom](https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved) (2026-12-16)
+- [Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound](https://sparkyniner.github.io/undertone/) (2026-12-16)
+- [Elliptic Curve Discrete Logarithms in L[1/2] Time](https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026) (2026-12-16)
+- [AI attack tools are making margin calls on tech debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/) (2026-12-16)
 
 </details>
 
 <details>
 <summary>📱 The Verge</summary>
 
-- [Insta360’s Toast is a pocket-sized color E Ink photo frame](https://www.theverge.com/tech/1046993/insta360-toast-color-e-ink-spectra-6-digital-photo-frame) (2026-12-15)
-- [In 2026, AI entertainment was still too sloppy for its own good](https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky) (2026-12-15)
-- [Fujifilm issues warning as vibe-coded firmware goes viral](https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software) (2026-12-15)
-- [State AGs sue to block federal rule governing sports betting on prediction markets](https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule) (2026-12-14)
-- [Kodiak launches daily driverless freight runs in Texas](https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas) (2026-12-14)
+- [Sky blue is the future of LG’s RGB LED TVs](https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027) (2026-12-16)
+- [Gemini’s computer use is now free on Mac](https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free) (2026-12-15)
+- [The New York Times reaches AI licensing deal with Google](https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal) (2026-12-15)
+- [Skylight’s latest smart calendars have returned to their best price of the year](https://www.theverge.com/gadgets/1056431/skylight-digital-calendar-15-inch-max-holiday-2026-sale-deal) (2026-12-15)
+- [Grand Theft Auto VI on PS5 is discounted for the first time](https://www.theverge.com/gadgets/1056874/grand-theft-auto-vi-6-gta-playstation-5-ps5-deal-sale) (2026-12-15)
 
 </details>
 
 <details>
 <summary>🔬 Ars Technica</summary>
 
-- [One of the most critical Windows vulnerabilities ever keeps getting hammered](https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/) (2026-12-14)
-- [SpaceX's next Starship flight will shut main engines down 1 second earlier](https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/) (2026-12-14)
-- [Apple’s messy compliance with Russia sanctions hits developers who left country](https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/) (2026-12-14)
-- [R.I.P. Lee Majors: Remembering our Six Million Dollar Man](https://arstechnica.com/culture/2026/12/r-i-p-lee-majors-remembering-our-six-million-dollar-man/) (2026-12-14)
-- [The looming shortage of astronaut transportation is no longer theoretical](https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/) (2026-12-14)
+- [FDA approves unproven blood test for multiple cancers; experts wary](https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/) (2026-12-15)
+- [Texas lawmakers beg Trump for "Operation Warp Speed approach" to screwworm surge](https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge/) (2026-12-15)
+- [Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers](https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/) (2026-12-15)
+- [Google announces Lyria 4 music AI with more "creative control"](https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/) (2026-12-15)
+- [24 states challenge Trump admin's "unlawful power grab" over sports gambling](https://arstechnica.com/tech-policy/2026/12/24-states-sue-trump-admin-to-stop-sports-gambling-on-prediction-markets/) (2026-12-15)
 
 </details>
 
@@ -53,11 +53,11 @@
 <details>
 <summary>🐙 GitHub Blog</summary>
 
+- [How GitHub Copilot Fusion can save energy on coding agent tasks](https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/) (2026-12-15)
 - [Update on the May 2026 GitHub security incident](https://blog.github.com/security/update-on-the-may-2026-github-security-incident/) (2026-12-10)
 - [GitHub availability report: November 2026](https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/) (2026-12-10)
 - [Creative coding from algoraves to quantum computing](https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/) (2026-12-09)
 - [12 years of the GitHub Security Bug Bounty program](https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/) (2026-12-09)
-- [Secure your repository in two minutes with gh secure](https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/) (2026-12-08)
 
 </details>
 
@@ -75,22 +75,22 @@
 <details>
 <summary>👨‍💻 Dev.to</summary>
 
-- [Writing PDFs by hand in the browser: 1-bit images, Flate and a byte-exact xref](https://dev.to/shakbarlabs/writing-pdfs-by-hand-in-the-browser-1-bit-images-flate-and-a-byte-exact-xref-3ijc) (2026-12-15)
-- [I started reading the whole error message before googling it and my debugging got embarrassingly faster](https://dev.to/juniorsir/i-started-reading-the-whole-error-message-before-googling-it-and-my-debugging-got-embarrassingly-d03) (2026-12-15)
-- [Two agents, one server: a "may I run this?" gate built on JSON files in Git](https://dev.to/javadzareei/two-agents-one-server-a-may-i-run-this-gate-built-on-json-files-in-git-5eh0) (2026-12-15)
-- [Two extraction bugs made our thin-content audit lie for eleven days](https://dev.to/bestpickjournal/two-extraction-bugs-made-our-thin-content-audit-lie-for-eleven-days-2c38) (2026-12-15)
-- [Your AI subscription is priced for the average user. The bill is not.](https://dev.to/deolil/your-ai-subscription-is-priced-for-the-average-user-the-bill-is-not-4234) (2026-12-15)
+- [Floats will lose your money: decimals and rounding](https://dev.to/arifintahu/floats-will-lose-your-money-decimals-and-rounding-19dn) (2026-12-16)
+- [A Trim That Ran Everywhere Except the Constructor](https://dev.to/ssukhpinder/a-trim-that-ran-everywhere-except-the-constructor-19po) (2026-12-16)
+- [Same Agent, Byte-Identical, Two Different Scores: What a Kaggle Silver Medal Taught Me About Measuring AI Coding Agents](https://dev.to/notclyv/same-agent-byte-identical-two-different-scores-what-a-kaggle-silver-medal-taught-me-about-4759) (2026-12-16)
+- [I Tested an AI Coding Agent Guardrail Across 160 Real NVIDIA Commits. Here Is What Broke (and What Worked).](https://dev.to/aaryanrwt/i-tested-an-ai-coding-agent-guardrail-across-160-real-nvidia-commits-here-is-what-broke-and-what-6o0) (2026-12-16)
+- [Day 4 – SEO Learning Series: Creating SEO-Friendly Website Content Using AI Tools](https://dev.to/selva-parath-m/day-4-seo-learning-series-creating-seo-friendly-website-content-using-ai-tools-be1) (2026-12-16)
 
 </details>
 
 <details>
 <summary>✍️ Medium - Programming</summary>
 
-- [10 PipeFrame Tricks That Make pandas Read Like dplyr](https://medium.com/@yasser.mustafa/10-pipeframe-tricks-that-make-pandas-read-like-dplyr-dd09f5fa5755?source=rss------programming-5) (2026-12-15)
-- [Android 2027 — Google Play no longer waits](https://medium.com/@androidlab/android-2027-google-play-no-longer-waits-866b0ef108e5?source=rss------programming-5) (2026-12-15)
-- [從零打造 QR Code 即時聊天室 EP01｜通訊軟體，不就是拿來聊天的嗎？](https://medium.com/@cindy08172036/%E5%BE%9E%E9%9B%B6%E6%89%93%E9%80%A0-qr-code-%E5%8D%B3%E6%99%82%E8%81%8A%E5%A4%A9%E5%AE%A4-ep01-%E9%80%9A%E8%A8%8A%E8%BB%9F%E9%AB%94-%E4%B8%8D%E5%B0%B1%E6%98%AF%E6%8B%BF%E4%BE%86%E8%81%8A%E5%A4%A9%E7%9A%84%E5%97%8E-0b435967cbda?source=rss------programming-5) (2026-12-15)
-- [Twelve Roads to Tomorrow: Inside MIT’s Map of Our Final Chapter with AI](https://medium.com/@tharuntoni850/twelve-roads-to-tomorrow-inside-mits-map-of-our-final-chapter-with-ai-1c4e256c9dc1?source=rss------programming-5) (2026-12-15)
-- [Stop Asking ChatGPT Random Questions. Use These 25 Prompts Instead](https://medium.com/@limon4u714/stop-asking-chatgpt-random-questions-use-these-25-prompts-instead-e8b64eb3a9fe?source=rss------programming-5) (2026-12-15)
+- [Vibe Coding Is Easy. Building Products Isn’t.](https://sankitdev.medium.com/vibe-coding-is-easy-building-products-isnt-d1db9dc43d23?source=rss------programming-5) (2026-12-16)
+- [Debounce Looks Like a 2-Minute Question. Interviewers Grade It on 5 Levels.](https://uiround.medium.com/debounce-looks-like-a-2-minute-question-interviewers-grade-it-on-5-levels-43c01658b181?source=rss------programming-5) (2026-12-16)
+- [Cybersecurity in the Digital World: How to Stay Safe in an Increasingly Connected World](https://medium.com/@khanaltaf7355/cybersecurity-in-the-digital-world-how-to-stay-safe-in-an-increasingly-connected-world-90c5eb817846?source=rss------programming-5) (2026-12-16)
+- [What is Gemini Decision 2? Google’s Yes/No AI Jumps From 24th to Joint 1st](https://medium.com/@lvntblsn/what-is-gemini-decision-2-googles-yes-no-ai-jumps-from-24th-to-joint-1st-53aab9d8d642?source=rss------programming-5) (2026-12-16)
+- [App Clips in iOS: Building Lightweight Experiences Without Installing a Full Application](https://medium.com/@abhisekprusty977/app-clips-in-ios-building-lightweight-experiences-without-installing-a-full-application-3cc88282833c?source=rss------programming-5) (2026-12-16)
 
 </details>
 
@@ -130,22 +130,22 @@
 <details>
 <summary>🍎 Apple Developer News</summary>
 
+- [Get ready with the latest beta releases](https://developer.apple.com/news/get-ready-with-latest-beta-27-4) (2026-12-15)
 - [Scale your subscriptions with Group Purchases ](https://developer.apple.com/news/scale-subscriptions-with-group-purchases) (2026-12-14)
 - [Migrate your current users to a new app with App Replacement](https://developer.apple.com/news/migrate-users-with-app-replacement) (2026-12-14)
 - [Hello Developer: December 2026](https://developer.apple.com/news/?id=z7a901rb) (2026-12-08)
 - [App Store Award winners announced](https://developer.apple.com/news/?id=asa-winners-2026) (2026-12-03)
-- [Tax and price updates for apps, In-App Purchases, and subscriptions](https://developer.apple.com/news/?id=4o5ie73a) (2026-11-18)
 
 </details>
 
 <details>
 <summary>🤖 Android Developers Blog</summary>
 
+- [Compose Previews, Crashlytics signals, profiling, and 40+ skills — what's new in Android CLI and skills](https://developer.android.com/blog/posts/android-cli-skills-compose-previews-crashlytics-profiling) (2026-12-15)
+- [Catching Jetpack Compose performance gotchas with your AI coding agent](https://developer.android.com/blog/posts/jetpack-compose-performance-skill-ai-agent) (2026-12-15)
+- [Introducing the Refreshed AndroidX Biometric Libraries: Built for Jetpack Compose and Modern Android](https://developer.android.com/blog/posts/androidx-biometric-libraries-jetpack-compose-android) (2026-12-15)
 - [Start building audio experiences for intelligent eyewear today](https://developer.android.com/blog/posts/start-building-audio-experiences-for-intelligent-eyewear-today) (2026-12-10)
 - [Migrate your Views UI to Jetpack Compose with Android Studio](https://developer.android.com/blog/posts/migrate-views-ui-to-jetpack-compose) (2026-12-09)
-- [Opinionated Build Guidance for Large Projects](https://developer.android.com/blog/posts/opinionated-build-guidance-for-large-projects) (2026-12-09)
-- [Fast, trusted calibrated on-device decisions with the new ML Kit Decisions API](https://developer.android.com/blog/posts/fast-calibrated-on-device-decisions-ml-kit-decisions-api) (2026-12-08)
-- [How Porter cut user-perceived ANRs by 56% and memory use by 35% with ProfilingManager ](https://developer.android.com/blog/posts/porter-cut-anrs-memory-use-profiling-manager) (2026-12-07)
 
 </details>
 
@@ -196,11 +196,11 @@
 <details>
 <summary>☸️ Kubernetes Blog</summary>
 
+- [Joint Statement on sorona.xyz and Vulnerability Disclosures](https://kubernetes.io/blog/2026/12/15/sorona-statement/) (2026-12-15)
 - [Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers](https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/) (2026-12-08)
 - [Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention](https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/) (2026-12-01)
 - [Kubernetes v1.38 Sneak Peek](https://kubernetes.io/blog/2026/11/23/kubernetes-v1-38-sneak-peek/) (2026-11-23)
 - [Scheduling the removal of the kube-proxy IPVS backend](https://kubernetes.io/blog/2026/11/16/ipvs-removal/) (2026-11-16)
-- [From Working Group to SIG Architecture: spotlight on AI Conformance](https://kubernetes.io/blog/2026/10/29/sig-arch-ai-conformance-2026/) (2026-10-29)
 
 </details>
 
@@ -218,11 +218,11 @@
 <details>
 <summary>🎬 Netflix Tech Blog</summary>
 
+- [Isolating, observing and controlling AI agents](https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4) (2026-12-15)
+- [How Netflix Sees Inside GenAI Requests](https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4) (2026-12-15)
 - [Inference in Netflix’s Model Serving: From Classical ML to LLMs](https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4) (2026-12-11)
 - [To Catch an Uplift: Measuring the Impact of Ads on Netflix](https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4) (2026-12-07)
 - [How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet](https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?source=rss----2615bd06b42e---4) (2026-11-30)
-- [Engineering AI Discover](https://netflixtechblog.com/engineering-ai-discover-e244944cdc38?source=rss----2615bd06b42e---4) (2026-11-17)
-- [Fact-Checking at Scale: Building a More Accurate and Efficient Synopsis Factuality System](https://netflixtechblog.com/fact-checking-at-scale-building-a-more-accurate-and-efficient-synopsis-factuality-system-d7d85859d808?source=rss----2615bd06b42e---4) (2026-11-09)
 
 </details>
 
@@ -273,11 +273,11 @@
 <details>
 <summary>💳 Stripe Blog</summary>
 
+- [Giving Tuesday 2026 on Stripe, and four new ways nonprofits can build for 2027](https://stripe.com/blog/giving-tuesday-2026-on-stripe-and-four-new-ways-nonprofits-can-build-for-2027) (2026-12-15)
 - [Expanding Stripe Radar to protect AI companies from token abuse ](https://stripe.com/blog/expanding-stripe-radar-to-protect-ai-companies-from-token-abuse) (2026-12-14)
-- [Launch and grow your business faster with Stripe in Claude Duet](https://stripe.com/blog/launch-and-grow-your-business-faster-with-stripe-in-claude-duet) (2026-12-10)
 - [Inside the 100 fastest-growing AI companies on Stripe: Insights from our data](https://stripe.com/blog/inside-the-100-fastest-growing-ai-companies-on-stripe-insights-from-our-data) (2026-12-10)
+- [Launch and grow your business faster with Stripe in Claude Duet](https://stripe.com/blog/launch-and-grow-your-business-faster-with-stripe-in-claude-duet) (2026-12-10)
 - [What 3.13 quadrillion tokens processed on OpenRouter show about the AI economy in 2026](https://stripe.com/blog/analyzing-quadrillions-of-tokens-processed-on-openrouter-2026) (2026-12-08)
-- [Securing internet commerce with post-quantum cryptography (PQC)](https://stripe.com/blog/pqc) (2026-12-03)
 
 </details>
 
@@ -306,11 +306,11 @@
 <details>
 <summary>💎 JetBrains Blog</summary>
 
+- [How Kotlin developers are using AI today](https://blog.jetbrains.com/kotlin/2026/12/how-kotlin-developers-are-using-ai-today/) (2026-12-15)
+- [Go Performance Optimization: A Complete Developer Guide](https://blog.jetbrains.com/go/2026/12/15/go-performance-optimization/) (2026-12-15)
+- [Redefining the IDE: Intelligence, Delivered Everywhere](https://blog.jetbrains.com/blog/2026/12/15/redefining-the-ide-intelligence-delivered-everywhere/) (2026-12-15)
 - [Why Won’t This HoverBot Follow the Player? Let Rider Set up an AI Agent to Find out](https://blog.jetbrains.com/dotnet/2026/12/14/why-won-t-this-hoverbot-follow-the-player-let-rider-set-up-an-ai-agent-to-find-out/) (2026-12-14)
 - [Kotlin Toolchain 0.15: Kotlin 2.5 and KAR Format Support](https://blog.jetbrains.com/kotlin/2026/12/kotlin-toolchain-0-15-kotlin-2-5-and-kar-format-support/) (2026-12-14)
-- [The State of PHP 2026: Key Insights](https://blog.jetbrains.com/phpstorm/2026/12/the-state-of-php-2026-key-insights/) (2026-12-14)
-- [Compose Multiplatform Turns 5: Stories From the Team and the Community](https://blog.jetbrains.com/kotlin/2026/12/compose-multiplatform-turns-5-stories-from-the-team-and-the-community/) (2026-12-14)
-- [TeamCity vs. GitHub Actions: Which CI/CD Tool Fits Your Team?](https://blog.jetbrains.com/teamcity/2026/12/teamcity-vs-github-actions/) (2026-12-11)
 
 </details>
 
@@ -350,11 +350,11 @@
 <details>
 <summary>▲ Vercel Blog</summary>
 
-- [Vercel Agent can now clean up Vercel Flags](https://vercel.com/changelog/vercel-agent-can-now-clean-up-vercel-flags) (2026-12-14)
-- [Vercel Terraform provider supports OIDC token exchange](https://vercel.com/changelog/vercel-terraform-provider-supports-oidc-token-exchange) (2026-12-14)
-- [Test connections from Secure Compute networks](https://vercel.com/changelog/test-connections-from-secure-compute-networks) (2026-12-14)
-- [Builds now finish 8s faster at P99](https://vercel.com/changelog/builds-now-finish-8s-faster-at-p99) (2026-12-14)
-- [DeepSeek V4.1 Flash 1214 now available on AI Gateway](https://vercel.com/changelog/deepseek-v4-1-flash-1214-now-available-on-ai-gateway) (2026-12-14)
+- [How we make Vercel Flags fast](https://vercel.com/blog/how-we-make-vercel-flags-fast) (2026-12-15)
+- [DeepSeek V4.1 Flash 1214 is now available in Token Pass](https://vercel.com/changelog/deepseek-v4-1-flash-1214-is-now-available-in-token-pass) (2026-12-15)
+- [Vercel now supports Git repositories hosted on Entire](https://vercel.com/changelog/vercel-now-supports-git-repositories-hosted-on-entire) (2026-12-15)
+- [Workflow SDK adds concurrency controls](https://vercel.com/changelog/workflow-sdk-adds-concurrency-controls) (2026-12-15)
+- [Gemini Decision 2 now available on AI Gateway](https://vercel.com/changelog/gemini-decision-2-now-available-on-ai-gateway) (2026-12-15)
 
 </details>
 
@@ -372,6 +372,11 @@
 <details>
 <summary>📞 Twilio Blog</summary>
 
+- [
+How to Build an RCS Business Messaging Campaign with Twilio in Python
+](
+https://www.twilio.com/en-us/blog/developers/tutorials/product/build-rcs-business-messaging-campaign-twilio-python
+) (2026-12-14)
 - [
 Your AI Agent Can Make the Call – Twilio Makes Sure it’s Picked Up
 ](
@@ -392,22 +397,17 @@ https://www.twilio.com/en-us/blog/insights/trends/cyber-week-2026-trusted-engage
 ](
 https://www.twilio.com/en-us/blog/insights/ai/nlp-steps
 ) (2026-12-09)
-- [
-Max Pricing is coming to WhatsApp. What it means for your budget
-](
-https://www.twilio.com/en-us/blog/products/launches/max-pricing-is-coming-to-whatsapp--what-it-means-for-your-budget
-) (2026-12-09)
 
 </details>
 
 <details>
 <summary>🔐 Auth0 Blog</summary>
 
+- [Device Authorization Grant vs. CIBA: Who Moves the Session?](https://auth0.com/blog/device-authorization-grant-vs-ciba-who-moves-the-session/) (2026-12-15)
 - [Authorization Just Got Easier with Auth0 Relationship Sync](https://auth0.com/blog/auth0-relationship-sync-early-access/) (2026-12-14)
 - [Stop Babysitting Your AI Agent Without Going YOLO](https://auth0.com/blog/claude-code-style-auto-mode-for-ai-agents/) (2026-12-11)
 - [Become Enterprise-Ready Without Rebuilding Your Identity Stack](https://auth0.com/blog/become-enterprise-ready-without-rebuilding-your-identity-stack/) (2026-12-10)
 - [Choosing the Right Auth0 Plan for Production Security](https://auth0.com/blog/selecting-right-auth0-plan-for-production-security/) (2026-12-02)
-- [More Ways to Scale: New Add-Ons Come to Auth0 Self-Service Enterprise](https://auth0.com/blog/new-add-ons-self-service-enterprise/) (2026-11-24)
 
 </details>
 
@@ -425,22 +425,22 @@ https://www.twilio.com/en-us/blog/products/launches/max-pricing-is-coming-to-wha
 <details>
 <summary>⚡ Supabase Blog</summary>
 
+- [The Supabase plugin is in the Antigravity Marketplace](https://supabase.com/blog/supabase-plugin-antigravity-marketplace) (2026-12-16)
 - [Official Supabase SDKs for Flutter, Swift, Python, Kotlin, Go, and Terraform](https://supabase.com/blog/official-supabase-sdks) (2026-12-11)
 - [Realtime Replay is now generally available](https://supabase.com/blog/realtime-replay-generally-available) (2026-12-11)
 - [Connected Logs: find the root cause faster, with your agents](https://supabase.com/blog/connected-logs-find-the-root-cause-faster) (2026-12-10)
 - [Introducing Supabase CLI v3 with agentic debugging](https://supabase.com/blog/supabase-cli-v3-agentic-debugging) (2026-12-10)
-- [Secure Database Access for Trusted Partners](https://supabase.com/blog/secure-database-access-for-trusted-partners) (2026-12-09)
 
 </details>
 
 <details>
 <summary>🪐 PlanetScale Blog</summary>
 
+- [Size and tune your database with Insights Agent](https://planetscale.com/blog/insights-agent-branch-tuning) (2026-12-15)
 - [Elliptic curve cryptography](https://planetscale.com/blog/elliptic-curve-cryptography) (2026-12-11)
 - [Introducing Major Version Upgrades for Postgres](https://planetscale.com/blog/introducing-postgres-major-version-upgrades) (2026-12-10)
 - [Retiring P-256 and moving to post-quantum TLS](https://planetscale.com/blog/retiring-p-256-post-quantum-tls) (2026-12-10)
 - [What's the rush? Postgres 19.0 at PlanetScale](https://planetscale.com/blog/whats-the-rush-postgres-19-0-at-planetscale) (2026-12-09)
-- [What would Postgres do?](https://planetscale.com/blog/what-would-postgres-do) (2026-12-02)
 
 </details>
 
@@ -469,22 +469,22 @@ https://www.twilio.com/en-us/blog/products/launches/max-pricing-is-coming-to-wha
 <details>
 <summary>🔗 GraphQL Blog</summary>
 
+- [GraphQL 2026: Wrapped](https://graphql.org/blog/2026-12-15-graphql-2026-wrapped) (2026-12-15)
 - [Agent Skills for GraphQL: Where They Help and Where They Don't](https://graphql.org/blog/2026-11-24-agent-skills-for-graphql) (2026-11-24)
 - [September 2026 GraphQL Spec released](https://graphql.org/blog/2026-11-13-september-2026-graphql-spec) (2026-11-13)
 - [Announcing the GraphQL over HTTP specification](https://graphql.org/blog/2026-11-12-announcing-the-graphql-over-http-spec) (2026-11-12)
 - [Introducing GraphiQL 6](https://graphql.org/blog/2026-11-07-introducing-graphiql-6) (2026-11-07)
-- [GraphQL Foundation Budget Report: 2026 Update](https://graphql.org/blog/2026-11-06-graphql-foundation-budget-report-2026-update) (2026-11-06)
 
 </details>
 
 <details>
 <summary>🚀 Apollo GraphQL</summary>
 
+- [Apollo Federation version and non-GA feature deprecations: What’s changing and how to upgrade](https://www.apollographql.com/blog/apollo-federation-version-and-non-ga-feature-deprecations-whats-changing-and-how-to-upgrade) (2026-12-15)
 - [Agent Gateway vs. API Gateway](https://www.apollographql.com/blog/agent-gateway-vs-api-gateway) (2026-12-11)
 - [What Is an Agent Gateway?](https://www.apollographql.com/blog/what-is-an-agent-gateway) (2026-12-10)
 - [Apollo Summit 2026 Product Highlights: The Governed Graph for Agents and Apps](https://www.apollographql.com/blog/apollo-summit-2026-product-highlights) (2026-10-07)
 - [Introducing GraphOS Agent Services](https://www.apollographql.com/blog/introducing-graphos-agent-services) (2026-10-07)
-- [Introducing GraphOS Router 3.0](https://www.apollographql.com/blog/introducing-graphos-router-3-0) (2026-10-07)
 
 </details>
 
@@ -502,22 +502,22 @@ https://www.twilio.com/en-us/blog/products/launches/max-pricing-is-coming-to-wha
 <details>
 <summary>⚡ Zapier Blog</summary>
 
+- [The 5 best time tracking apps in 2027](https://zapier.com/blog/best-time-tracking-apps) (2026-12-15)
+- [The best video conferencing software for teams in 2027](https://zapier.com/blog/best-video-conferencing-apps) (2026-12-15)
+- [Gemini Canvas: What it is and how to use it](https://zapier.com/blog/gemini-canvas) (2026-12-15)
+- [The best large language models (LLMs) in 2027](https://zapier.com/blog/best-llm) (2026-12-15)
 - [Google Antigravity automation: How to use Zapier with Antigravity](https://zapier.com/blog/automate-antigravity) (2026-12-14)
-- [Claude vs. ChatGPT: Which is best? [2026]](https://zapier.com/blog/claude-vs-chatgpt) (2026-12-14)
-- [The 11 best AI chatbots in 2027](https://zapier.com/blog/best-ai-chatbot) (2026-12-14)
-- [Microsoft Copilot automation: How to connect Copilot Studio to Zapier MCP](https://zapier.com/blog/automate-microsoft-copilot-zapier-mcp) (2026-12-14)
-- [How to migrate your original Zaps to code-backed Zaps](https://zapier.com/blog/migrate-zaps) (2026-12-14)
 
 </details>
 
 <details>
 <summary>🧡 HubSpot Developer</summary>
 
+- [How to Set Up a Working CRM in 3 Days With HubSpot and Claude](https://developers.hubspot.com/blog/how-to-set-up-a-working-crm-in-3-days-with-hubspot-and-claude) (2026-12-15)
 - [Select, click, done: Introducing app actions for CRM record lists](https://developers.hubspot.com/blog/select-click-done-introducing-app-actions-for-crm-record-lists) (2026-12-08)
 - [HubSpot's CRM is Going Headless: Now Choose Your Own Adventure](https://developers.hubspot.com/blog/hubspots-crm-is-going-headless-now-choose-your-own-adventure) (2026-12-01)
 - [Connect HubSpot's MCP Server With Any AI Tool Securely](https://developers.hubspot.com/blog/connect-hubspots-mcp-server-with-any-ai-tool-securely) (2026-11-12)
 - [BUILD MODE SF & LA: Building with AI shouldn’t mean building alone](https://developers.hubspot.com/blog/build-mode-sf-la-building-with-ai-shouldnt-mean-building-alone) (2026-10-29)
-- [Building the Builder Bar: Challenging Attendees, Built on HubSpot](https://developers.hubspot.com/blog/building-the-builder-bar) (2026-10-26)
 
 </details>
 
@@ -546,11 +546,11 @@ https://www.twilio.com/en-us/blog/products/launches/max-pricing-is-coming-to-wha
 <details>
 <summary>🧠 TensorFlow Blog</summary>
 
+- [What's new in TensorFlow 2.22](https://blog.tensorflow.org/2026/12/whats-new-in-tensorflow-222.html) (2026-12-09)
+- [What's new in TensorFlow 2.21](https://blog.tensorflow.org/2026/03/whats-new-in-tensorflow-221.html) (2026-03-06)
 - [What's new in TensorFlow 2.20](https://blog.tensorflow.org/2025/08/whats-new-in-tensorflow-2-20.html) (2025-08-19)
 - [What's new in TensorFlow 2.19](https://blog.tensorflow.org/2025/03/whats-new-in-tensorflow-2-19.html) (2025-03-13)
 - [Introducing Wake Vision: A High-Quality, Large-Scale Dataset for TinyML Computer Vision Applications](https://blog.tensorflow.org/2024/12/introducing-wake-vision-new-dataset-for-person-detection-in-tinyml.html) (2024-12-05)
-- [MLSysBook.AI: Principles and Practices of Machine Learning Systems Engineering](https://blog.tensorflow.org/2024/11/mlsysbookai-principles-and-practices-of-machine-learning-systems-engineering.html) (2024-11-19)
-- [What's new in TensorFlow 2.18](https://blog.tensorflow.org/2024/10/whats-new-in-tensorflow-218.html) (2024-10-28)
 
 </details>
 
@@ -568,44 +568,44 @@ https://www.twilio.com/en-us/blog/products/launches/max-pricing-is-coming-to-wha
 <details>
 <summary>🤗 Hugging Face</summary>
 
-- [Programmatic Inference: Compiling Requests into Self-Verifying Programs](https://huggingface.co/blog/ibm-research/programmatic-inference) (2026-12-14)
-- [Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?](https://huggingface.co/blog/training-swarms-part-2) (2026-12-11)
-- [Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets](https://huggingface.co/blog/hf-s3ream) (2026-12-11)
-- [The Open Data Behind Nemotron Models](https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models) (2026-12-10)
-- [Training the next Olmo with Google Cloud TPUs](https://huggingface.co/blog/allenai/google-cloud-neurips) (2026-12-10)
+- [NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs](https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model) (2026-12-15)
+- [Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation](https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm) (2026-12-15)
+- [Building Robust and Domain-Adapted Tabular Foundation Models](https://huggingface.co/blog/ibm-research/rad-tfm) (2026-12-15)
+- [Introducing Diffusers.js: local image, video and music generation in your browser](https://huggingface.co/blog/diffusersjs) (2026-12-15)
+- [Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB](https://huggingface.co/blog/phonon-small) (2026-12-15)
 
 </details>
 
 <details>
 <summary>📊 Towards Data Science</summary>
 
+- [How to Fix Power BI Matrix Totals That Don't Match the Column Sums](https://towardsdatascience.com/how-to-fix-power-bi-matrix-totals-that-dont-match-the-column-sums/) (2026-12-15)
 - [I Built 20+ Pipelines in 3 Months With LLMs. Design Became the Hard Part](https://towardsdatascience.com/i-built-20-pipelines-in-3-months-with-llms-design-became-the-hard-part/) (2026-12-15)
 - [Identical Correlation Matrices Hid a 32.6-Point MLP Accuracy Gap](https://towardsdatascience.com/identical-correlation-matrices-hid-a-326-point-mlp-accuracy-gap/) (2026-12-14)
 - [Turn Company Knowledge Into an AI Advantage With a 5-Level Expertise Layer](https://towardsdatascience.com/turn-company-knowledge-into-an-ai-advantage-with-a-5-level-expertise-layer/) (2026-12-14)
 - [I Simulated a 1% AI Detector. 97.8% of Repeat False Flags Hit 12% of Writers](https://towardsdatascience.com/i-simulated-a-1-ai-detector-978-of-repeat-false-flags-hit-12-of-writers/) (2026-12-13)
-- [A One-Day Calendar Shift Flipped the Best Forecast Rule for 3 of 5 Products](https://towardsdatascience.com/a-one-day-calendar-shift-flipped-the-best-forecast-rule-for-3-of-5-products/) (2026-12-12)
 
 </details>
 
 <details>
 <summary>📈 Analytics Vidhya</summary>
 
+- [Sarvam’s Token Factory: Strategic Pivot or Distraction?](https://www.analyticsvidhya.com/blog/2026/12/sarvam-token-factory-strategic-pivot/) (2026-12-16)
 - [Microsoft FreeHand: One Tool Beat Claude Code at Half the Cost ](https://www.analyticsvidhya.com/blog/2026/12/microsoft-freehand-ai-coding-agent/) (2026-12-14)
 - [7 Reasons Big Tech Is Buying AI Agent Security Startups](https://www.analyticsvidhya.com/blog/2026/12/ai-agent-security-acquisition-boom/) (2026-12-11)
 - [Top 10 Free Courses to Master Agentic AI](https://www.analyticsvidhya.com/blog/2026/12/free-agentic-ai-courses/) (2026-12-11)
 - [Nano Banana 3 Review: Google’s Image Model Gets More Control](https://www.analyticsvidhya.com/blog/2026/12/nano-banana-3-review/) (2026-12-10)
-- [10 AI Research Papers That Shaped Modern AI](https://www.analyticsvidhya.com/blog/2026/12/ai-research-papers-shaped-modern-ai/) (2026-12-09)
 
 </details>
 
 <details>
 <summary>💎 KDnuggets</summary>
 
+- [Beyond None: Using Sentinel Values in Python the Right Way](https://www.kdnuggets.com/beyond-none-using-sentinel-values-in-python-the-right-way) (2026-12-15)
 - [Can AI Agents Break Bitcoin’s Cryptography? A Hands-On Experiment](https://www.kdnuggets.com/can-ai-agents-break-bitcoins-cryptography-a-hands-on-experiment) (2026-12-15)
 - [7 Easy Steps to Set Up Automatic Code Reviews With Claude Code](https://www.kdnuggets.com/7-easy-steps-to-set-up-automatic-code-reviews-with-claude-code) (2026-12-14)
 - [5 Self-Hosted AI Agents You Can Run on Free Tiers](https://www.kdnuggets.com/5-self-hosted-ai-agents-you-can-run-on-free-tiers) (2026-12-14)
 - [10 Skills, Plugins, and MCP Servers to Supercharge Claude Code](https://www.kdnuggets.com/10-skills-plugins-and-mcp-servers-to-supercharge-claude-code) (2026-12-12)
-- [Can AI Pass a Data Science Interview but Fail the Actual Job?](https://www.kdnuggets.com/can-ai-pass-a-data-science-interview-but-fail-the-actual-job) (2026-12-11)
 
 </details>
 
@@ -634,11 +634,11 @@ https://www.twilio.com/en-us/blog/products/launches/max-pricing-is-coming-to-wha
 <details>
 <summary>🧠 DeepMind Blog</summary>
 
+- [Lyria 4: Evolving music generation into co-production](https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/) (2026-12-15)
+- [How Gemini 4 is helping scientists accelerate their research](https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/) (2026-12-15)
+- [Gemini Decision 2: A frontier decision model](https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/) (2026-12-15)
 - [Easing power grid congestion](https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/) (2026-12-11)
 - [Accurate, robust transcription for real-world audio](https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/) (2026-12-10)
-- [AlphaFold Kinome: Mapping the internal wiring of the cell](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/) (2026-12-10)
-- [Nano Banana 3 brings precise creative control to your images](https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/) (2026-12-08)
-- [CellGemma: Predicting cell responses to help accelerate cancer research](https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/) (2026-12-01)
 
 </details>
 <!-- BLOG-POST-LIST:END -->
