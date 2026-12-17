@@ -9,11 +9,11 @@
 <details>
 <summary>💻 Hacker News</summary>
 
-- [Gemini Live 1 and Gemini Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/) (2026-12-16)
-- [Own Your Phone Initiative](https://www.ownyourphone.org/) (2026-12-16)
-- [Xorg-Server 26.1.0](https://lists.x.org/archives/xorg-announce/2026-December/003775.html) (2026-12-16)
-- [Missouri governor declares state of emergency over escalating cyber threats](https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-executive-order-declaring-state-emergency-further) (2026-12-16)
-- [Tapping Don't Allow did not stop an app from accessing camera in iOS](https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/) (2026-12-16)
+- [A woman buried in France 23k years ago carried Siberian DNA](https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635) (2026-12-17)
+- [PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'](https://www.pgbouncer.org/changelog.html#pgbouncer-126x) (2026-12-17)
+- [Linux privilege escalation on every kernel from v4.20](https://seclists.org/oss-sec/2026/q4/1214) (2026-12-17)
+- [CU scientists discover first new land mammal from the US in 8 decades](https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades) (2026-12-16)
+- [Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving](https://news.ycombinator.com/item?id=50927980) (2026-12-16)
 
 </details>
 
@@ -75,22 +75,22 @@
 <details>
 <summary>👨‍💻 Dev.to</summary>
 
-- [Apex triggers at API 67.0: user mode by default, tested as a standard user](https://dev.to/samarth_ahuja_e461f83d0db/apex-triggers-at-api-670-user-mode-by-default-tested-as-a-standard-user-4hl7) (2026-12-16)
-- [How I turned 33 feelings into little 3D characters for an iPhone app](https://dev.to/artashoja/how-i-turned-33-feelings-into-little-3d-characters-for-an-iphone-app-3923) (2026-12-16)
-- [Billing Filters vs. Entry Types: Reconciling a Team AI Bill](https://dev.to/camilagarcia760/billing-filters-vs-entry-types-reconciling-a-team-ai-bill-2eha) (2026-12-16)
-- [When the MonkeyAI Model Editor Shows an Empty Member List](https://dev.to/sofialopez657/when-the-monkeyai-model-editor-shows-an-empty-member-list-13dd) (2026-12-16)
-- [A Practical Change Plan for CVE-2026-131525 in Cisco ASA/FTD Environments](https://dev.to/facilishz/a-practical-change-plan-for-cve-2026-131525-in-cisco-asaftd-environments-4d9b) (2026-12-16)
+- [Two ways to count your trials. In this setup, one kept its promise.](https://dev.to/leobotton/two-ways-to-count-your-trials-in-this-setup-one-kept-its-promise-nl6) (2026-12-17)
+- [Build With Hydra 1 Flash: An Open-Weight Research Team in a Rust Harness](https://dev.to/shivaysinghrajput/build-with-hydra-1-flash-an-open-weight-research-team-in-a-rust-harness-29mb) (2026-12-17)
+- [Zero-Backend 1080 1350 Share Cards: Drawing Sacred-Geometry Charts on HTML5 Canvas](https://dev.to/kimi_lei_75681971a6fdb01d/zero-backend-1080x1350-share-cards-drawing-sacred-geometry-charts-on-html5-canvas-4jd5) (2026-12-17)
+- [Every Prompt Is an Egress Event](https://dev.to/aiorg/every-prompt-is-an-egress-event-2m5d) (2026-12-17)
+- [What AI-Native Actually Means](https://dev.to/aiorg/what-ai-native-actually-means-lac) (2026-12-17)
 
 </details>
 
 <details>
 <summary>✍️ Medium - Programming</summary>
 
-- [I Asked an AI to Review My C Code. Here Is What It Missed.](https://medium.com/@15797/i-asked-an-ai-to-review-my-c-code-here-is-what-it-missed-d85606a057dc?source=rss------programming-5) (2026-12-16)
-- [Two Scientists Predicted the Memory Wall in 1994 — Then Said They Were Probably Wrong](https://pub.towardsai.net/two-scientists-predicted-the-memory-wall-in-1994-then-said-they-were-probably-wrong-efbc4d3738d3?source=rss------programming-5) (2026-12-16)
-- [Encoding Is the Model](https://medium.com/@sevakavakians/encoding-is-the-model-a3b526cd48d7?source=rss------programming-5) (2026-12-16)
-- [Twenty Years, Three Games](https://devpytony.medium.com/twenty-years-three-games-8755b5bb02e4?source=rss------programming-5) (2026-12-16)
-- [10 Composer Commands You’re Probably Not Using Yet](https://medium.com/@annxsa/10-composer-commands-youre-probably-not-using-yet-2c638480b822?source=rss------programming-5) (2026-12-16)
+- [How to Build a Python Developer Portfolio With Real Projects](https://medium.com/@laibamufti24/how-to-build-a-python-developer-portfolio-with-real-projects-2e3b210c89bb?source=rss------programming-5) (2026-12-17)
+- [Class vs Struct vs Record](https://medium.com/@abhibhaiofficial/class-vs-struct-vs-record-9604dfc11224?source=rss------programming-5) (2026-12-17)
+- [I Compared 5 Best Web Scraping APIs for Python Developers](https://medium.com/write-your-world/i-compared-5-best-web-scraping-apis-for-python-developers-a910bf19e883?source=rss------programming-5) (2026-12-17)
+- [สรุปผลสำรวจ State of JS 2026](https://medium.com/@patnp/%E0%B8%AA%E0%B8%A3%E0%B8%B8%E0%B8%9B%E0%B8%9C%E0%B8%A5%E0%B8%AA%E0%B8%B3%E0%B8%A3%E0%B8%A7%E0%B8%88-state-of-js-2026-773554cec5d2?source=rss------programming-5) (2026-12-17)
+- [Will AI Make Junior Developers Obsolete Before They Even Start?](https://pub.towardsai.net/will-ai-make-junior-developers-obsolete-before-they-even-start-14d19331b541?source=rss------programming-5) (2026-12-17)
 
 </details>
 
@@ -240,11 +240,11 @@
 <details>
 <summary>👥 Facebook Engineering</summary>
 
+- [A Framework for Anonymizing Unstructured Data](https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/) (2026-12-17)
 - [Exploring AI-Assisted Privacy Vulnerability Discovery](https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/) (2026-12-14)
 - [From Batch to Streaming: Reusing a Migration Methodology at Meta Scale](https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/) (2026-12-14)
 - [Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta](https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/) (2026-12-10)
 - [Battery Life Engineering for AI Glasses](https://engineering.fb.com/2026/12/09/production-engineering/battery-life-engineering-for-ai-glasses/) (2026-12-09)
-- [Meta Is Contributing Velox to the Linux Foundation](https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/) (2026-12-07)
 
 </details>
 
@@ -350,11 +350,11 @@
 <details>
 <summary>▲ Vercel Blog</summary>
 
+- [Agent Plugins 1.1 brings portable hooks to agents](https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents) (2026-12-16)
+- [Vercel Flags now shows SDK key usage](https://vercel.com/changelog/vercel-flags-now-shows-sdk-key-usage) (2026-12-16)
+- [Mark Mildenberger joins Vercel as Chief Legal Officer](https://vercel.com/blog/mark-mildenberger-joins-vercel-as-chief-legal-officer) (2026-12-16)
 - [HarnessAgent v2 adds durable execution](https://vercel.com/changelog/harnessagent-v2-durable-execution) (2026-12-16)
 - [Patching the Linux kernel for 99% faster build cache initialization](https://vercel.com/blog/patching-the-linux-kernel-for-99-faster-build-cache-initialization) (2026-12-16)
-- [You can now sign in to Vercel with your Claude account](https://vercel.com/changelog/sign-in-with-claude-is-now-available-on-vercel) (2026-12-16)
-- [Raven 1 now available on AI Gateway for free](https://vercel.com/changelog/raven-1-now-available-on-ai-gateway-for-free) (2026-12-16)
-- [How we make Vercel Flags fast](https://vercel.com/blog/how-we-make-vercel-flags-fast) (2026-12-15)
 
 </details>
 
@@ -502,11 +502,11 @@ https://www.twilio.com/en-us/blog/developers/tutorials/integrations/openclaw-age
 <details>
 <summary>⚡ Zapier Blog</summary>
 
-- [What is n8n?](https://zapier.com/blog/what-is-n8n) (2026-12-16)
-- [What is a customizable automation platform? Definition, features, and top picks](https://zapier.com/blog/customizable-automation-platform) (2026-12-16)
+- [MuleSoft pricing: Is it worth it? [2027]](https://zapier.com/blog/mulesoft-pricing) (2026-12-16)
 - [What is MuleSoft? [2027]](https://zapier.com/blog/what-is-mulesoft) (2026-12-16)
-- [You can now use your Claude account to sign in to Zapier](https://zapier.com/blog/sign-in-to-zapier-with-claude) (2026-12-16)
-- [API security best practices: 11 steps to keeping your systems safe](https://zapier.com/blog/api-security-best-practices) (2026-12-16)
+- [n8n for marketing automation: Is it a good fit? [2027]](https://zapier.com/blog/n8n-for-marketing-automation) (2026-12-16)
+- [MuleSoft integrations: Capabilities and limitations](https://zapier.com/blog/mulesoft-integrations) (2026-12-16)
+- [Gumloop vs. n8n: Which is best? [2027]](https://zapier.com/blog/gumloop-vs-n8n) (2026-12-16)
 
 </details>
 
@@ -524,11 +524,11 @@ https://www.twilio.com/en-us/blog/developers/tutorials/integrations/openclaw-age
 <details>
 <summary>💬 Slack API</summary>
 
+- [How to Build a Product Launch Plan That Keeps Teams Aligned](https://slack.com/blog/collaboration/product-launch-plan) (2026-12-16)
+- [How to Write a Vision Statement That Inspires Your Team](https://slack.com/blog/collaboration/how-to-write-a-vision-statement) (2026-12-16)
+- [What Is a Project Brief? Definition, Elements, and How to Write One](https://slack.com/blog/productivity/project-brief) (2026-12-16)
+- [Decision Tree Analysis: What It Is and How to Use It](https://slack.com/blog/productivity/decision-tree-analysis) (2026-12-16)
 - [Solving the Last-Mile Problem for AI Agents Starts with the Conversation](https://slack.com/blog/ai/the-last-mile) (2026-12-09)
-- [Slackbot is the on-ramp to AI for every employee](https://slack.com/blog/news/slackbot-ai-for-every-employee) (2026-12-09)
-- [How to Create a Professional Development Plan: Steps, Examples, and Tips](https://slack.com/blog/productivity/professional-development-plan) (2026-12-03)
-- [What Is Project Scope? A Complete Guide](https://slack.com/blog/productivity/what-is-project-scope) (2026-12-03)
-- [Stretch Goals: What They Are, When They Work, and How to Set Them](https://slack.com/blog/productivity/collaboration-stretch-goals) (2026-12-03)
 
 </details>
 
