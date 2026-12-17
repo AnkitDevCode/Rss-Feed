@@ -9,44 +9,44 @@
 <details>
 <summary>💻 Hacker News</summary>
 
+- [Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?](https://news.ycombinator.com/item?id=50933620) (2026-12-17)
+- [Opus5.5 safeguards trigger when asking about Huawei GPU and local models](https://news.ycombinator.com/item?id=50933107) (2026-12-17)
+- [The case of the bug that caused network cards to catch fire](https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/) (2026-12-17)
+- [Our buildings have grown uglier](https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture) (2026-12-17)
 - [A woman buried in France 23k years ago carried Siberian DNA](https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635) (2026-12-17)
-- [PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'](https://www.pgbouncer.org/changelog.html#pgbouncer-126x) (2026-12-17)
-- [Linux privilege escalation on every kernel from v4.20](https://seclists.org/oss-sec/2026/q4/1214) (2026-12-17)
-- [CU scientists discover first new land mammal from the US in 8 decades](https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades) (2026-12-16)
-- [Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving](https://news.ycombinator.com/item?id=50927980) (2026-12-16)
 
 </details>
 
 <details>
 <summary>📱 The Verge</summary>
 
+- [Tesla spent 2026 quietly quitting the car business](https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab) (2026-12-17)
+- [Google is limiting Search results for users who aren’t signed in](https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in) (2026-12-17)
 - [This compact 45W power bank with two built-in cables is down to $30](https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale) (2026-12-16)
 - [Apple Vision Pro availability has reportedly dried up at most of Apple’s stores](https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply) (2026-12-16)
 - [Alexa is coming to the Amazon Photos app](https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search) (2026-12-16)
-- [Avengers: Doomsday is the quintessential Marvel disappointment](https://www.theverge.com/entertainment/1057402/avengers-doomsday-review) (2026-12-16)
-- [I tested several cases for the Switch 2 and these are the best](https://www.theverge.com/reviews/691319/best-switch-2-cases) (2026-12-16)
 
 </details>
 
 <details>
 <summary>🔬 Ars Technica</summary>
 
+- [Open models had a moment this year: Here's what you need to know about them.](https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/) (2026-12-17)
 - [LG TV firmware suggests performance tuned for reviews site, not real-life content](https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/) (2026-12-16)
 - [Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools](https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/) (2026-12-16)
 - [Google’s hard stance on AI search in schools just cost it $1 billion](https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/) (2026-12-16)
 - [China says Donald Trump and Xi Jinping agreed to "cooperate" on chips](https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/) (2026-12-16)
-- [Everyone's pivoting to military space—except this deep space startup](https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/) (2026-12-16)
 
 </details>
 
 <details>
 <summary>🎓 MIT Technology Review</summary>
 
+- [Why is the world so worried about China’s control of rare earths?](https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/) (2026-12-17)
+- [These 10 charts show what changed in AI in 2026](https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/) (2026-12-17)
 - [The Download: The internet’s bot takeover and introducing AI @ Work](https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/) (2026-12-16)
 - [Bots have taken over the internet. The data confirms it](https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/) (2026-12-16)
 - [Modernizing enterprise infrastructure for AI](https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/) (2026-12-16)
-- [Making data security an advantage in the AI era](https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/) (2026-12-16)
-- [Introducing AI @ Work](https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/) (2026-12-16)
 
 </details>
 
@@ -75,22 +75,22 @@
 <details>
 <summary>👨‍💻 Dev.to</summary>
 
-- [Two ways to count your trials. In this setup, one kept its promise.](https://dev.to/leobotton/two-ways-to-count-your-trials-in-this-setup-one-kept-its-promise-nl6) (2026-12-17)
-- [Build With Hydra 1 Flash: An Open-Weight Research Team in a Rust Harness](https://dev.to/shivaysinghrajput/build-with-hydra-1-flash-an-open-weight-research-team-in-a-rust-harness-29mb) (2026-12-17)
-- [Zero-Backend 1080 1350 Share Cards: Drawing Sacred-Geometry Charts on HTML5 Canvas](https://dev.to/kimi_lei_75681971a6fdb01d/zero-backend-1080x1350-share-cards-drawing-sacred-geometry-charts-on-html5-canvas-4jd5) (2026-12-17)
-- [Every Prompt Is an Egress Event](https://dev.to/aiorg/every-prompt-is-an-egress-event-2m5d) (2026-12-17)
-- [What AI-Native Actually Means](https://dev.to/aiorg/what-ai-native-actually-means-lac) (2026-12-17)
+- [An Automated Audit Graded Our Open-Source Project 'D' — and Chatbots Started Quoting It](https://dev.to/swsgbl/an-automated-audit-graded-our-open-source-project-d-and-chatbots-started-quoting-it-46f8) (2026-12-17)
+- [Light is already moving data in AI data centers (Day 1 of 5 on the AI hardware shift)](https://dev.to/jian_hong_5afb8bc1ea45789/light-is-already-moving-data-in-ai-data-centers-day-1-of-5-on-the-ai-hardware-shift-547h) (2026-12-17)
+- [Bind every signature to its purpose](https://dev.to/zero_heartbeat_06a3625d7a/bind-every-signature-to-its-purpose-2ap9) (2026-12-17)
+- [glob.glob Found 3 Camera Clips and Path.glob Found 4 in the Same Folder: Python's Two Globs Disagree About Dot-Files](https://dev.to/superfunicular/globglob-found-3-camera-clips-and-pathglob-found-4-in-the-same-folder-pythons-two-globs-3e80) (2026-12-17)
+- [#showdev: Splitting WhatsApp sales chats between humans by day and a bot by night](https://dev.to/leadmavo_support_db467aca/showdev-splitting-whatsapp-sales-chats-between-humans-by-day-and-a-bot-by-night-1jm5) (2026-12-17)
 
 </details>
 
 <details>
 <summary>✍️ Medium - Programming</summary>
 
-- [How to Build a Python Developer Portfolio With Real Projects](https://medium.com/@laibamufti24/how-to-build-a-python-developer-portfolio-with-real-projects-2e3b210c89bb?source=rss------programming-5) (2026-12-17)
-- [Class vs Struct vs Record](https://medium.com/@abhibhaiofficial/class-vs-struct-vs-record-9604dfc11224?source=rss------programming-5) (2026-12-17)
-- [I Compared 5 Best Web Scraping APIs for Python Developers](https://medium.com/write-your-world/i-compared-5-best-web-scraping-apis-for-python-developers-a910bf19e883?source=rss------programming-5) (2026-12-17)
-- [สรุปผลสำรวจ State of JS 2026](https://medium.com/@patnp/%E0%B8%AA%E0%B8%A3%E0%B8%B8%E0%B8%9B%E0%B8%9C%E0%B8%A5%E0%B8%AA%E0%B8%B3%E0%B8%A3%E0%B8%A7%E0%B8%88-state-of-js-2026-773554cec5d2?source=rss------programming-5) (2026-12-17)
-- [Will AI Make Junior Developers Obsolete Before They Even Start?](https://pub.towardsai.net/will-ai-make-junior-developers-obsolete-before-they-even-start-14d19331b541?source=rss------programming-5) (2026-12-17)
+- [SciSpace Releases Research API, Free credits for all](https://medium.com/data-science-in-your-pocket/scispace-releases-research-api-free-credits-for-all-b617a43cdfc0?source=rss------programming-5) (2026-12-17)
+- [5 Underrated CSS Properties That Solve Annoying Problems](https://usman-writes.medium.com/underrated-css-properties-that-solve-annoying-problems-9ba70158b8e6?source=rss------programming-5) (2026-12-17)
+- [I Set Out to Build My Own AI Knowledge Assistant. Here’s What I Learned Along the Way.](https://islam-baidaq.medium.com/i-set-out-to-build-my-own-ai-knowledge-assistant-heres-what-i-learned-along-the-way-efe428cf5dff?source=rss------programming-5) (2026-12-17)
+- [I Used AI Every Day for 30 Days: Here’s What Changed](https://medium.com/@saksura84/i-used-ai-every-day-for-30-days-heres-what-changed-67675e1fc336?source=rss------programming-5) (2026-12-17)
+- [How to Automate Email Triage with a 60-Line Python Script](https://medium.com/@asuraxshadow/how-to-automate-email-triage-with-a-60-line-python-script-221df46025ee?source=rss------programming-5) (2026-12-17)
 
 </details>
 
@@ -306,11 +306,11 @@
 <details>
 <summary>💎 JetBrains Blog</summary>
 
+- [Configuring and Debugging an Emulated STM32 With an AI Agent in CLion](https://blog.jetbrains.com/clion/2026/12/renode-stm32/) (2026-12-17)
 - [The State of Python 2026: Key Takeaways and Ecosystem Trends](https://blog.jetbrains.com/pycharm/2026/12/the-state-of-python-2026-key-takeaways-and-ecosystem-trends/) (2026-12-16)
 - [8 Best Self-Hosted CI/CD Tools for 2027](https://blog.jetbrains.com/teamcity/2026/12/best-self-hosted-ci-cd-tools/) (2026-12-16)
 - [Does Mixing AI Providers Improve Code Review?](https://blog.jetbrains.com/research/2026/12/multi-code-review/) (2026-12-16)
 - [Introducing Kotlin Long-Term Security Support](https://blog.jetbrains.com/kotlin/2026/12/introducing-kotlin-long-term-security-support/) (2026-12-16)
-- [How Kotlin developers are using AI today](https://blog.jetbrains.com/kotlin/2026/12/how-kotlin-developers-are-using-ai-today/) (2026-12-15)
 
 </details>
 
@@ -425,8 +425,8 @@ https://www.twilio.com/en-us/blog/developers/tutorials/integrations/openclaw-age
 <details>
 <summary>⚡ Supabase Blog</summary>
 
-- [The Supabase plugin is in the Antigravity Marketplace](https://supabase.com/blog/supabase-plugin-antigravity-marketplace) (2026-12-16)
-- [You can now sign in to Supabase with your Claude account](https://supabase.com/blog/you-can-now-sign-in-to-supabase-with-your-claude-account) (2026-12-15)
+- [You can now sign in to Supabase with your Claude account](https://supabase.com/blog/you-can-now-sign-in-to-supabase-with-your-claude-account) (2026-12-16)
+- [The Supabase plugin is in the Antigravity Marketplace](https://supabase.com/blog/supabase-plugin-antigravity-marketplace) (2026-12-15)
 - [Official Supabase SDKs for Flutter, Swift, Python, Kotlin, Go, and Terraform](https://supabase.com/blog/official-supabase-sdks) (2026-12-11)
 - [Realtime Replay is now generally available](https://supabase.com/blog/realtime-replay-generally-available) (2026-12-11)
 - [Connected Logs: find the root cause faster, with your agents](https://supabase.com/blog/connected-logs-find-the-root-cause-faster) (2026-12-10)
@@ -579,11 +579,11 @@ https://www.twilio.com/en-us/blog/developers/tutorials/integrations/openclaw-age
 <details>
 <summary>📊 Towards Data Science</summary>
 
+- [Why Untrained Neural Networks Favor One Class Even on Balanced Data](https://towardsdatascience.com/why-untrained-neural-networks-favor-one-class-even-on-balanced-data/) (2026-12-17)
 - [5 Practices to Build an AI-Native Team, From RACE Prompts to Governance](https://towardsdatascience.com/5-practices-to-build-an-ai-native-team-from-race-prompts-to-governance/) (2026-12-16)
 - [Data Science Has Split in Two: 3 Questions to Pick Your Side](https://towardsdatascience.com/data-science-has-split-in-two-3-questions-to-pick-your-side/) (2026-12-16)
 - [How to Fix Power BI Matrix Totals That Don't Match the Column Sums](https://towardsdatascience.com/how-to-fix-power-bi-matrix-totals-that-dont-match-the-column-sums/) (2026-12-15)
 - [I Built 20+ Pipelines in 3 Months With LLMs. Design Became the Hard Part](https://towardsdatascience.com/i-built-20-pipelines-in-3-months-with-llms-design-became-the-hard-part/) (2026-12-15)
-- [Identical Correlation Matrices Hid a 32.6-Point MLP Accuracy Gap](https://towardsdatascience.com/identical-correlation-matrices-hid-a-326-point-mlp-accuracy-gap/) (2026-12-14)
 
 </details>
 
@@ -628,17 +628,6 @@ https://www.twilio.com/en-us/blog/developers/tutorials/integrations/openclaw-age
 - [Distill Hiatus](https://distill.pub/2021/distill-hiatus) (2021-07-02)
 - [Adversarial Reprogramming of Neural Cellular Automata](https://distill.pub/selforg/2021/adversarial) (2021-05-06)
 - [Weight Banding](https://distill.pub/2020/circuits/weight-banding) (2021-04-08)
-
-</details>
-
-<details>
-<summary>🧠 DeepMind Blog</summary>
-
-- [Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1](https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/) (2026-12-16)
-- [Advancing frontier cyber defense with Gemini Titanium](https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/) (2026-12-16)
-- [Lyria 4: Evolving music generation into co-production](https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/) (2026-12-15)
-- [How Gemini 4 is helping scientists accelerate their research](https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/) (2026-12-15)
-- [Gemini Decision 2: A frontier decision model](https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/) (2026-12-15)
 
 </details>
 <!-- BLOG-POST-LIST:END -->
