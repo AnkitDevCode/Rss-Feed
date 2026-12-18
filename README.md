@@ -9,33 +9,33 @@
 <details>
 <summary>💻 Hacker News</summary>
 
-- [Sprites (YC W22) is hiring an AI harness engineer in San Francisco](https://www.workatastartup.com/jobs/131519) (2026-12-17)
-- [9.6 CVE in RedHat's Keycloak actively being exploited](https://nvd.nist.gov/vuln/detail/cve-2026-127227) (2026-12-17)
-- [Mojo v1.3.0](https://mojolang.org/releases/v1.3.0/) (2026-12-17)
-- [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/) (2026-12-17)
-- [1Password autofill leaked name, email and partial card numbers](https://www.terra.security/blog/1leak-1password-autofill-leak) (2026-12-17)
+- [GCC, Clang and Rust string sorting is quadratically slow](https://github.com/tczajka/slow-sort) (2026-12-18)
+- [Mathocalypse Tracker](https://defensesindepth.bio/mathocalypse-tracker/) (2026-12-18)
+- [Π1: Expanding the Horizon of Physical Autonomy](https://www.pi.website/blog/pi1) (2026-12-18)
+- [Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed](https://github.com/FedNazar/KittenRed) (2026-12-17)
+- [Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows](https://lukstei.com/dsh-plugins/) (2026-12-17)
 
 </details>
 
 <details>
 <summary>📱 The Verge</summary>
 
-- [I’ve tested many Switch 2 controllers, and these are the best](https://www.theverge.com/tech/791574/best-switch-2-controllers) (2026-12-17)
-- [Hoto’s electric PixelDrive screwdriver is matching its lowest price to date](https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale) (2026-12-17)
-- [The latest MacBook Air is now as cheap as it was on Black Friday](https://www.theverge.com/gadgets/1058340/apple-macbook-air-m5-neo-deal-sale) (2026-12-17)
-- [People are going viral turning GPT-6.3 Astra into a surveillance machine](https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine) (2026-12-17)
-- [You can use Claude to dictate text in other apps and websites now](https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation) (2026-12-17)
+- [Meta’s massive AI data center is putting Congress’ new permitting law to the test](https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law) (2026-12-18)
+- [NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries](https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon) (2026-12-17)
+- [Dreame drops out of CES 2027 amid signs of financial trouble](https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble) (2026-12-17)
+- [Netflix will stream the World Cup in 2030 and 2034](https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034) (2026-12-17)
+- [Googlebooks are getting a new Apps Lab for running Linux apps](https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab) (2026-12-17)
 
 </details>
 
 <details>
 <summary>🔬 Ars Technica</summary>
 
+- [OpenAI reportedly delays smart speaker as it mulls potential business use](https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/) (2026-12-17)
 - [Celebrate the holidays with this nanoscale Christmas tree](https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/) (2026-12-17)
 - [Apple and Micron announce $8.5 billion deal for American-made memory](https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/) (2026-12-17)
 - [LG announces "AI sidekick" software for its 2027 monitors](https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/) (2026-12-17)
 - [TikTok fined $2 billion—largest yet under strict EU tech law](https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/) (2026-12-17)
-- [Gazelle's Ultimate C380+: A eurobike meets Class 3](https://arstechnica.com/gadgets/2026/12/gazelles-ultimate-c380-a-eurobike-meets-class-3/) (2026-12-17)
 
 </details>
 
@@ -53,11 +53,11 @@
 <details>
 <summary>🐙 GitHub Blog</summary>
 
+- [How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day](https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/) (2026-12-17)
 - [How to use evals to make GitHub Copilot more effective](https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/) (2026-12-16)
 - [How GitHub Copilot Fusion can save energy on coding agent tasks](https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/) (2026-12-15)
 - [Update on the May 2026 GitHub security incident](https://blog.github.com/security/update-on-the-may-2026-github-security-incident/) (2026-12-10)
 - [GitHub availability report: November 2026](https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/) (2026-12-10)
-- [Creative coding from algoraves to quantum computing](https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/) (2026-12-09)
 
 </details>
 
@@ -75,22 +75,22 @@
 <details>
 <summary>👨‍💻 Dev.to</summary>
 
-- [Evaluating AI Tools by Bottleneck Instead of Feature Lists](https://dev.to/looplia/evaluating-ai-tools-by-bottleneck-instead-of-feature-lists-4pnb) (2026-12-17)
-- [Member First, Grant Second: A Screen-Order Triage for AI Models](https://dev.to/ingridnowak509/member-first-grant-second-a-screen-order-triage-for-ai-models-be8) (2026-12-17)
-- [The 20-day TLS trap: Windows drops ECDSA P-256 roots on Feb 23, 2027 (before Chrome and Edge)](https://dev.to/ironkem/the-20-day-tls-trap-windows-drops-ecdsa-p-256-roots-on-feb-23-2027-before-chrome-and-edge-844) (2026-12-17)
-- [The conversations nobody rehearses with you](https://dev.to/viktor_katsman_cb60931abd/the-conversations-nobody-rehearses-with-you-nf9) (2026-12-17)
-- [The client has not paid: what to send on day 1, 7, 14 and 30 (without burning the relationship)](https://dev.to/cleverassets/the-client-has-not-paid-what-to-send-on-day-1-7-14-and-30-without-burning-the-relationship-4oh7) (2026-12-17)
+- [Predictive Maintenance in Smart Facilities: Moving Beyond Reactive Repairs](https://dev.to/abrariqbal2002/predictive-maintenance-in-smart-facilities-moving-beyond-reactive-repairs-5b43) (2026-12-18)
+- [Client-Side Audio & Video Noise Suppression in the Browser: AudioWorklet STFT Gating & WebAssembly DSP](https://dev.to/uchitchakma/client-side-audio-video-noise-suppression-in-the-browser-audioworklet-stft-gating-webassembly-2441) (2026-12-18)
+- [Two Hidden LLM API Bill Traps: Solar Mini 4.5's Jan 6 Promo Cliff & MiniMax M3.1 Flash's 2x UTC Clock](https://dev.to/tokenmargindev/two-hidden-llm-api-bill-traps-solar-mini-45s-jan-6-promo-cliff-minimax-m31-flashs-2x-utc-o9m) (2026-12-18)
+- [เครื่องมือ AI ช่วยตรวจสอบโค้ด: ตัวเลือก Open Source, GitLab และ Azure DevOps](https://dev.to/thanawat_wonchai/ekhruuengmuue-ai-chwytrwcchsbokhd-taweluuek-open-source-gitlab-aela-azure-devops-1j24) (2026-12-18)
+- [Outils de revue de code IA : solutions open source, GitLab et Azure DevOps](https://dev.to/antoine_laurentt/outils-de-revue-de-code-ia-solutions-open-source-gitlab-et-azure-devops-oea) (2026-12-18)
 
 </details>
 
 <details>
 <summary>✍️ Medium - Programming</summary>
 
-- [Go 1.28 RC1 Is Here: 20% Faster Builds, Smarter Memory Profiling, and a Reworked HTTP Stack](https://asacrew.medium.com/go-1-28-rc1-is-here-20-faster-builds-smarter-memory-profiling-and-a-reworked-http-stack-94556779e337?source=rss------programming-5) (2026-12-17)
-- [Why Tech Giants Are Buying Books Only to Destroy Them](https://medium.com/skillstuff/why-tech-giants-are-buying-books-only-to-destroy-them-3338c6b7bb3c?source=rss------programming-5) (2026-12-17)
-- [How Should We Measure Expertise When AI Can Help Anyone Pass a Technical Assessment?](https://medium.com/@abdullahali207723/how-should-we-measure-expertise-when-ai-can-help-anyone-pass-a-technical-assessment-1a168938bfdb?source=rss------programming-5) (2026-12-17)
-- [Should You Tell Your AI You Love It?](https://medium.com/food-for-ai/should-you-tell-your-ai-you-love-it-41f645d279e1?source=rss------programming-5) (2026-12-17)
-- [Two Digits, Nine Pins: Watching a Counter Count When the Display Is Never Fully On](https://medium.com/@labouousidi/two-digits-nine-pins-watching-a-counter-count-when-the-display-is-never-fully-on-5363fb3ce92e?source=rss------programming-5) (2026-12-17)
+- [Why does your vibe-coded app look like everyone else’s?](https://code.likeagirl.io/why-does-your-vibe-coded-app-look-like-everyone-elses-95e23cde4959?source=rss------programming-5) (2026-12-18)
+- [Why Is AI Moving from the Cloud to Our Devices? The Rise of On-Device AI and Edge Computing](https://medium.com/@parkker267/why-is-ai-moving-from-the-cloud-to-our-devices-the-rise-of-on-device-ai-and-edge-computing-a475c0a98e92?source=rss------programming-5) (2026-12-18)
+- [JavaScript for Yourself vs. TypeScript for Companies](https://medium.com/@okwudilionyido/javascript-for-yourself-vs-typescript-for-companies-b3aa3ea2c01c?source=rss------programming-5) (2026-12-18)
+- [IEnumerable vs ICollection vs IList vs IQueryable](https://medium.com/@abhibhaiofficial/ienumerable-vs-icollection-vs-ilist-vs-iqueryable-338943949676?source=rss------programming-5) (2026-12-18)
+- [Java Access Modifiers & Methods Explained](https://medium.com/@patelavinashbirgunj/java-access-modifiers-methods-explained-46fe97a3fbd7?source=rss------programming-5) (2026-12-18)
 
 </details>
 
@@ -108,11 +108,11 @@
 <details>
 <summary>🔵 Azure Blog</summary>
 
+- [Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale](https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/) (2026-12-17)
+- [Sovereignty you can verify: How Microsoft and Intel® build trust into every layer](https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer/) (2026-12-16)
 - [The path from AI spend to AI value runs through your infrastructure](https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/) (2026-12-14)
 - [Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications](https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/) (2026-12-09)
 - [From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026](https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/) (2026-12-02)
-- [Microsoft and Oracle bring agentic AI into flow of enterprise work](https://azure.microsoft.com/en-us/blog/microsoft-and-oracle-bring-agentic-ai-into-flow-of-enterprise-work/) (2026-11-17)
-- [Introducing Azure Catalyst agentic modernization and new AI infrastructure innovations](https://azure.microsoft.com/en-us/blog/introducing-azure-catalyst-agentic-modernization-and-new-ai-infrastructure-innovations/) (2026-11-17)
 
 </details>
 
@@ -141,11 +141,11 @@
 <details>
 <summary>🤖 Android Developers Blog</summary>
 
+- [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) (2026-12-17)
 - [How it works: time-based garbage collection triggering](https://developer.android.com/blog/posts/time-based-garbage-collection-triggering) (2026-12-17)
 - [Notes from Google Play 2026: Broader reach, smarter tools, lasting growth](https://developer.android.com/blog/posts/notes-from-google-play-2026) (2026-12-16)
 - [Compose Previews, Crashlytics signals, profiling, and 40+ skills — what's new in Android CLI and skills](https://developer.android.com/blog/posts/android-cli-skills-compose-previews-crashlytics-profiling) (2026-12-15)
 - [Catching Jetpack Compose performance gotchas with your AI coding agent](https://developer.android.com/blog/posts/jetpack-compose-performance-skill-ai-agent) (2026-12-15)
-- [Introducing the Refreshed AndroidX Biometric Libraries: Built for Jetpack Compose and Modern Android](https://developer.android.com/blog/posts/androidx-biometric-libraries-jetpack-compose-android) (2026-12-15)
 
 </details>
 
@@ -196,11 +196,11 @@
 <details>
 <summary>☸️ Kubernetes Blog</summary>
 
+- [Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta](https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/) (2026-12-17)
 - [Kubernetes v1.38: The Lotus of the Heart](https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/) (2026-12-16)
 - [Joint Statement on sorona.xyz and Vulnerability Disclosures](https://kubernetes.io/blog/2026/12/15/sorona-statement/) (2026-12-15)
 - [Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers](https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/) (2026-12-08)
 - [Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention](https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/) (2026-12-01)
-- [Kubernetes v1.38 Sneak Peek](https://kubernetes.io/blog/2026/11/23/kubernetes-v1-38-sneak-peek/) (2026-11-23)
 
 </details>
 
@@ -330,9 +330,9 @@
 
 - [GitLab Secret Scanning: Redesigned for speed, accuracy, and coverage](https://about.gitlab.com/blog/gitlab-secret-scanning/) (2026-12-17)
 - [Cap daily AI spend so no one day or person maxes out your budget](https://about.gitlab.com/blog/gitlab-credits-cost-controls/) (2026-12-17)
+- [GitLab 19.7 released](https://docs.gitlab.com/releases/19/gitlab-19-7-released/) (2026-12-17)
 - [Go beyond the diff to catch breaking changes before they merge](https://about.gitlab.com/blog/code-review-lite-and-standard/) (2026-12-17)
 - [Find and remove risky agent skills with Skill Analyzer](https://about.gitlab.com/blog/agent-skill-scanning/) (2026-12-17)
-- [Who decides whether AI-generated code is safe to ship?](https://about.gitlab.com/blog/ai-generated-code-safe-to-ship/) (2026-12-14)
 
 </details>
 
@@ -350,11 +350,11 @@
 <details>
 <summary>▲ Vercel Blog</summary>
 
+- [Workflow SDK now supports unlimited events per run](https://vercel.com/changelog/workflow-sdk-now-supports-unlimited-events-per-run) (2026-12-17)
 - [Audited ZDR is now live on AI Gateway](https://vercel.com/changelog/audited-zdr-is-now-live-on-ai-gateway) (2026-12-17)
+- [Mistral 5 Flash and Nano now available on AI Gateway](https://vercel.com/changelog/mistral-5-flash-and-nano-now-available-on-ai-gateway) (2026-12-17)
 - [Agent Plugins 1.1 brings portable hooks to agents](https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents) (2026-12-16)
 - [Vercel Flags now shows SDK key usage](https://vercel.com/changelog/vercel-flags-now-shows-sdk-key-usage) (2026-12-16)
-- [Mark Mildenberger joins Vercel as Chief Legal Officer](https://vercel.com/blog/mark-mildenberger-joins-vercel-as-chief-legal-officer) (2026-12-16)
-- [HarnessAgent v2 adds durable execution](https://vercel.com/changelog/harnessagent-v2-durable-execution) (2026-12-16)
 
 </details>
 
@@ -568,11 +568,11 @@ https://www.twilio.com/en-us/blog/developers/tutorials/product/hosting-ai-langua
 <details>
 <summary>🤗 Hugging Face</summary>
 
+- [Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents](https://huggingface.co/blog/nvidia/nemotron-decide-handoff) (2026-12-17)
 - [Adding segmentation and text-free pointing to vLLM for Molmo 3](https://huggingface.co/blog/allenai/molmo3-vllm) (2026-12-17)
 - [Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch](https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2) (2026-12-17)
 - [Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness](https://huggingface.co/blog/mapping-evaluation-ecosystem) (2026-12-17)
 - [SmolSwarm: learning to collaborate through self-distillation](https://huggingface.co/blog/smolswarm) (2026-12-17)
-- [Hugging Face Memo Series](https://huggingface.co/blog/huggingface/hugging-face-memo-series-security) (2026-12-16)
 
 </details>
 
@@ -612,11 +612,11 @@ https://www.twilio.com/en-us/blog/developers/tutorials/product/hosting-ai-langua
 <details>
 <summary>🎯 Machine Learning Mastery</summary>
 
+- [Evaluation, Observability, and Anomaly Detection](https://machinelearningmastery.com/evaluation-observability-and-cost-control/) (2026-12-17)
 - [Cross-Validation Done Right: Avoiding Leakage in Time Series and Grouped Data](https://machinelearningmastery.com/cross-validation-done-right-avoiding-leakage-in-time-series-and-grouped-data/) (2026-12-17)
 - [Building Least-Privilege AI Agents: Scoped Tool Permissions in Python](https://machinelearningmastery.com/building-least-privilege-ai-agents-scoped-tool-permissions-in-python/) (2026-12-16)
 - [Monitoring a Production Model for Data Drift with Evidently and scikit-learn: What the Report Can and Can’t Tell You](https://machinelearningmastery.com/monitoring-a-production-ml-model-for-data-drift-with-evidently-and-scikit-learn/) (2026-12-15)
 - [Multi-Model Serving, Routing, and Adapters](https://machinelearningmastery.com/multi-model-serving-routing-and-adapters/) (2026-12-14)
-- [7 Context Engineering Techniques That Make AI Agents More Reliable](https://machinelearningmastery.com/7-context-engineering-techniques-that-make-ai-agents-more-reliable/) (2026-12-14)
 
 </details>
 
