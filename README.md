@@ -9,11 +9,11 @@
 <details>
 <summary>💻 Hacker News</summary>
 
-- [GCC, Clang and Rust string sorting is quadratically slow](https://github.com/tczajka/slow-sort) (2026-12-18)
-- [Mathocalypse Tracker](https://defensesindepth.bio/mathocalypse-tracker/) (2026-12-18)
-- [Π1: Expanding the Horizon of Physical Autonomy](https://www.pi.website/blog/pi1) (2026-12-18)
-- [Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed](https://github.com/FedNazar/KittenRed) (2026-12-17)
-- [Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows](https://lukstei.com/dsh-plugins/) (2026-12-17)
+- [IP address retention by ISPs approved in Germany](https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328) (2026-12-18)
+- [Show HN: Fredrin.com – The Multiplayer Software Factory](https://www.fredrin.com) (2026-12-18)
+- [Lies, Damned Lies, and AI Benchmarks](https://hamel.dev/blog/posts/benchmarks/) (2026-12-18)
+- [NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card](https://github.com/jonathanmuller/NoModem) (2026-12-18)
+- [Open-source ~30 MB Go alternative to OpenAI Skydive](https://github.com/web-casa/divemakeup) (2026-12-18)
 
 </details>
 
@@ -42,11 +42,11 @@
 <details>
 <summary>🎓 MIT Technology Review</summary>
 
+- [Why people aren’t always onboard with longevity research](https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/) (2026-12-18)
+- [The shocking methane math of the data center boom](https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/) (2026-12-18)
 - [Longevity seekers are usually the bad guys. One couple wants to flip the script.](https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/) (2026-12-17)
 - [The Download: AI’s year in 10 charts and China’s grip on rare earths](https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/) (2026-12-17)
 - [Why is the world so worried about China’s control of rare earths?](https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/) (2026-12-17)
-- [These 10 charts show what changed in AI in 2026](https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/) (2026-12-17)
-- [The Download: The internet’s bot takeover and introducing AI @ Work](https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/) (2026-12-16)
 
 </details>
 
@@ -64,33 +64,33 @@
 <details>
 <summary>📚 Stack Overflow Blog</summary>
 
+- [Harnessing the cache to make your favorite AI faster](https://stackoverflow.blog/2026/12/18/harnessing-the-cache/) (2026-12-18)
 - [Data is a civil liberties issue](https://stackoverflow.blog/2026/12/15/data-is-a-civil-liberties-issue/) (2026-12-15)
 - [The hunt for Black October: Q&A on security vulnerabilities with Elyse Gunn of Nasuni](https://stackoverflow.blog/2026/12/14/the-hunt-for-black-october-q-and-a-on-security-vulnerabilities-with-elyse-gunn-of-nasuni/) (2026-12-14)
 - [Dispatches from O'Reilly: The interfaces are arriving](https://stackoverflow.blog/2026/12/11/dispatches-from-o-reilly-the-interfaces-are-arriving/) (2026-12-11)
 - [Turning watts into tokens without melting the rack](https://stackoverflow.blog/2026/12/11/turning-watts-into-tokens-without-melting-the-rack/) (2026-12-11)
-- [No Dumb Questions: What is local AI? Isn't ChatGPT already on my laptop?](https://stackoverflow.blog/2026/12/10/no-dumb-questions-local-ai/) (2026-12-10)
 
 </details>
 
 <details>
 <summary>👨‍💻 Dev.to</summary>
 
-- [Predictive Maintenance in Smart Facilities: Moving Beyond Reactive Repairs](https://dev.to/abrariqbal2002/predictive-maintenance-in-smart-facilities-moving-beyond-reactive-repairs-5b43) (2026-12-18)
-- [Client-Side Audio & Video Noise Suppression in the Browser: AudioWorklet STFT Gating & WebAssembly DSP](https://dev.to/uchitchakma/client-side-audio-video-noise-suppression-in-the-browser-audioworklet-stft-gating-webassembly-2441) (2026-12-18)
-- [Two Hidden LLM API Bill Traps: Solar Mini 4.5's Jan 6 Promo Cliff & MiniMax M3.1 Flash's 2x UTC Clock](https://dev.to/tokenmargindev/two-hidden-llm-api-bill-traps-solar-mini-45s-jan-6-promo-cliff-minimax-m31-flashs-2x-utc-o9m) (2026-12-18)
-- [เครื่องมือ AI ช่วยตรวจสอบโค้ด: ตัวเลือก Open Source, GitLab และ Azure DevOps](https://dev.to/thanawat_wonchai/ekhruuengmuue-ai-chwytrwcchsbokhd-taweluuek-open-source-gitlab-aela-azure-devops-1j24) (2026-12-18)
-- [Outils de revue de code IA : solutions open source, GitLab et Azure DevOps](https://dev.to/antoine_laurentt/outils-de-revue-de-code-ia-solutions-open-source-gitlab-et-azure-devops-oea) (2026-12-18)
+- [Why Raw ChatGPT Hallucinates Chinese BaZi Birth Charts — And How Deterministic True Solar Time Engines Fix It](https://dev.to/flyrain/why-raw-chatgpt-hallucinates-chinese-bazi-birth-charts-and-how-deterministic-true-solar-time-2543) (2026-12-18)
+- [How to Remove Image Backgrounds Locally in Your Browser (No Uploads)](https://dev.to/skillhey/how-to-remove-image-backgrounds-locally-in-your-browser-no-uploads-l4a) (2026-12-18)
+- [Don't Guess. Verify: I Built Beacon Pro to Stop Scams](https://dev.to/raul_elorcha/dont-guess-verify-i-built-beacon-pro-to-stop-scams-3a7) (2026-12-18)
+- [cTrader Open API Guide for Developers: Connection, OAuth and Orders](https://dev.to/thinkstak/ctrader-open-api-guide-for-developers-connection-oauth-and-orders-307o) (2026-12-18)
+- [Reverse Proxies, Header Normalization, and the CVE-2026-10730 Attack Path](https://dev.to/johnettagaweraks/reverse-proxies-header-normalization-and-the-cve-2026-10730-attack-path-2b6k) (2026-12-18)
 
 </details>
 
 <details>
 <summary>✍️ Medium - Programming</summary>
 
-- [Why does your vibe-coded app look like everyone else’s?](https://code.likeagirl.io/why-does-your-vibe-coded-app-look-like-everyone-elses-95e23cde4959?source=rss------programming-5) (2026-12-18)
-- [Why Is AI Moving from the Cloud to Our Devices? The Rise of On-Device AI and Edge Computing](https://medium.com/@parkker267/why-is-ai-moving-from-the-cloud-to-our-devices-the-rise-of-on-device-ai-and-edge-computing-a475c0a98e92?source=rss------programming-5) (2026-12-18)
-- [JavaScript for Yourself vs. TypeScript for Companies](https://medium.com/@okwudilionyido/javascript-for-yourself-vs-typescript-for-companies-b3aa3ea2c01c?source=rss------programming-5) (2026-12-18)
-- [IEnumerable vs ICollection vs IList vs IQueryable](https://medium.com/@abhibhaiofficial/ienumerable-vs-icollection-vs-ilist-vs-iqueryable-338943949676?source=rss------programming-5) (2026-12-18)
-- [Java Access Modifiers & Methods Explained](https://medium.com/@patelavinashbirgunj/java-access-modifiers-methods-explained-46fe97a3fbd7?source=rss------programming-5) (2026-12-18)
+- [I started a Discord game for my friends. Ten days later it lives on the web.](https://medium.com/@haul/i-started-a-discord-game-for-my-friends-ten-days-later-it-lives-on-the-web-44ed0b6e4bb8?source=rss------programming-5) (2026-12-18)
+- [Authentication and Compliance Hydration: An Architectural Review of High-Throughput Casino Nodes](https://medium.com/@nuhobegiji130/authentication-and-compliance-hydration-an-architectural-review-of-high-throughput-casino-nodes-3b79e502dbe6?source=rss------programming-5) (2026-12-18)
+- [API Design](https://medium.com/@rhutu.takle/api-design-97db85568804?source=rss------programming-5) (2026-12-18)
+- [Authentication and Compliance Hydration: An Architectural Review of High-Throughput Casino Nodes](https://medium.com/@uleqevatu219/authentication-and-compliance-hydration-an-architectural-review-of-high-throughput-casino-nodes-374015eccc1c?source=rss------programming-5) (2026-12-18)
+- [Python DSA Mastery — Part 10](https://amolkharat817.medium.com/python-dsa-mastery-part-10-78448989192e?source=rss------programming-5) (2026-12-18)
 
 </details>
 
@@ -108,11 +108,11 @@
 <details>
 <summary>🔵 Azure Blog</summary>
 
-- [Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale](https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/) (2026-12-17)
-- [Sovereignty you can verify: How Microsoft and Intel® build trust into every layer](https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer/) (2026-12-16)
 - [The path from AI spend to AI value runs through your infrastructure](https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/) (2026-12-14)
 - [Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications](https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/) (2026-12-09)
 - [From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026](https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/) (2026-12-02)
+- [Microsoft and Oracle bring agentic AI into flow of enterprise work](https://azure.microsoft.com/en-us/blog/microsoft-and-oracle-bring-agentic-ai-into-flow-of-enterprise-work/) (2026-11-17)
+- [Introducing Azure Catalyst agentic modernization and new AI infrastructure innovations](https://azure.microsoft.com/en-us/blog/introducing-azure-catalyst-agentic-modernization-and-new-ai-infrastructure-innovations/) (2026-11-17)
 
 </details>
 
@@ -352,9 +352,9 @@
 
 - [Workflow SDK now supports unlimited events per run](https://vercel.com/changelog/workflow-sdk-now-supports-unlimited-events-per-run) (2026-12-17)
 - [Audited ZDR is now live on AI Gateway](https://vercel.com/changelog/audited-zdr-is-now-live-on-ai-gateway) (2026-12-17)
+- [Muse Realtime Voice 1.0 now available on AI Gateway](https://vercel.com/changelog/muse-realtime-voice-1-0-now-available-on-ai-gateway) (2026-12-17)
 - [Mistral 5 Flash and Nano now available on AI Gateway](https://vercel.com/changelog/mistral-5-flash-and-nano-now-available-on-ai-gateway) (2026-12-17)
 - [Agent Plugins 1.1 brings portable hooks to agents](https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents) (2026-12-16)
-- [Vercel Flags now shows SDK key usage](https://vercel.com/changelog/vercel-flags-now-shows-sdk-key-usage) (2026-12-16)
 
 </details>
 
@@ -481,10 +481,10 @@ https://www.twilio.com/en-us/blog/developers/tutorials/product/hosting-ai-langua
 <summary>🚀 Apollo GraphQL</summary>
 
 - [Meet the first Apollo Champion Award winners](https://www.apollographql.com/blog/meet-the-first-apollo-champion-award-winners) (2026-12-17)
+- [Why AI Agents Need Your APIs, and How to Connect Them](https://www.apollographql.com/blog/why-ai-agents-need-your-apis) (2026-12-17)
 - [Apollo Federation version and non-GA feature deprecations: What’s changing and how to upgrade](https://www.apollographql.com/blog/apollo-federation-version-and-non-ga-feature-deprecations-whats-changing-and-how-to-upgrade) (2026-12-15)
 - [Agent Gateway vs. API Gateway](https://www.apollographql.com/blog/agent-gateway-vs-api-gateway) (2026-12-11)
 - [What Is an Agent Gateway?](https://www.apollographql.com/blog/what-is-an-agent-gateway) (2026-12-10)
-- [Apollo Summit 2026 Product Highlights: The Governed Graph for Agents and Apps](https://www.apollographql.com/blog/apollo-summit-2026-product-highlights) (2026-10-07)
 
 </details>
 
@@ -568,7 +568,7 @@ https://www.twilio.com/en-us/blog/developers/tutorials/product/hosting-ai-langua
 <details>
 <summary>🤗 Hugging Face</summary>
 
-- [Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents](https://huggingface.co/blog/nvidia/nemotron-decide-handoff) (2026-12-17)
+- [Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters](https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts) (2026-12-18)
 - [Adding segmentation and text-free pointing to vLLM for Molmo 3](https://huggingface.co/blog/allenai/molmo3-vllm) (2026-12-17)
 - [Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch](https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2) (2026-12-17)
 - [Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness](https://huggingface.co/blog/mapping-evaluation-ecosystem) (2026-12-17)
