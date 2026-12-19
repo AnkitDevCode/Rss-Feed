@@ -9,11 +9,11 @@
 <details>
 <summary>💻 Hacker News</summary>
 
-- [Ask HN: How can one help improve open models?](https://news.ycombinator.com/item?id=50960937) (2026-12-19)
-- [Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook](https://weirdware.io/aurora/cyberpunk-performance.html) (2026-12-19)
-- [Muse Video 2](https://dev.meta.ai/models/muse-video) (2026-12-19)
-- [Three bugs in Anthropic's verified Rattle parser](https://modulovalue.com/blog/bugs-in-a-verified-parser/) (2026-12-18)
-- [LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels](https://arxiv.org/abs/2612.14168) (2026-12-18)
+- [Wix refunded my com domain transfer, locked my account, and now claims ownership](https://news.ycombinator.com/item?id=50962809) (2026-12-19)
+- [Show HN: ML News – Hacker News for machine learning related content](https://mlnews.fyi/) (2026-12-19)
+- [Discord: Enabling Project Phoenix](http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/) (2026-12-19)
+- [“Reject all” didn’t stop tracking on popular websites where the click worked](https://opendingo.com/research/2026-11-popular-websites) (2026-12-19)
+- [Gitlab.com now supports post-quantum SSH keys](https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/) (2026-12-19)
 
 </details>
 
@@ -75,22 +75,22 @@
 <details>
 <summary>👨‍💻 Dev.to</summary>
 
-- [Your AI Agent Needs the Web. Self-Host Firecrawl Instead of Paying Per Scrape](https://dev.to/ylemoncoder/your-ai-agent-needs-the-web-self-host-firecrawl-instead-of-paying-per-scrape-3848) (2026-12-19)
-- [recoloring svg avatar parts with css variables in the browser](https://dev.to/squarefacegen/recoloring-svg-avatar-parts-with-css-variables-in-the-browser-5hmf) (2026-12-19)
-- [How Hidden Prompt Injections Hide in PDF Resumes (and How to Spot Them)](https://dev.to/aastha_agnihotri/how-hidden-prompt-injections-hide-in-pdf-resumes-and-how-to-spot-them-3820) (2026-12-19)
-- [Eleven olsrd Banners: A Small Signal for Mesh Routing Inventory](https://dev.to/nathanieldunderwood/eleven-olsrd-banners-a-small-signal-for-mesh-routing-inventory-35jd) (2026-12-19)
-- [OpenCode by the numbers: 227 releases, latest 2.6.4 | Havoptic](https://dev.to/scotthavird/opencode-by-the-numbers-227-releases-latest-264-havoptic-2a1e) (2026-12-19)
+- [Price-Performance Routing: Matching AI Model Cost to Task Quality](https://dev.to/tahazemmouri/price-performance-routing-matching-ai-model-cost-to-task-quality-1jn9) (2026-12-19)
+- [A 32-check GEO audit engine in vanilla JS and Python stdlib — no dependencies, SSRF-hardened](https://dev.to/ongyeollab/a-32-check-geo-audit-engine-in-vanilla-js-and-python-stdlib-no-dependencies-ssrf-hardened-4c0h) (2026-12-19)
+- [Subtitle Translation QA Before Delivery: A Practical File Checklist](https://dev.to/after50agents/subtitle-translation-qa-before-delivery-a-practical-file-checklist-1o2d) (2026-12-19)
+- [Claude Code vs Aider: Terminal Agent Benchmarks on Real 500k-LOC Codebases](https://dev.to/grfdsasdvef/claude-code-vs-aider-terminal-agent-benchmarks-on-real-500k-loc-codebases-3lc8) (2026-12-19)
+- [The Birth of CUDA: How a $599 Gaming Card Secretly Shipped an AI Supercomputer](https://dev.to/catstory/the-birth-of-cuda-how-a-599-gaming-card-secretly-shipped-an-ai-supercomputer-46nn) (2026-12-19)
 
 </details>
 
 <details>
 <summary>✍️ Medium - Programming</summary>
 
-- [Loading related data: Eager vs Lazy vs Explicit](https://medium.com/@abhibhaiofficial/loading-related-data-eager-vs-lazy-vs-explicit-98ae32c829ec?source=rss------programming-5) (2026-12-19)
-- [PostgreSQL Joins: INNER, LEFT, FULL, and Self Joins Explained](https://medium.com/@yogeshft/postgresql-joins-inner-left-full-and-self-joins-explained-e59b4b0af29c?source=rss------programming-5) (2026-12-19)
-- [Java Constructors Explained — Types & Chaining](https://medium.com/@patelavinashbirgunj/java-constructors-explained-types-chaining-36d766b35bee?source=rss------programming-5) (2026-12-19)
-- [Claude Code vs Gemini CLI vs Codex: Which Free Tier Is Actually Worth It in December 2026?](https://medium.com/@trends24/claude-code-vs-gemini-cli-vs-codex-which-free-tier-is-actually-worth-it-in-december-2026-109f57e79911?source=rss------programming-5) (2026-12-19)
-- [Sorting: the old way vs the modern way](https://istephenm.medium.com/sorting-the-old-way-vs-the-modern-way-f95bb0ae9ba3?source=rss------programming-5) (2026-12-19)
+- [Amazon blocked my Python script in minutes. Yahoo Finance never noticed.](https://medium.com/@theonlyanil/amazon-blocked-my-python-script-in-minutes-yahoo-finance-never-noticed-11964d147e2a?source=rss------programming-5) (2026-12-19)
+- [SQL Just Gave a Customer an Order They Never Placed](https://aws.plainenglish.io/sql-just-gave-a-customer-an-order-they-never-placed-02aa9bac11ce?source=rss------programming-5) (2026-12-19)
+- [Sorting the Table Changed Which Row Was Selected](https://ai.plainenglish.io/sorting-the-table-changed-which-row-was-selected-1782ec1f51db?source=rss------programming-5) (2026-12-19)
+- [Muse Glimmer 1.5 vs Qwen4 35B vs Inkling 2 Mini](https://medium.com/data-science-in-your-pocket/muse-glimmer-1-5-vs-qwen4-35b-vs-inkling-2-mini-21465a30c53d?source=rss------programming-5) (2026-12-19)
+- [The Code Review Comments That Actually Matter](https://medium.com/skillstuff/the-code-review-comments-that-actually-matter-b6e00cc8f197?source=rss------programming-5) (2026-12-19)
 
 </details>
 
@@ -218,11 +218,11 @@
 <details>
 <summary>🎬 Netflix Tech Blog</summary>
 
+- [Generative Recommendation at Netflix with Semantic IDs](https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4) (2026-12-19)
 - [Isolating, observing and controlling AI agents](https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4) (2026-12-15)
 - [How Netflix Sees Inside GenAI Requests](https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4) (2026-12-15)
 - [Inference in Netflix’s Model Serving: From Classical ML to LLMs](https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4) (2026-12-11)
 - [To Catch an Uplift: Measuring the Impact of Ads on Netflix](https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4) (2026-12-07)
-- [How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet](https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?source=rss----2615bd06b42e---4) (2026-11-30)
 
 </details>
 
@@ -628,17 +628,6 @@ https://www.twilio.com/en-us/blog/developers/tutorials/product/hosting-ai-langua
 - [Distill Hiatus](https://distill.pub/2021/distill-hiatus) (2021-07-02)
 - [Adversarial Reprogramming of Neural Cellular Automata](https://distill.pub/selforg/2021/adversarial) (2021-05-06)
 - [Weight Banding](https://distill.pub/2020/circuits/weight-banding) (2021-04-08)
-
-</details>
-
-<details>
-<summary>🧠 DeepMind Blog</summary>
-
-- [Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1](https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/) (2026-12-16)
-- [Advancing frontier cyber defense with Gemini Titanium](https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/) (2026-12-16)
-- [Lyria 4: Evolving music generation into co-production](https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/) (2026-12-15)
-- [How Gemini 4 is helping scientists accelerate their research](https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/) (2026-12-15)
-- [Gemini Decision 2: A frontier decision model](https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/) (2026-12-15)
 
 </details>
 <!-- BLOG-POST-LIST:END -->
