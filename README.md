@@ -9,22 +9,22 @@
 <details>
 <summary>💻 Hacker News</summary>
 
-- [Self-hosting your own media considered harmful according to YouTube (2025)](https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/) (2026-12-19)
-- [1Password to Ditch Corporate Linux Devices After Fake Job Led to Breach](https://m.slashdot.org/story/459730) (2026-12-19)
-- [Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497) (2026-12-19)
-- [Former employees say OpenAI and Anthropic prioritized winning over safety](https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety) (2026-12-19)
-- [The Wastefulness of Tech](https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/) (2026-12-19)
+- [License plate cameras appear to violate Pennsylvania law against surveillance](https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/) (2026-12-19)
+- [Tell HN: LinkedIn is resorting to fraud to sell premium](https://news.ycombinator.com/item?id=50968901) (2026-12-19)
+- [Tell HN: Opus 5.5 refuses to work on any "biology-adjacent" code](https://news.ycombinator.com/item?id=50968353) (2026-12-19)
+- [SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say](https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege) (2026-12-19)
+- [Brilliant Computer Chip Diné Weaving](http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html) (2026-12-19)
 
 </details>
 
 <details>
 <summary>📱 The Verge</summary>
 
+- [These are our favorite on-sale gifts you can still grab ahead of Christmas](https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026) (2026-12-19)
 - [The Verge’s 2026 holiday gift guide for kids](https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026) (2026-12-19)
 - [The year AI got better, and the backlash got worse](https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review) (2026-12-19)
 - [Of course AI can’t make GTA VI](https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games) (2026-12-19)
 - [It sure looks like LG tried to cheat on TV benchmarks earlier this year](https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware) (2026-12-19)
-- [Our favorite Installer things of 2026](https://www.theverge.com/tech/1059462/best-things-installer-2026) (2026-12-19)
 
 </details>
 
@@ -75,22 +75,22 @@
 <details>
 <summary>👨‍💻 Dev.to</summary>
 
-- [I Built a $0/mo Curated SaaS Directory + 10-Second Edge SEO Checker on Cloudflare Pages & KV](https://dev.to/blueskyworks/i-built-a-0mo-curated-saas-directory-10-second-edge-seo-checker-on-cloudflare-pages-kv-145j) (2026-12-19)
-- [Why I Built a Zero-Plaid, Anti-Budget Net Worth Ledger With Full CSV & JSON Export (After Outgrowing Excel)](https://dev.to/wb_r/why-i-built-a-zero-plaid-anti-budget-net-worth-ledger-with-full-csv-json-export-after-152b) (2026-12-19)
-- [How I Built a Fast SaaS Note App With Java 21, Sharded SQLite, and Solid 2.0 (No Cloud)](https://dev.to/fckueve/how-i-built-a-fast-saas-note-app-with-java-21-sharded-sqlite-and-solid-20-no-cloud-1470) (2026-12-19)
-- [MagicBrief shut down and Foreplay costs $59/mo — so I built a local-first Meta Ad Library spy](https://dev.to/sebitlab/magicbrief-shut-down-and-foreplay-costs-59mo-so-i-built-a-local-first-meta-ad-library-spy-36p6) (2026-12-19)
-- [Debugging a Stock glibc Binary on a Non-Linux Kernel: Three False Leads and One Missing Register](https://dev.to/tinmc189623/debugging-a-stock-glibc-binary-on-a-non-linux-kernel-three-false-leads-and-one-missing-register-ol) (2026-12-19)
+- [I built Mitten Metal — a free, open-source Michigan cat & scrap price board + parts lister](https://dev.to/auto_pimp/i-built-mitten-metal-a-free-open-source-michigan-cat-scrap-price-board-parts-lister-3n0p) (2026-12-19)
+- [Represent schedule expiry separately from player connectivity](https://dev.to/extraprobytrustfall/represent-schedule-expiry-separately-from-player-connectivity-2ngb) (2026-12-19)
+- [What are best AI model builder labs in Africa in 2026](https://dev.to/john_dd56/what-are-best-ai-model-builder-labs-in-africa-in-2026-4l53) (2026-12-19)
+- [A Decision Brief for CVE-2026-146859: Active Exploitation Meets Service-Impacting Hardening](https://dev.to/oliviamerriweather/a-decision-brief-for-cve-2026-146859-active-exploitation-meets-service-impacting-hardening-2gmb) (2026-12-19)
+- [I Built a Post-Buy Risk Radar for Solana Meme Coins (No Wallet Connect Needed)](https://dev.to/moshiur/i-built-a-post-buy-risk-radar-for-solana-meme-coins-no-wallet-connect-needed-4d33) (2026-12-19)
 
 </details>
 
 <details>
 <summary>✍️ Medium - Programming</summary>
 
-- [The Data Center Backlash Has a Downtown Answer](https://medium.com/@danny_hayes_II/the-data-center-backlash-has-a-downtown-answer-6c65c52bbfe1?source=rss------programming-5) (2026-12-19)
-- [AoC 2026 · 9-kun: Shikastlangan platani tiklash: cheklovlarni tarqatish va bitta halqa](https://medium.com/@dilshodjon216/aoc-2026-9-kun-shikastlangan-platani-tiklash-cheklovlarni-tarqatish-va-bitta-halqa-208ae1d13a35?source=rss------programming-5) (2026-12-19)
-- [AoC 2026 · 8-kun: 100 trillionchi harf: satrni qurmasdan oʻqish](https://medium.com/@dilshodjon216/aoc-2026-8-kun-100-trillionchi-harf-satrni-qurmasdan-o%CA%BBqish-56b17c4d1858?source=rss------programming-5) (2026-12-19)
-- [AoC 2026 · 7-kun: Belkurakni topish: tenglamalarni birga yechish va ½ ning butun son boʻlishi](https://medium.com/@dilshodjon216/aoc-2026-7-kun-belkurakni-topish-tenglamalarni-birga-yechish-va-%C2%BD-ning-butun-son-bo%CA%BBlishi-7ca2fda9bba3?source=rss------programming-5) (2026-12-19)
-- [AoC 2026 · 6-kun: Chigal simlar: qoʻshnilar roʻyxatidan xarita chizish](https://medium.com/@dilshodjon216/aoc-2026-6-kun-chigal-simlar-qo%CA%BBshnilar-ro%CA%BByxatidan-xarita-chizish-28614dcca736?source=rss------programming-5) (2026-12-19)
+- [Why Intellectual Independence Could Become a Developer’s Greatest Advantage](https://medium.com/@abiby/why-intellectual-independence-could-become-a-developers-greatest-advantage-c2d51f28ee14?source=rss------programming-5) (2026-12-19)
+- [Rust Mutable References and the Borrow Checker: Why Rust Doesn’t Let You Modify Everything at Once](https://medium.com/@zaydislam25/rust-mutable-references-and-the-borrow-checker-why-rust-doesnt-let-you-modify-everything-at-once-3119a4cf7e56?source=rss------programming-5) (2026-12-19)
+- [Creating and Hosting a Gemini Capsule with sourcehut and lowdown](https://brennanbrown.medium.com/creating-and-hosting-a-gemini-capsule-with-sourcehut-and-lowdown-58a2295c5db5?source=rss------programming-5) (2026-12-19)
+- [Meet CrabPad: A Friendly, Local-First Notebook for Learning Rust](https://medium.com/@sumant1122/meet-crabpad-a-friendly-local-first-notebook-for-learning-rust-a39d05f9ef38?source=rss------programming-5) (2026-12-19)
+- [When an if Ignores Your Indentation in Java](https://medium.com/@pakoujuste2019/when-an-if-ignores-your-indentation-in-java-37a32d387579?source=rss------programming-5) (2026-12-19)
 
 </details>
 
