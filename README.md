@@ -9,33 +9,33 @@
 <details>
 <summary>💻 Hacker News</summary>
 
-- [Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key](https://knoxcall.com/blog/article/redis-github-breach-package-signing-key) (2026-12-18)
-- [New versions of CockroachDB are going to be closed source](https://www.cockroachlabs.com/blog/source-code-protection/) (2026-12-18)
-- [Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)](https://github.com/V3sr/chonk.cpp) (2026-12-18)
-- [M 7.1 – East of Hokkaido, Japan](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive) (2026-12-18)
-- [British tax agency was hacked and never told 8.5M people their data was stolen](https://therecord.media/british-tax-agency-hacked-and-never-told-victims) (2026-12-18)
+- [Ask HN: How can one help improve open models?](https://news.ycombinator.com/item?id=50960937) (2026-12-19)
+- [Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook](https://weirdware.io/aurora/cyberpunk-performance.html) (2026-12-19)
+- [Muse Video 2](https://dev.meta.ai/models/muse-video) (2026-12-19)
+- [Three bugs in Anthropic's verified Rattle parser](https://modulovalue.com/blog/bugs-in-a-verified-parser/) (2026-12-18)
+- [LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels](https://arxiv.org/abs/2612.14168) (2026-12-18)
 
 </details>
 
 <details>
 <summary>📱 The Verge</summary>
 
+- [Linux app support fixes one of the Googlebooks’ biggest problems](https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab) (2026-12-18)
+- [ChatGPT’s Skydive voice control is now on Windows](https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control) (2026-12-18)
+- [FTC and DOJ say that reverse acquihires need to go through antitrust review](https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust) (2026-12-18)
 - [Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday](https://www.theverge.com/games/1059335/vampire-survivors-party-poncle) (2026-12-18)
 - [Amazon’s latest streaming sticks are over 50 percent off right now](https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale) (2026-12-18)
-- [007 First Light is getting a sequel](https://www.theverge.com/entertainment/1059072/007-first-light-sequel) (2026-12-18)
-- [The Snap Specs are a disaster](https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses) (2026-12-18)
-- [The first live-action Zelda movie footage is coming next week](https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date) (2026-12-18)
 
 </details>
 
 <details>
 <summary>🔬 Ars Technica</summary>
 
+- [Chemists turn carbon dioxide from the air into recyclable plastic](https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/) (2026-12-18)
+- [PBS station learned “important lessons” after losing access to 50TB of data](https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/) (2026-12-18)
+- [Mom sues Google, says Gemini urged teen daughter to run away](https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/) (2026-12-18)
 - [Here's the roadmap for Starship's first flight from Florida's Space Coast](https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/) (2026-12-18)
 - [State Department takes systems offline amid cybersecurity investigation](https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/) (2026-12-18)
-- [Foxfire is the key to this wooden necklace's green glow](https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/) (2026-12-18)
-- [Dozens of ICE critics may be unmasked as judge declines to block data demands](https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/) (2026-12-18)
-- [Drone swarm talks like dolphins to hide military comms while hunting subs](https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/) (2026-12-18)
 
 </details>
 
@@ -43,7 +43,7 @@
 <summary>🎓 MIT Technology Review</summary>
 
 - [The Download: Changing Hollywood’s longevity narrative](https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/) (2026-12-18)
-- [Why people aren’t always onboard with longevity research](https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/) (2026-12-18)
+- [Why people aren’t always on board with longevity research](https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/) (2026-12-18)
 - [The shocking methane math of the data center boom](https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/) (2026-12-18)
 - [Longevity seekers are usually the bad guys. One couple wants to flip the script.](https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/) (2026-12-17)
 - [The Download: AI’s year in 10 charts and China’s grip on rare earths](https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/) (2026-12-17)
@@ -75,22 +75,22 @@
 <details>
 <summary>👨‍💻 Dev.to</summary>
 
-- [Prompt injection and browser agents: limit the damage](https://dev.to/gobrowz/prompt-injection-and-browser-agents-limit-the-damage-12ch) (2026-12-18)
-- [How to connect your website builder to Claude with MCP](https://dev.to/yuvalcohen/how-to-connect-your-website-builder-to-claude-with-mcp-4a16) (2026-12-18)
-- [I've run 19 judged evaluations of the AI that answers questions about my resume. Here's what they caught.](https://dev.to/andrewavery7/ive-run-19-judged-evaluations-of-the-ai-that-answers-questions-about-my-resume-heres-what-they-59e0) (2026-12-18)
-- [Why Is Ollama Slow on Your 8GB–16GB GPU? The Hidden RAM Offload Cliff & Exact Fixes](https://dev.to/woojinlim530/why-is-ollama-slow-on-your-8gb-16gb-gpu-the-hidden-ram-offload-cliff-exact-fixes-3oi1) (2026-12-18)
-- [LinkedIn carousel tools compared: Taplio, Supergrow, Contentdrips, aiCarousels, Canva, and the one I make](https://dev.to/andrewavery7/linkedin-carousel-tools-compared-taplio-supergrow-contentdrips-aicarousels-canva-and-the-one-93o) (2026-12-18)
+- [Your AI Agent Needs the Web. Self-Host Firecrawl Instead of Paying Per Scrape](https://dev.to/ylemoncoder/your-ai-agent-needs-the-web-self-host-firecrawl-instead-of-paying-per-scrape-3848) (2026-12-19)
+- [recoloring svg avatar parts with css variables in the browser](https://dev.to/squarefacegen/recoloring-svg-avatar-parts-with-css-variables-in-the-browser-5hmf) (2026-12-19)
+- [How Hidden Prompt Injections Hide in PDF Resumes (and How to Spot Them)](https://dev.to/aastha_agnihotri/how-hidden-prompt-injections-hide-in-pdf-resumes-and-how-to-spot-them-3820) (2026-12-19)
+- [Eleven olsrd Banners: A Small Signal for Mesh Routing Inventory](https://dev.to/nathanieldunderwood/eleven-olsrd-banners-a-small-signal-for-mesh-routing-inventory-35jd) (2026-12-19)
+- [OpenCode by the numbers: 227 releases, latest 2.6.4 | Havoptic](https://dev.to/scotthavird/opencode-by-the-numbers-227-releases-latest-264-havoptic-2a1e) (2026-12-19)
 
 </details>
 
 <details>
 <summary>✍️ Medium - Programming</summary>
 
-- [Workstation: A Teacher, a Sand Table, and an Accountable Aide](https://medium.com/@rantnrave31/workstation-a-teacher-a-sand-table-and-an-accountable-aide-8ffd91b61b3e?source=rss------programming-5) (2026-12-18)
-- [How Survivorship Bias Distorts Historical Backtests](https://aiadvances.org/how-survivorship-bias-distorts-historical-backtests-04da21efb2ee?source=rss------programming-5) (2026-12-18)
-- [The Trick Behind a Seamless Carousel Loop](https://medium.com/the-frontend-mindset/the-trick-behind-a-seamless-carousel-loop-0521af3c8f85?source=rss------programming-5) (2026-12-18)
-- [Advent of Code 2026, Day 10: Parking Robots with A* in C++20](https://medium.com/@bianca_ionescu99/advent-of-code-2026-day-10-parking-robots-with-a-in-c-20-3eca74bed3dd?source=rss------programming-5) (2026-12-18)
-- [Why 0.1 + 0.2 Is Not 0.3 in Python (and How to Compare Floats Safely)](https://medium.com/@olegkiriluk6/why-0-1-0-2-is-not-0-3-in-python-and-how-to-compare-floats-safely-1144d425f73f?source=rss------programming-5) (2026-12-18)
+- [Loading related data: Eager vs Lazy vs Explicit](https://medium.com/@abhibhaiofficial/loading-related-data-eager-vs-lazy-vs-explicit-98ae32c829ec?source=rss------programming-5) (2026-12-19)
+- [PostgreSQL Joins: INNER, LEFT, FULL, and Self Joins Explained](https://medium.com/@yogeshft/postgresql-joins-inner-left-full-and-self-joins-explained-e59b4b0af29c?source=rss------programming-5) (2026-12-19)
+- [Java Constructors Explained — Types & Chaining](https://medium.com/@patelavinashbirgunj/java-constructors-explained-types-chaining-36d766b35bee?source=rss------programming-5) (2026-12-19)
+- [Claude Code vs Gemini CLI vs Codex: Which Free Tier Is Actually Worth It in December 2026?](https://medium.com/@trends24/claude-code-vs-gemini-cli-vs-codex-which-free-tier-is-actually-worth-it-in-december-2026-109f57e79911?source=rss------programming-5) (2026-12-19)
+- [Sorting: the old way vs the modern way](https://istephenm.medium.com/sorting-the-old-way-vs-the-modern-way-f95bb0ae9ba3?source=rss------programming-5) (2026-12-19)
 
 </details>
 
@@ -108,11 +108,11 @@
 <details>
 <summary>🔵 Azure Blog</summary>
 
+- [Strengthening security through modernization](https://azure.microsoft.com/en-us/blog/strengthening-security-through-modernization/) (2026-12-18)
 - [Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale](https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/) (2026-12-17)
 - [Sovereignty you can verify: How Microsoft and Intel® build trust into every layer](https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer/) (2026-12-16)
 - [The path from AI spend to AI value runs through your infrastructure](https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/) (2026-12-14)
 - [Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications](https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/) (2026-12-09)
-- [From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026](https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/) (2026-12-02)
 
 </details>
 
@@ -196,11 +196,11 @@
 <details>
 <summary>☸️ Kubernetes Blog</summary>
 
+- [Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files](https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/) (2026-12-18)
 - [Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta](https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/) (2026-12-17)
 - [Kubernetes v1.38: The Lotus of the Heart](https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/) (2026-12-16)
 - [Joint Statement on sorona.xyz and Vulnerability Disclosures](https://kubernetes.io/blog/2026/12/15/sorona-statement/) (2026-12-15)
 - [Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers](https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/) (2026-12-08)
-- [Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention](https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/) (2026-12-01)
 
 </details>
 
@@ -273,10 +273,10 @@
 <details>
 <summary>💳 Stripe Blog</summary>
 
+- [Store and protect payment credentials with Stripe Vault](https://stripe.com/blog/introducing-stripe-vault) (2026-12-18)
 - [The 10-year Stripe Atlas census: How AI is reshaping startups](https://stripe.com/blog/atlas-10-year-census) (2026-12-17)
 - [Giving Tuesday 2026 on Stripe, and four new ways nonprofits can build for 2027](https://stripe.com/blog/giving-tuesday-2026-on-stripe-and-four-new-ways-nonprofits-can-build-for-2027) (2026-12-15)
 - [Expanding Stripe Radar to protect AI companies from token abuse ](https://stripe.com/blog/expanding-stripe-radar-to-protect-ai-companies-from-token-abuse) (2026-12-14)
-- [Inside the 100 fastest-growing AI companies on Stripe: Insights from our data](https://stripe.com/blog/inside-the-100-fastest-growing-ai-companies-on-stripe-insights-from-our-data) (2026-12-10)
 - [Launch and grow your business faster with Stripe in Claude Duet](https://stripe.com/blog/launch-and-grow-your-business-faster-with-stripe-in-claude-duet) (2026-12-10)
 
 </details>
@@ -329,10 +329,10 @@
 <summary>🦊 GitLab Blog</summary>
 
 - [The NSPM-19 clock is running on your agency's code](https://about.gitlab.com/blog/nspm-19-clock-running-agency-code/) (2026-12-18)
+- [GitLab.com now supports post-quantum SSH keys](https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/) (2026-12-18)
 - [What our EAB heard about scaling agents without losing trust](https://about.gitlab.com/blog/executive-advisory-board-scaling-agents-trust/) (2026-12-18)
 - [Amazon Ergo is now on GitLab Duo Agent Platform](https://about.gitlab.com/blog/amazon-ergo-on-duo-agent-platform/) (2026-12-18)
 - [GitLab Secret Scanning: Redesigned for speed, accuracy, and coverage](https://about.gitlab.com/blog/gitlab-secret-scanning/) (2026-12-17)
-- [Cap daily AI spend so no one day or person maxes out your budget](https://about.gitlab.com/blog/gitlab-credits-cost-controls/) (2026-12-17)
 
 </details>
 
@@ -350,11 +350,11 @@
 <details>
 <summary>▲ Vercel Blog</summary>
 
+- [Holiday bundle: $10 for Pro and Token Pass](https://vercel.com/changelog/holiday-bundle-10-for-pro-and-token-pass) (2026-12-18)
+- [Token Pass now starts at $5 for up to $100 in tokens](https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens) (2026-12-18)
+- [Run Android in Vercel Sandbox](https://vercel.com/changelog/run-android-in-vercel-sandbox) (2026-12-18)
 - [Seedance 2.6 now available on AI Gateway](https://vercel.com/changelog/seedance-2-6-now-available-on-ai-gateway) (2026-12-18)
 - [Observability Plus no longer counts cache writes as CDN Requests](https://vercel.com/changelog/observability-plus-no-longer-counts-cache-writes-as-cdn-requests) (2026-12-18)
-- [Timelines and audit logs for Vercel Alerts](https://vercel.com/changelog/timelines-and-audit-logs-for-vercel-alerts) (2026-12-18)
-- [Gemini Helium now available on AI Gateway](https://vercel.com/changelog/gemini-helium-now-available-on-ai-gateway) (2026-12-18)
-- [raven-1 now available on AI Gateway for free](https://vercel.com/changelog/raven-1-now-available-on-ai-gateway-for-free) (2026-12-18)
 
 </details>
 
@@ -480,11 +480,11 @@ https://www.twilio.com/en-us/blog/developers/tutorials/product/hosting-ai-langua
 <details>
 <summary>🚀 Apollo GraphQL</summary>
 
+- [Beyond Tool Sprawl: Why Agents Should Write Their Own Tools](https://www.apollographql.com/blog/beyond-tool-sprawl-why-agents-should-write-their-own-tools) (2026-12-18)
 - [Meet the first Apollo Champion Award winners](https://www.apollographql.com/blog/meet-the-first-apollo-champion-award-winners) (2026-12-17)
 - [Why AI Agents Need Your APIs, and How to Connect Them](https://www.apollographql.com/blog/why-ai-agents-need-your-apis) (2026-12-17)
 - [Apollo Federation version and non-GA feature deprecations: What’s changing and how to upgrade](https://www.apollographql.com/blog/apollo-federation-version-and-non-ga-feature-deprecations-whats-changing-and-how-to-upgrade) (2026-12-15)
 - [Agent Gateway vs. API Gateway](https://www.apollographql.com/blog/agent-gateway-vs-api-gateway) (2026-12-11)
-- [What Is an Agent Gateway?](https://www.apollographql.com/blog/what-is-an-agent-gateway) (2026-12-10)
 
 </details>
 
@@ -557,11 +557,11 @@ https://www.twilio.com/en-us/blog/developers/tutorials/product/hosting-ai-langua
 <details>
 <summary>🔥 PyTorch Blog</summary>
 
+- [Capturing a Diffusion Trajectory in a CUDA Graph Inside a Running Speech Service](https://pytorch.org/blog/capturing-a-diffusion-trajectory-in-a-cuda-graph-inside-a-running-speech-service/) (2026-12-18)
 - [PyTorch and vLLM partner with Hugging Face on Xet-optimized container images](https://pytorch.org/blog/pytorch-and-vllm-partner-with-hugging-face-on-xet-optimized-container-images/) (2026-12-18)
 - [PyTorch 2.16 Release Blog](https://pytorch.org/blog/pytorch-2-16-release-blog/) (2026-12-17)
 - [PyTorch Foundation Ambassador Community Highlights December 2026](https://pytorch.org/blog/pytorch-foundation-ambassador-community-highlights-december-2026/) (2026-12-17)
 - [Performant Profiling: Mapping CUDA Graph Kernels to Fully Qualified PyTorch Layer Names](https://pytorch.org/blog/performant-profiling-mapping-cuda-graph-kernels-to-fully-qualified-pytorch-layer-names/) (2026-12-16)
-- [Save the Dates for PyTorch Conferences in 2027](https://pytorch.org/blog/save-the-dates-for-pytorch-conferences-in-2027/) (2026-12-11)
 
 </details>
 
