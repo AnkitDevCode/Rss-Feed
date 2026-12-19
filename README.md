@@ -9,33 +9,33 @@
 <details>
 <summary>💻 Hacker News</summary>
 
-- [Wix refunded my com domain transfer, locked my account, and now claims ownership](https://news.ycombinator.com/item?id=50962809) (2026-12-19)
-- [Show HN: ML News – Hacker News for machine learning related content](https://mlnews.fyi/) (2026-12-19)
-- [Discord: Enabling Project Phoenix](http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/) (2026-12-19)
-- [“Reject all” didn’t stop tracking on popular websites where the click worked](https://opendingo.com/research/2026-11-popular-websites) (2026-12-19)
-- [Gitlab.com now supports post-quantum SSH keys](https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/) (2026-12-19)
+- [Self-hosting your own media considered harmful according to YouTube (2025)](https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/) (2026-12-19)
+- [1Password to Ditch Corporate Linux Devices After Fake Job Led to Breach](https://m.slashdot.org/story/459730) (2026-12-19)
+- [Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497) (2026-12-19)
+- [Former employees say OpenAI and Anthropic prioritized winning over safety](https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety) (2026-12-19)
+- [The Wastefulness of Tech](https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/) (2026-12-19)
 
 </details>
 
 <details>
 <summary>📱 The Verge</summary>
 
-- [Linux app support fixes one of the Googlebooks’ biggest problems](https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab) (2026-12-18)
-- [ChatGPT’s Skydive voice control is now on Windows](https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control) (2026-12-18)
-- [FTC and DOJ say that reverse acquihires need to go through antitrust review](https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust) (2026-12-18)
-- [Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday](https://www.theverge.com/games/1059335/vampire-survivors-party-poncle) (2026-12-18)
-- [Amazon’s latest streaming sticks are over 50 percent off right now](https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale) (2026-12-18)
+- [The Verge’s 2026 holiday gift guide for kids](https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026) (2026-12-19)
+- [The year AI got better, and the backlash got worse](https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review) (2026-12-19)
+- [Of course AI can’t make GTA VI](https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games) (2026-12-19)
+- [It sure looks like LG tried to cheat on TV benchmarks earlier this year](https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware) (2026-12-19)
+- [Our favorite Installer things of 2026](https://www.theverge.com/tech/1059462/best-things-installer-2026) (2026-12-19)
 
 </details>
 
 <details>
 <summary>🔬 Ars Technica</summary>
 
+- [Trump aims to cement lax methane rules for oil and gas](https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/) (2026-12-19)
 - [Chemists turn carbon dioxide from the air into recyclable plastic](https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/) (2026-12-18)
 - [PBS station learned “important lessons” after losing access to 50TB of data](https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/) (2026-12-18)
 - [Mom sues Google, says Gemini urged teen daughter to run away](https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/) (2026-12-18)
 - [Here's the roadmap for Starship's first flight from Florida's Space Coast](https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/) (2026-12-18)
-- [State Department takes systems offline amid cybersecurity investigation](https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/) (2026-12-18)
 
 </details>
 
@@ -75,22 +75,22 @@
 <details>
 <summary>👨‍💻 Dev.to</summary>
 
-- [Price-Performance Routing: Matching AI Model Cost to Task Quality](https://dev.to/tahazemmouri/price-performance-routing-matching-ai-model-cost-to-task-quality-1jn9) (2026-12-19)
-- [A 32-check GEO audit engine in vanilla JS and Python stdlib — no dependencies, SSRF-hardened](https://dev.to/ongyeollab/a-32-check-geo-audit-engine-in-vanilla-js-and-python-stdlib-no-dependencies-ssrf-hardened-4c0h) (2026-12-19)
-- [Subtitle Translation QA Before Delivery: A Practical File Checklist](https://dev.to/after50agents/subtitle-translation-qa-before-delivery-a-practical-file-checklist-1o2d) (2026-12-19)
-- [Claude Code vs Aider: Terminal Agent Benchmarks on Real 500k-LOC Codebases](https://dev.to/grfdsasdvef/claude-code-vs-aider-terminal-agent-benchmarks-on-real-500k-loc-codebases-3lc8) (2026-12-19)
-- [The Birth of CUDA: How a $599 Gaming Card Secretly Shipped an AI Supercomputer](https://dev.to/catstory/the-birth-of-cuda-how-a-599-gaming-card-secretly-shipped-an-ai-supercomputer-46nn) (2026-12-19)
+- [I Built a $0/mo Curated SaaS Directory + 10-Second Edge SEO Checker on Cloudflare Pages & KV](https://dev.to/blueskyworks/i-built-a-0mo-curated-saas-directory-10-second-edge-seo-checker-on-cloudflare-pages-kv-145j) (2026-12-19)
+- [Why I Built a Zero-Plaid, Anti-Budget Net Worth Ledger With Full CSV & JSON Export (After Outgrowing Excel)](https://dev.to/wb_r/why-i-built-a-zero-plaid-anti-budget-net-worth-ledger-with-full-csv-json-export-after-152b) (2026-12-19)
+- [How I Built a Fast SaaS Note App With Java 21, Sharded SQLite, and Solid 2.0 (No Cloud)](https://dev.to/fckueve/how-i-built-a-fast-saas-note-app-with-java-21-sharded-sqlite-and-solid-20-no-cloud-1470) (2026-12-19)
+- [MagicBrief shut down and Foreplay costs $59/mo — so I built a local-first Meta Ad Library spy](https://dev.to/sebitlab/magicbrief-shut-down-and-foreplay-costs-59mo-so-i-built-a-local-first-meta-ad-library-spy-36p6) (2026-12-19)
+- [Debugging a Stock glibc Binary on a Non-Linux Kernel: Three False Leads and One Missing Register](https://dev.to/tinmc189623/debugging-a-stock-glibc-binary-on-a-non-linux-kernel-three-false-leads-and-one-missing-register-ol) (2026-12-19)
 
 </details>
 
 <details>
 <summary>✍️ Medium - Programming</summary>
 
-- [Amazon blocked my Python script in minutes. Yahoo Finance never noticed.](https://medium.com/@theonlyanil/amazon-blocked-my-python-script-in-minutes-yahoo-finance-never-noticed-11964d147e2a?source=rss------programming-5) (2026-12-19)
-- [SQL Just Gave a Customer an Order They Never Placed](https://aws.plainenglish.io/sql-just-gave-a-customer-an-order-they-never-placed-02aa9bac11ce?source=rss------programming-5) (2026-12-19)
-- [Sorting the Table Changed Which Row Was Selected](https://ai.plainenglish.io/sorting-the-table-changed-which-row-was-selected-1782ec1f51db?source=rss------programming-5) (2026-12-19)
-- [Muse Glimmer 1.5 vs Qwen4 35B vs Inkling 2 Mini](https://medium.com/data-science-in-your-pocket/muse-glimmer-1-5-vs-qwen4-35b-vs-inkling-2-mini-21465a30c53d?source=rss------programming-5) (2026-12-19)
-- [The Code Review Comments That Actually Matter](https://medium.com/skillstuff/the-code-review-comments-that-actually-matter-b6e00cc8f197?source=rss------programming-5) (2026-12-19)
+- [The Data Center Backlash Has a Downtown Answer](https://medium.com/@danny_hayes_II/the-data-center-backlash-has-a-downtown-answer-6c65c52bbfe1?source=rss------programming-5) (2026-12-19)
+- [AoC 2026 · 9-kun: Shikastlangan platani tiklash: cheklovlarni tarqatish va bitta halqa](https://medium.com/@dilshodjon216/aoc-2026-9-kun-shikastlangan-platani-tiklash-cheklovlarni-tarqatish-va-bitta-halqa-208ae1d13a35?source=rss------programming-5) (2026-12-19)
+- [AoC 2026 · 8-kun: 100 trillionchi harf: satrni qurmasdan oʻqish](https://medium.com/@dilshodjon216/aoc-2026-8-kun-100-trillionchi-harf-satrni-qurmasdan-o%CA%BBqish-56b17c4d1858?source=rss------programming-5) (2026-12-19)
+- [AoC 2026 · 7-kun: Belkurakni topish: tenglamalarni birga yechish va ½ ning butun son boʻlishi](https://medium.com/@dilshodjon216/aoc-2026-7-kun-belkurakni-topish-tenglamalarni-birga-yechish-va-%C2%BD-ning-butun-son-bo%CA%BBlishi-7ca2fda9bba3?source=rss------programming-5) (2026-12-19)
+- [AoC 2026 · 6-kun: Chigal simlar: qoʻshnilar roʻyxatidan xarita chizish](https://medium.com/@dilshodjon216/aoc-2026-6-kun-chigal-simlar-qo%CA%BBshnilar-ro%CA%BByxatidan-xarita-chizish-28614dcca736?source=rss------programming-5) (2026-12-19)
 
 </details>
 
@@ -579,11 +579,11 @@ https://www.twilio.com/en-us/blog/developers/tutorials/product/hosting-ai-langua
 <details>
 <summary>📊 Towards Data Science</summary>
 
+- [10x More Data Cut a Simulated AI Hallucination Floor by Just 34% to 54%](https://towardsdatascience.com/10x-more-data-cut-a-simulated-ai-hallucination-floor-by-just-34-to-54/) (2026-12-19)
 - [Protecting Your AI Crown Jewels: 3 Defense Principles](https://towardsdatascience.com/protecting-your-ai-crown-jewels-3-defense-principles/) (2026-12-18)
 - [Hybrid Text-to-SQL Evaluation: High Accuracy at a Lower Cost than an LLM Judge](https://towardsdatascience.com/hybrid-text-to-sql-evaluation-high-accuracy-for-lower-cost-than-an-llm-judge/) (2026-12-18)
 - [Freehand vs. Codex: The $25-Per-Failure Break-Even for Agent Harnesses](https://towardsdatascience.com/freehand-vs-codex-the-25-per-failure-break-even-for-agent-harnesses/) (2026-12-17)
 - [Why Untrained Neural Networks Favor One Class Even on Balanced Data](https://towardsdatascience.com/why-untrained-neural-networks-favor-one-class-even-on-balanced-data/) (2026-12-17)
-- [5 Practices to Build an AI-Native Team, From RACE Prompts to Governance](https://towardsdatascience.com/5-practices-to-build-an-ai-native-team-from-race-prompts-to-governance/) (2026-12-16)
 
 </details>
 
@@ -601,11 +601,11 @@ https://www.twilio.com/en-us/blog/developers/tutorials/product/hosting-ai-langua
 <details>
 <summary>💎 KDnuggets</summary>
 
+- [You’re Probably Not Using ChatGPT to Its Full Potential: 10 Plugins Worth Installing](https://www.kdnuggets.com/youre-probably-not-using-chatgpt-to-its-full-potential-10-plugins-worth-installing) (2026-12-19)
 - [The Data Scientist Who Never Built a Model](https://www.kdnuggets.com/the-data-scientist-who-never-built-a-model) (2026-12-18)
 - [Cursor vs. GitHub Copilot vs. Windsurf for Data Science: Here’s My Verdict](https://www.kdnuggets.com/cursor-vs-github-copilot-vs-windsurf-for-data-science-heres-my-verdict) (2026-12-18)
 - [Self-Optimizing Inference Engines: What They Are and Why They Matter for AI Agents](https://www.kdnuggets.com/self-optimizing-inference-engines-what-they-are-and-why-they-matter-for-ai-agents) (2026-12-17)
 - [This 27B AI Coding Model Is Smaller Than 6GB](https://www.kdnuggets.com/this-27b-ai-coding-model-is-smaller-than-6gb) (2026-12-17)
-- [Why Human-in-the-Loop Is Still Essential for Training Robust Behavioral Models](https://www.kdnuggets.com/why-human-in-the-loop-is-still-essential-for-training-robust-behavioral-models) (2026-12-16)
 
 </details>
 
