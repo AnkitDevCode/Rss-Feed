@@ -9,33 +9,33 @@
 <details>
 <summary>💻 Hacker News</summary>
 
-- [Google confirms sign-in requirement for extensive search results](https://www.androidauthority.com/google-search-account-comment-3747661/) (2026-12-20)
-- [Show HN: A web browser for going down rabbit holes](https://news.ycombinator.com/item?id=50975131) (2026-12-20)
-- [TypeScript's new Content Mapper API is a big deal](https://colinhacks.com/essays/typescript-content-mappers) (2026-12-20)
-- [AMD's Venice SoC: Navigating the Data Canals](https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data) (2026-12-20)
-- [Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s](https://compute.cheap/models/deepseek-v4-1-flash) (2026-12-20)
+- [The free-energy principle: a unified brain theory? (2010) [pdf]](https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf) (2026-12-20)
+- [Show HN: Open list of 51 direct cancellation links and refund dispute scripts](https://github.com/hitxueliang/cancel-without-pain) (2026-12-20)
+- [What RLHF and human in the loop mean](https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean) (2026-12-20)
+- [Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic) (2026-12-20)
+- [Cloudflare blocks users who try to avoid being fingerprinted](https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg) (2026-12-20)
 
 </details>
 
 <details>
 <summary>📱 The Verge</summary>
 
+- [Sonos’ original Ace headphones are a great buy at $120 off](https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale) (2026-12-20)
+- [The US is supercharging car dependency](https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit) (2026-12-20)
+- [OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics](https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem) (2026-12-20)
 - [These are our favorite on-sale gifts you can still grab ahead of Christmas](https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026) (2026-12-19)
 - [The Verge’s 2026 holiday gift guide for kids](https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026) (2026-12-19)
-- [The year AI got better, and the backlash got worse](https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review) (2026-12-19)
-- [Of course AI can’t make GTA VI](https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games) (2026-12-19)
-- [It sure looks like LG tried to cheat on TV benchmarks earlier this year](https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware) (2026-12-19)
 
 </details>
 
 <details>
 <summary>🔬 Ars Technica</summary>
 
+- [What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.](https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/) (2026-12-20)
 - [Review: With Dune Part III, we have a sci-fi trilogy for the ages](https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/) (2026-12-19)
 - [Trump aims to cement lax methane rules for oil and gas](https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/) (2026-12-19)
 - [Chemists turn carbon dioxide from the air into recyclable plastic](https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/) (2026-12-18)
 - [PBS station learned “important lessons” after losing access to 50TB of data](https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/) (2026-12-18)
-- [Mom sues Google, says Gemini urged teen daughter to run away](https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/) (2026-12-18)
 
 </details>
 
@@ -75,22 +75,22 @@
 <details>
 <summary>👨‍💻 Dev.to</summary>
 
-- [Hello DEV! Building Solo with Next.js & AI](https://dev.to/ipaoding/hello-dev-building-solo-with-nextjs-ai-4n16) (2026-12-20)
-- [The RSI Never Traded in 2024. Delete 2024 and It Jumps from 41st to 85th Percentile.](https://dev.to/leichenbuilds/the-rsi-never-traded-in-2024-delete-2024-and-it-jumps-from-41st-to-85th-percentile-3doi) (2026-12-20)
-- [WhatsApp AI Agent Block: Why Meta Muse is Triggering Government Scrutiny](https://dev.to/claudecraftai/whatsapp-ai-agent-block-why-meta-muse-is-triggering-government-scrutiny-1f8o) (2026-12-20)
-- [Turn Jira tickets into a client update someone can act on](https://dev.to/effortless_reports/turn-jira-tickets-into-a-client-update-someone-can-act-on-3jpb) (2026-12-20)
-- [Did the image prompt work? Measuring empty space with Python](https://dev.to/laconicleon/did-the-image-prompt-work-measuring-empty-space-with-python-25dh) (2026-12-20)
+- [What 375,000 Trending YouTube Records Taught Me About Big Data Pipelines (and Data Leakage)](https://dev.to/truthsayer123/what-375000-trending-youtube-records-taught-me-about-big-data-pipelines-and-data-leakage-4h3f) (2026-12-20)
+- [Engineering Barndominium & Shouse Floor Plans in TypeScript: 30x40, 40x50 & 40x60 Partitions, IRC R302.6 Firewalls, and 16" O.C. Framing Takeoffs](https://dev.to/plumbdraft/engineering-barndominium-shouse-floor-plans-in-typescript-30x40-40x50-40x60-partitions-irc-2iho) (2026-12-20)
+- [Understanding compression trade-offs with Apache Parquet and DuckDB](https://dev.to/nishikantaray/understanding-compression-trade-offs-with-apache-parquet-and-duckdb-5ccf) (2026-12-20)
+- [I built a free plywood cut list optimizer on Cloudflare Workers. Here's what was harder than expected](https://dev.to/plypilot/i-built-a-free-plywood-cut-list-optimizer-on-cloudflare-workers-heres-what-was-harder-than-2fn9) (2026-12-20)
+- [Clean Messy CSV Exports and Deduplicate Contacts with Python and pandas](https://dev.to/atlasdigitalstudio/clean-messy-csv-exports-and-deduplicate-contacts-with-python-and-pandas-hcn) (2026-12-20)
 
 </details>
 
 <details>
 <summary>✍️ Medium - Programming</summary>
 
-- [Uncrowded B2B Procurement, Docs-Ops & Developer Micro-SaaS Tools Clearing ~$10K/Month: You can…](https://medium.com/@thebruteforceartist/uncrowded-b2b-procurement-docs-ops-developer-micro-saas-tools-clearing-10k-month-you-can-400dc982402f?source=rss------programming-5) (2026-12-20)
-- [70% Lower Cloud Bills: Why Backend Engineers Are Trading Python for Go ](https://medium.com/@utsavmadaan823/70-lower-cloud-bills-why-backend-engineers-are-trading-python-for-go-a5e3cbc1540d?source=rss------programming-5) (2026-12-20)
-- [Daylight Saving Time Billed Our Customers Twice. "Just Store UTC" Did Not Save Us](https://medium.com/engineering-playbook/daylight-saving-time-billed-our-customers-twice-just-store-utc-did-not-save-us-d0f12f0591ff?source=rss------programming-5) (2026-12-20)
-- [We Had Backups. We Had Never Restored One. It Took 19 Hours to Find Out What That Meant](https://medium.com/javarevisited/we-had-backups-we-had-never-restored-one-it-took-19-hours-to-find-out-what-that-meant-74375491864d?source=rss------programming-5) (2026-12-20)
-- [Big Model on Low Effort or Small Model on High Effort](https://medium.com/@Tom1212121/big-model-on-low-effort-or-small-model-on-high-effort-9c779e1b6ccc?source=rss------programming-5) (2026-12-20)
+- [The AI Revolution Still Has a “Something Went Wrong” Problem](https://medium.com/@hi.abr1473/the-ai-revolution-still-has-a-something-went-wrong-problem-7442a531c0e8?source=rss------programming-5) (2026-12-20)
+- [Python’a ?? Geliyor: PEP 824 ve None Kontrolünün Geleceği](https://medium.com/huawei-student-developers-turkiye/pythona-geliyor-pep-824-ve-none-kontrolunun-gelecegi-001b4b2f6057?source=rss------programming-5) (2026-12-20)
+- [Beralih Jadi AI Agent Engineer: Ternyata Modalnya Sudah Ada](https://medium.com/@nafetodev/beralih-jadi-ai-agent-engineer-ternyata-modalnya-sudah-ada-9b49b24e7dc5?source=rss------programming-5) (2026-12-20)
+- [Go From Raw Idea to Unbreakable Production: Why We Built Eggy for the AI-Agent Era](https://medium.com/@mnrendra/go-from-raw-idea-to-unbreakable-production-why-we-built-eggy-for-the-ai-agent-era-66a3b83b29a7?source=rss------programming-5) (2026-12-20)
+- [I Built a Bouncer for My AI Agents. It Mostly Caught Missing Receipts.](https://bryankwandou.medium.com/i-built-a-bouncer-for-my-ai-agents-it-mostly-caught-missing-receipts-f8b188c1976c?source=rss------programming-5) (2026-12-20)
 
 </details>
 
@@ -579,11 +579,11 @@ https://www.twilio.com/en-us/blog/developers/tutorials/product/hosting-ai-langua
 <details>
 <summary>📊 Towards Data Science</summary>
 
+- [Inverse Problem Identifiability, Explained Through Constraint Sets](https://towardsdatascience.com/inverse-problem-identifiability-explained-through-constraint-sets/) (2026-12-20)
 - [10x More Data Cut a Simulated AI Hallucination Floor by Just 34% to 54%](https://towardsdatascience.com/10x-more-data-cut-a-simulated-ai-hallucination-floor-by-just-34-to-54/) (2026-12-19)
 - [Protecting Your AI Crown Jewels: 3 Defense Principles](https://towardsdatascience.com/protecting-your-ai-crown-jewels-3-defense-principles/) (2026-12-18)
 - [Hybrid Text-to-SQL Evaluation: High Accuracy at a Lower Cost than an LLM Judge](https://towardsdatascience.com/hybrid-text-to-sql-evaluation-high-accuracy-for-lower-cost-than-an-llm-judge/) (2026-12-18)
 - [Freehand vs. Codex: The $25-Per-Failure Break-Even for Agent Harnesses](https://towardsdatascience.com/freehand-vs-codex-the-25-per-failure-break-even-for-agent-harnesses/) (2026-12-17)
-- [Why Untrained Neural Networks Favor One Class Even on Balanced Data](https://towardsdatascience.com/why-untrained-neural-networks-favor-one-class-even-on-balanced-data/) (2026-12-17)
 
 </details>
 
@@ -612,11 +612,11 @@ https://www.twilio.com/en-us/blog/developers/tutorials/product/hosting-ai-langua
 <details>
 <summary>🎯 Machine Learning Mastery</summary>
 
+- [Choosing an LLM Serving Stack](https://machinelearningmastery.com/choosing-an-llm-serving-stack/) (2026-12-20)
 - [Evaluation, Observability, and Anomaly Detection](https://machinelearningmastery.com/evaluation-observability-and-cost-control/) (2026-12-17)
 - [Cross-Validation Done Right: Avoiding Leakage in Time Series and Grouped Data](https://machinelearningmastery.com/cross-validation-done-right-avoiding-leakage-in-time-series-and-grouped-data/) (2026-12-17)
 - [Building Least-Privilege AI Agents: Scoped Tool Permissions in Python](https://machinelearningmastery.com/building-least-privilege-ai-agents-scoped-tool-permissions-in-python/) (2026-12-16)
 - [Monitoring a Production Model for Data Drift with Evidently and scikit-learn: What the Report Can and Can’t Tell You](https://machinelearningmastery.com/monitoring-a-production-ml-model-for-data-drift-with-evidently-and-scikit-learn/) (2026-12-15)
-- [Multi-Model Serving, Routing, and Adapters](https://machinelearningmastery.com/multi-model-serving-routing-and-adapters/) (2026-12-14)
 
 </details>
 
