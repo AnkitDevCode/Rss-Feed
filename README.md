@@ -9,11 +9,11 @@
 <details>
 <summary>💻 Hacker News</summary>
 
+- [Google confirms sign-in requirement for extensive search results](https://www.androidauthority.com/google-search-account-comment-3747661/) (2026-12-20)
+- [Show HN: A web browser for going down rabbit holes](https://news.ycombinator.com/item?id=50975131) (2026-12-20)
+- [TypeScript's new Content Mapper API is a big deal](https://colinhacks.com/essays/typescript-content-mappers) (2026-12-20)
+- [AMD's Venice SoC: Navigating the Data Canals](https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data) (2026-12-20)
 - [Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s](https://compute.cheap/models/deepseek-v4-1-flash) (2026-12-20)
-- [Claudnt: A chatbot that refuses every request](https://www.daniellitt.com/research-preview/) (2026-12-20)
-- [OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ](https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026) (2026-12-20)
-- [The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q](https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture) (2026-12-20)
-- [Finding a zero-day RCE in Zoom's custom video codec](https://mrbruh.com/zoom/#exploitation) (2026-12-19)
 
 </details>
 
@@ -75,22 +75,22 @@
 <details>
 <summary>👨‍💻 Dev.to</summary>
 
-- [69 Kendo OData Pages Do Not Measure CVE-2026-141348 Query Injection](https://dev.to/alexanderthornbury/69-kendo-odata-pages-do-not-measure-cve-2026-141348-query-injection-3m5c) (2026-12-20)
-- [Truecaller Is Buying an AI That Makes Your Phone Calls: What the hiRobin Deal Means for Every Indian Business](https://dev.to/habib7442/truecaller-is-buying-an-ai-that-makes-your-phone-calls-what-the-hirobin-deal-means-for-every-29nb) (2026-12-20)
-- [How to Debug Invalid Session Verify Results After Deploy in Go: Cookie Domain](https://dev.to/yorkholloway3257/how-to-debug-invalid-session-verify-results-after-deploy-in-go-cookie-domain-301m) (2026-12-20)
-- [Why Fake GPS Keeps Jumping Back on Android 14–16 (Fused Location, Wi-Fi Scanning & Battery Kill Breakdown)](https://dev.to/stonerphysics/why-fake-gps-keeps-jumping-back-on-android-14-16-fused-location-wi-fi-scanning-battery-kill-1561) (2026-12-20)
-- [A schedule for a bot: cron and systemd timers](https://dev.to/mamalubitlal/a-schedule-for-a-bot-cron-and-systemd-timers-2cfl) (2026-12-20)
+- [Hello DEV! Building Solo with Next.js & AI](https://dev.to/ipaoding/hello-dev-building-solo-with-nextjs-ai-4n16) (2026-12-20)
+- [The RSI Never Traded in 2024. Delete 2024 and It Jumps from 41st to 85th Percentile.](https://dev.to/leichenbuilds/the-rsi-never-traded-in-2024-delete-2024-and-it-jumps-from-41st-to-85th-percentile-3doi) (2026-12-20)
+- [WhatsApp AI Agent Block: Why Meta Muse is Triggering Government Scrutiny](https://dev.to/claudecraftai/whatsapp-ai-agent-block-why-meta-muse-is-triggering-government-scrutiny-1f8o) (2026-12-20)
+- [Turn Jira tickets into a client update someone can act on](https://dev.to/effortless_reports/turn-jira-tickets-into-a-client-update-someone-can-act-on-3jpb) (2026-12-20)
+- [Did the image prompt work? Measuring empty space with Python](https://dev.to/laconicleon/did-the-image-prompt-work-measuring-empty-space-with-python-25dh) (2026-12-20)
 
 </details>
 
 <details>
 <summary>✍️ Medium - Programming</summary>
 
-- [15 Free AI Coding Tools, Ranked From Worst to Best by Someone Who Used Them](https://iffywhy.medium.com/15-free-ai-coding-tools-ranked-from-worst-to-best-by-someone-who-used-them-0a82802104cb?source=rss------programming-5) (2026-12-20)
-- [The Outbox Pattern is built backwards. Here’s why](https://medium.com/@yaninyzwitty/the-outbox-pattern-is-built-backwards-heres-why-4e22103e652d?source=rss------programming-5) (2026-12-20)
-- [How to Prepare for a Technical Interview as a Fresher](https://medium.com/@sureshksidkidu/how-to-prepare-for-a-technical-interview-as-a-fresher-6ef25ff9df68?source=rss------programming-5) (2026-12-20)
-- [Laravel 13.46 Just Flipped Your where() Queries—And Your Test Suite Might Not Catch It](https://sadiqueali.medium.com/laravel-13-46-just-flipped-your-where-queries-and-your-test-suite-might-not-catch-it-72567a21eb79?source=rss------programming-5) (2026-12-20)
-- [Gemini Helium Pricing and Thinking Levels: Should You Switch Your Everyday AI Work?](https://medium.com/ai-workflows-from-japan/gemini-helium-pricing-and-thinking-levels-should-you-switch-your-everyday-ai-work-c63d2adc23ee?source=rss------programming-5) (2026-12-20)
+- [Uncrowded B2B Procurement, Docs-Ops & Developer Micro-SaaS Tools Clearing ~$10K/Month: You can…](https://medium.com/@thebruteforceartist/uncrowded-b2b-procurement-docs-ops-developer-micro-saas-tools-clearing-10k-month-you-can-400dc982402f?source=rss------programming-5) (2026-12-20)
+- [70% Lower Cloud Bills: Why Backend Engineers Are Trading Python for Go ](https://medium.com/@utsavmadaan823/70-lower-cloud-bills-why-backend-engineers-are-trading-python-for-go-a5e3cbc1540d?source=rss------programming-5) (2026-12-20)
+- [Daylight Saving Time Billed Our Customers Twice. "Just Store UTC" Did Not Save Us](https://medium.com/engineering-playbook/daylight-saving-time-billed-our-customers-twice-just-store-utc-did-not-save-us-d0f12f0591ff?source=rss------programming-5) (2026-12-20)
+- [We Had Backups. We Had Never Restored One. It Took 19 Hours to Find Out What That Meant](https://medium.com/javarevisited/we-had-backups-we-had-never-restored-one-it-took-19-hours-to-find-out-what-that-meant-74375491864d?source=rss------programming-5) (2026-12-20)
+- [Big Model on Low Effort or Small Model on High Effort](https://medium.com/@Tom1212121/big-model-on-low-effort-or-small-model-on-high-effort-9c779e1b6ccc?source=rss------programming-5) (2026-12-20)
 
 </details>
 
