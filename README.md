@@ -9,11 +9,11 @@
 <details>
 <summary>💻 Hacker News</summary>
 
-- [License plate cameras appear to violate Pennsylvania law against surveillance](https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/) (2026-12-19)
-- [Tell HN: LinkedIn is resorting to fraud to sell premium](https://news.ycombinator.com/item?id=50968901) (2026-12-19)
-- [Tell HN: Opus 5.5 refuses to work on any "biology-adjacent" code](https://news.ycombinator.com/item?id=50968353) (2026-12-19)
-- [SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say](https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege) (2026-12-19)
-- [Brilliant Computer Chip Diné Weaving](http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html) (2026-12-19)
+- [Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s](https://compute.cheap/models/deepseek-v4-1-flash) (2026-12-20)
+- [Claudnt: A chatbot that refuses every request](https://www.daniellitt.com/research-preview/) (2026-12-20)
+- [OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ](https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026) (2026-12-20)
+- [The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q](https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture) (2026-12-20)
+- [Finding a zero-day RCE in Zoom's custom video codec](https://mrbruh.com/zoom/#exploitation) (2026-12-19)
 
 </details>
 
@@ -31,11 +31,11 @@
 <details>
 <summary>🔬 Ars Technica</summary>
 
+- [Review: With Dune Part III, we have a sci-fi trilogy for the ages](https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/) (2026-12-19)
 - [Trump aims to cement lax methane rules for oil and gas](https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/) (2026-12-19)
 - [Chemists turn carbon dioxide from the air into recyclable plastic](https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/) (2026-12-18)
 - [PBS station learned “important lessons” after losing access to 50TB of data](https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/) (2026-12-18)
 - [Mom sues Google, says Gemini urged teen daughter to run away](https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/) (2026-12-18)
-- [Here's the roadmap for Starship's first flight from Florida's Space Coast](https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/) (2026-12-18)
 
 </details>
 
@@ -75,22 +75,22 @@
 <details>
 <summary>👨‍💻 Dev.to</summary>
 
-- [I built Mitten Metal — a free, open-source Michigan cat & scrap price board + parts lister](https://dev.to/auto_pimp/i-built-mitten-metal-a-free-open-source-michigan-cat-scrap-price-board-parts-lister-3n0p) (2026-12-19)
-- [Represent schedule expiry separately from player connectivity](https://dev.to/extraprobytrustfall/represent-schedule-expiry-separately-from-player-connectivity-2ngb) (2026-12-19)
-- [What are best AI model builder labs in Africa in 2026](https://dev.to/john_dd56/what-are-best-ai-model-builder-labs-in-africa-in-2026-4l53) (2026-12-19)
-- [A Decision Brief for CVE-2026-146859: Active Exploitation Meets Service-Impacting Hardening](https://dev.to/oliviamerriweather/a-decision-brief-for-cve-2026-146859-active-exploitation-meets-service-impacting-hardening-2gmb) (2026-12-19)
-- [I Built a Post-Buy Risk Radar for Solana Meme Coins (No Wallet Connect Needed)](https://dev.to/moshiur/i-built-a-post-buy-risk-radar-for-solana-meme-coins-no-wallet-connect-needed-4d33) (2026-12-19)
+- [69 Kendo OData Pages Do Not Measure CVE-2026-141348 Query Injection](https://dev.to/alexanderthornbury/69-kendo-odata-pages-do-not-measure-cve-2026-141348-query-injection-3m5c) (2026-12-20)
+- [Truecaller Is Buying an AI That Makes Your Phone Calls: What the hiRobin Deal Means for Every Indian Business](https://dev.to/habib7442/truecaller-is-buying-an-ai-that-makes-your-phone-calls-what-the-hirobin-deal-means-for-every-29nb) (2026-12-20)
+- [How to Debug Invalid Session Verify Results After Deploy in Go: Cookie Domain](https://dev.to/yorkholloway3257/how-to-debug-invalid-session-verify-results-after-deploy-in-go-cookie-domain-301m) (2026-12-20)
+- [Why Fake GPS Keeps Jumping Back on Android 14–16 (Fused Location, Wi-Fi Scanning & Battery Kill Breakdown)](https://dev.to/stonerphysics/why-fake-gps-keeps-jumping-back-on-android-14-16-fused-location-wi-fi-scanning-battery-kill-1561) (2026-12-20)
+- [A schedule for a bot: cron and systemd timers](https://dev.to/mamalubitlal/a-schedule-for-a-bot-cron-and-systemd-timers-2cfl) (2026-12-20)
 
 </details>
 
 <details>
 <summary>✍️ Medium - Programming</summary>
 
-- [Why Intellectual Independence Could Become a Developer’s Greatest Advantage](https://medium.com/@abiby/why-intellectual-independence-could-become-a-developers-greatest-advantage-c2d51f28ee14?source=rss------programming-5) (2026-12-19)
-- [Rust Mutable References and the Borrow Checker: Why Rust Doesn’t Let You Modify Everything at Once](https://medium.com/@zaydislam25/rust-mutable-references-and-the-borrow-checker-why-rust-doesnt-let-you-modify-everything-at-once-3119a4cf7e56?source=rss------programming-5) (2026-12-19)
-- [Creating and Hosting a Gemini Capsule with sourcehut and lowdown](https://brennanbrown.medium.com/creating-and-hosting-a-gemini-capsule-with-sourcehut-and-lowdown-58a2295c5db5?source=rss------programming-5) (2026-12-19)
-- [Meet CrabPad: A Friendly, Local-First Notebook for Learning Rust](https://medium.com/@sumant1122/meet-crabpad-a-friendly-local-first-notebook-for-learning-rust-a39d05f9ef38?source=rss------programming-5) (2026-12-19)
-- [When an if Ignores Your Indentation in Java](https://medium.com/@pakoujuste2019/when-an-if-ignores-your-indentation-in-java-37a32d387579?source=rss------programming-5) (2026-12-19)
+- [15 Free AI Coding Tools, Ranked From Worst to Best by Someone Who Used Them](https://iffywhy.medium.com/15-free-ai-coding-tools-ranked-from-worst-to-best-by-someone-who-used-them-0a82802104cb?source=rss------programming-5) (2026-12-20)
+- [The Outbox Pattern is built backwards. Here’s why](https://medium.com/@yaninyzwitty/the-outbox-pattern-is-built-backwards-heres-why-4e22103e652d?source=rss------programming-5) (2026-12-20)
+- [How to Prepare for a Technical Interview as a Fresher](https://medium.com/@sureshksidkidu/how-to-prepare-for-a-technical-interview-as-a-fresher-6ef25ff9df68?source=rss------programming-5) (2026-12-20)
+- [Laravel 13.46 Just Flipped Your where() Queries—And Your Test Suite Might Not Catch It](https://sadiqueali.medium.com/laravel-13-46-just-flipped-your-where-queries-and-your-test-suite-might-not-catch-it-72567a21eb79?source=rss------programming-5) (2026-12-20)
+- [Gemini Helium Pricing and Thinking Levels: Should You Switch Your Everyday AI Work?](https://medium.com/ai-workflows-from-japan/gemini-helium-pricing-and-thinking-levels-should-you-switch-your-everyday-ai-work-c63d2adc23ee?source=rss------programming-5) (2026-12-20)
 
 </details>
 
@@ -350,11 +350,11 @@
 <details>
 <summary>▲ Vercel Blog</summary>
 
+- [Muse Glimmer 1.5 now available on AI Gateway](https://vercel.com/changelog/muse-glimmer-1-5-now-available-on-ai-gateway) (2026-12-19)
 - [Holiday bundle: $10 for Pro and Token Pass](https://vercel.com/changelog/holiday-bundle-10-for-pro-and-token-pass) (2026-12-18)
 - [Token Pass now starts at $5 for up to $100 in tokens](https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens) (2026-12-18)
+- [Kling 4.5 Preview now available on AI Gateway](https://vercel.com/changelog/kling-4-5-preview-now-available-on-ai-gateway) (2026-12-18)
 - [Run Android in Vercel Sandbox](https://vercel.com/changelog/run-android-in-vercel-sandbox) (2026-12-18)
-- [Seedance 2.6 now available on AI Gateway](https://vercel.com/changelog/seedance-2-6-now-available-on-ai-gateway) (2026-12-18)
-- [Observability Plus no longer counts cache writes as CDN Requests](https://vercel.com/changelog/observability-plus-no-longer-counts-cache-writes-as-cdn-requests) (2026-12-18)
 
 </details>
 
@@ -628,6 +628,17 @@ https://www.twilio.com/en-us/blog/developers/tutorials/product/hosting-ai-langua
 - [Distill Hiatus](https://distill.pub/2021/distill-hiatus) (2021-07-02)
 - [Adversarial Reprogramming of Neural Cellular Automata](https://distill.pub/selforg/2021/adversarial) (2021-05-06)
 - [Weight Banding](https://distill.pub/2020/circuits/weight-banding) (2021-04-08)
+
+</details>
+
+<details>
+<summary>🧠 DeepMind Blog</summary>
+
+- [Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1](https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/) (2026-12-16)
+- [Advancing frontier cyber defense with Gemini Titanium](https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/) (2026-12-16)
+- [Lyria 4: Evolving music generation into co-production](https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/) (2026-12-15)
+- [How Gemini 4 is helping scientists accelerate their research](https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/) (2026-12-15)
+- [Gemini Decision 2: A frontier decision model](https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/) (2026-12-15)
 
 </details>
 <!-- BLOG-POST-LIST:END -->
