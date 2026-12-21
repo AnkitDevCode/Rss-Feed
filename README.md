@@ -9,22 +9,22 @@
 <details>
 <summary>💻 Hacker News</summary>
 
-- [I Got a Live Feed of Everyone's Gemini Chat Titles](https://paul.koeck.dev/writeups/gemini-chat-titles) (2026-12-20)
-- [3FS: High Performance Distributed Filesystem](https://github.com/deepseek-ai/3fs) (2026-12-20)
-- [A 17 year old macOS bug](https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug) (2026-12-20)
-- [Luxir: Open-source, Full-text, vector and faceted search with analytics engine](https://luxir.org/) (2026-12-20)
-- [Lode Runner 2099 (now with online vs/coop play)](https://loderunner2099.techpique.com) (2026-12-20)
+- [Multiple Bangladeshi banks suspend digital services to address cyberattack risks](https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661) (2026-12-21)
+- [Anthropic designed Rattle to prevent ML research](https://twitter.com/macintogdev/status/2134722652149358923) (2026-12-21)
+- [Pink Noise Cleans Your Brain During Sleep](https://health-signals-report.blogspot.com/2026/12/how-pink-noise-cleans-your-brain-sleep-mit-discovery.html) (2026-12-21)
+- [EY study: 58% employees say checking the output of AI agents takes more effort](https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned) (2026-12-21)
+- [OpenAI halts AI experiment after agents begin pursuing own goals](https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/) (2026-12-21)
 
 </details>
 
 <details>
 <summary>📱 The Verge</summary>
 
+- [OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry](https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift) (2026-12-21)
 - [The Verge’s 2026 holiday gift guide](https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026) (2026-12-20)
 - [Sonos’ original Ace headphones are a great buy at $120 off](https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale) (2026-12-20)
 - [The US is supercharging car dependency](https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit) (2026-12-20)
 - [OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics](https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem) (2026-12-20)
-- [These are our favorite on-sale gifts you can still grab ahead of Christmas](https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026) (2026-12-19)
 
 </details>
 
@@ -75,22 +75,22 @@
 <details>
 <summary>👨‍💻 Dev.to</summary>
 
-- [Frontera Eficiente de Pareto en Priorización de Producto: RICE, DAR y Python](https://dev.to/datalaria/frontera-eficiente-de-pareto-en-priorizacion-de-producto-rice-dar-y-python-2eap) (2026-12-20)
-- [I open-sourced the calculator that shows small businesses what missed calls cost them](https://dev.to/arman_ameerali/i-open-sourced-the-calculator-that-shows-small-businesses-what-missed-calls-cost-them-iml) (2026-12-20)
-- [Two accounts, one object id: how to tell a real IDOR from a 200](https://dev.to/rockyyy/two-accounts-one-object-id-how-to-tell-a-real-idor-from-a-200-fim) (2026-12-20)
-- [Node.js Streaming AI-Generated Images for Financial Retention Workflows](https://dev.to/darianreed1254/nodejs-streaming-ai-generated-images-for-financial-retention-workflows-519o) (2026-12-20)
-- [How 0% Fees Change Crypto Perp Funding-Rate Arbitrage (Hyperliquid vs Lighter Math + Free Live Scanner)](https://dev.to/starksystems/how-0-fees-change-crypto-perp-funding-rate-arbitrage-hyperliquid-vs-lighter-math-free-live-k3p) (2026-12-20)
+- [Test a Small AI Tool With One Real Customer Job First](https://dev.to/hokodaca/test-a-small-ai-tool-with-one-real-customer-job-first-35og) (2026-12-21)
+- [Building Explainable AI for Look-Alike and Sound-Alike Medication Detection](https://dev.to/onyedikachi_onwurah_00ba3/building-explainable-ai-for-look-alike-and-sound-alike-medication-detection-30lo) (2026-12-21)
+- [Google Shopping's new 500 500 px image minimum (31 Jan 2027): find every image in your feed that is too small](https://dev.to/cellwright/google-shoppings-new-500x500-px-image-minimum-31-jan-2027-find-every-image-in-your-feed-that-is-1847) (2026-12-21)
+- [ElevenLabs Music Costs $0.15/Minute via API — and Defaults to a Model That Dies Jan 31, 2027. The Make Blueprint (and the Plan Traps Most Tutorials Skip)](https://dev.to/aiinnovationstudio/elevenlabs-music-costs-015minute-via-api-and-defaults-to-a-model-that-dies-jan-31-2027-the-5d35) (2026-12-21)
+- [Embeddings Explained: From LLM Internals to Vector Databases and RAG](https://dev.to/amananandrai/embeddings-explained-from-llm-internals-to-vector-databases-and-rag-31b) (2026-12-21)
 
 </details>
 
 <details>
 <summary>✍️ Medium - Programming</summary>
 
-- [Computing Fibonacci in O(log n): matrices vs dynamic programming](https://medium.com/@kenan85/computing-fibonacci-in-o-log-n-matrices-vs-dynamic-programming-dbb18fd63225?source=rss------programming-5) (2026-12-20)
-- [Free tiers should print the cap before you start](https://medium.com/@aiworkbenchnotes/free-tiers-should-print-the-cap-before-you-start-03550df0fc4b?source=rss------programming-5) (2026-12-20)
-- [50 Advanced Java Interview Questions Most Senior Developers Cannot Answer](https://blog.devgenius.io/advanced-java-interview-questions-senior-3e261cae7786?source=rss------programming-5) (2026-12-20)
-- [# Short Legs, Big Dreams: My Unstoppable March Toward the Golden Leg Highway](https://medium.com/@yan.bao76/short-legs-big-dreams-my-unstoppable-march-toward-the-golden-leg-highway-477024eeafed?source=rss------programming-5) (2026-12-20)
-- [Metadados de ferramentas na Fase 1](https://medium.com/@lucasaguiel5/metadados-de-ferramentas-na-fase-1-8f2d8bf56648?source=rss------programming-5) (2026-12-20)
+- [Top 5 Programmers Who Shaped Bangladesh’s Tech Scene](https://medium.com/@accredisure123/top-5-programmers-who-shaped-bangladeshs-tech-scene-78a4336a6e5d?source=rss------programming-5) (2026-12-21)
+- [Your AI Agent Needs a Sandbox](https://medium.com/@roshan.ok/your-ai-agent-needs-a-sandbox-a7f3d4a1f797?source=rss------programming-5) (2026-12-21)
+- [The Phone Book That Filed Names Wherever Its Finger Was](https://medium.com/@ashokramsi/the-phone-book-that-filed-names-wherever-its-finger-was-6893d4a7d15e?source=rss------programming-5) (2026-12-21)
+- [Auditing Favicons, Apple Touch Icons, and Web App Manifests Across Your Domain in Python](https://medium.com/@robert_25245/auditing-favicons-apple-touch-icons-and-web-app-manifests-across-your-domain-in-python-dcc0e0abde07?source=rss------programming-5) (2026-12-21)
+- [A preview that loads is not a preview that works](https://medium.com/@mishraashutoshmishra424/a-preview-that-loads-is-not-a-preview-that-works-c830d7869a77?source=rss------programming-5) (2026-12-21)
 
 </details>
 
@@ -108,11 +108,11 @@
 <details>
 <summary>🔵 Azure Blog</summary>
 
+- [Strengthening security through modernization](https://azure.microsoft.com/en-us/blog/strengthening-security-through-modernization/) (2026-12-18)
 - [Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale](https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/) (2026-12-17)
 - [Sovereignty you can verify: How Microsoft and Intel® build trust into every layer](https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer/) (2026-12-16)
 - [The path from AI spend to AI value runs through your infrastructure](https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/) (2026-12-14)
 - [Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications](https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/) (2026-12-09)
-- [From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026](https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/) (2026-12-02)
 
 </details>
 
@@ -628,6 +628,17 @@ https://www.twilio.com/en-us/blog/developers/tutorials/product/hosting-ai-langua
 - [Distill Hiatus](https://distill.pub/2021/distill-hiatus) (2021-07-02)
 - [Adversarial Reprogramming of Neural Cellular Automata](https://distill.pub/selforg/2021/adversarial) (2021-05-06)
 - [Weight Banding](https://distill.pub/2020/circuits/weight-banding) (2021-04-08)
+
+</details>
+
+<details>
+<summary>🧠 DeepMind Blog</summary>
+
+- [Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1](https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/) (2026-12-16)
+- [Advancing frontier cyber defense with Gemini Titanium](https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/) (2026-12-16)
+- [Lyria 4: Evolving music generation into co-production](https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/) (2026-12-15)
+- [How Gemini 4 is helping scientists accelerate their research](https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/) (2026-12-15)
+- [Gemini Decision 2: A frontier decision model](https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/) (2026-12-15)
 
 </details>
 <!-- BLOG-POST-LIST:END -->
