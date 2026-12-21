@@ -9,44 +9,44 @@
 <details>
 <summary>💻 Hacker News</summary>
 
-- [Multiple Bangladeshi banks suspend digital services to address cyberattack risks](https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661) (2026-12-21)
-- [Anthropic designed Rattle to prevent ML research](https://twitter.com/macintogdev/status/2134722652149358923) (2026-12-21)
-- [Pink Noise Cleans Your Brain During Sleep](https://health-signals-report.blogspot.com/2026/12/how-pink-noise-cleans-your-brain-sleep-mit-discovery.html) (2026-12-21)
-- [EY study: 58% employees say checking the output of AI agents takes more effort](https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned) (2026-12-21)
-- [OpenAI halts AI experiment after agents begin pursuing own goals](https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/) (2026-12-21)
+- [Brain adapts to robotic 'Third Thumb' almost instantly, study finds](https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds) (2026-12-21)
+- [Meta Spies on Muse Conversations](https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html) (2026-12-21)
+- [ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation](https://actionmeshv2.rsabathier.com/) (2026-12-21)
+- [Working on Servo and improving the web platform for everyone](https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/) (2026-12-21)
+- [To Anthropic: "Not a great way for paying back what you learned from others"](https://twitter.com/arthurmensch/status/2134902728568774739) (2026-12-21)
 
 </details>
 
 <details>
 <summary>📱 The Verge</summary>
 
+- [Instinct is the first AI agent given access to Amazon listings](https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration) (2026-12-21)
+- [When we look at AI all we see is ourselves](https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know) (2026-12-21)
+- [We’re getting a Halo movie and Warcraft TV series](https://www.theverge.com/entertainment/1060075/microsoft-skydance-halo-movie-warcraft-tv-series) (2026-12-21)
 - [OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry](https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift) (2026-12-21)
 - [The Verge’s 2026 holiday gift guide](https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026) (2026-12-20)
-- [Sonos’ original Ace headphones are a great buy at $120 off](https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale) (2026-12-20)
-- [The US is supercharging car dependency](https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit) (2026-12-20)
-- [OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics](https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem) (2026-12-20)
 
 </details>
 
 <details>
 <summary>🔬 Ars Technica</summary>
 
+- [“The answer is no”: What comes next after Americans voted against data centers?](https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/) (2026-12-21)
 - [What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.](https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/) (2026-12-20)
 - [Review: With Dune Part III, we have a sci-fi trilogy for the ages](https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/) (2026-12-19)
 - [Trump aims to cement lax methane rules for oil and gas](https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/) (2026-12-19)
 - [Chemists turn carbon dioxide from the air into recyclable plastic](https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/) (2026-12-18)
-- [PBS station learned “important lessons” after losing access to 50TB of data](https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/) (2026-12-18)
 
 </details>
 
 <details>
 <summary>🎓 MIT Technology Review</summary>
 
+- [The Download: AI’s hidden methane problem and our hunt for young innovators](https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/) (2026-12-21)
+- [The six worst technologies of 2026](https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/) (2026-12-21)
 - [The Download: Changing Hollywood’s longevity narrative](https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/) (2026-12-18)
 - [Why people aren’t always on board with longevity research](https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/) (2026-12-18)
 - [The shocking methane math of the data center boom](https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/) (2026-12-18)
-- [Longevity seekers are usually the bad guys. One couple wants to flip the script.](https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/) (2026-12-17)
-- [The Download: AI’s year in 10 charts and China’s grip on rare earths](https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/) (2026-12-17)
 
 </details>
 
@@ -75,22 +75,22 @@
 <details>
 <summary>👨‍💻 Dev.to</summary>
 
-- [Test a Small AI Tool With One Real Customer Job First](https://dev.to/hokodaca/test-a-small-ai-tool-with-one-real-customer-job-first-35og) (2026-12-21)
-- [Building Explainable AI for Look-Alike and Sound-Alike Medication Detection](https://dev.to/onyedikachi_onwurah_00ba3/building-explainable-ai-for-look-alike-and-sound-alike-medication-detection-30lo) (2026-12-21)
-- [Google Shopping's new 500 500 px image minimum (31 Jan 2027): find every image in your feed that is too small](https://dev.to/cellwright/google-shoppings-new-500x500-px-image-minimum-31-jan-2027-find-every-image-in-your-feed-that-is-1847) (2026-12-21)
-- [ElevenLabs Music Costs $0.15/Minute via API — and Defaults to a Model That Dies Jan 31, 2027. The Make Blueprint (and the Plan Traps Most Tutorials Skip)](https://dev.to/aiinnovationstudio/elevenlabs-music-costs-015minute-via-api-and-defaults-to-a-model-that-dies-jan-31-2027-the-5d35) (2026-12-21)
-- [Embeddings Explained: From LLM Internals to Vector Databases and RAG](https://dev.to/amananandrai/embeddings-explained-from-llm-internals-to-vector-databases-and-rag-31b) (2026-12-21)
+- [Why length / 4 is a bad token estimate: UUIDs, Japanese, emoji, and pretty-printed JSON, measured](https://dev.to/frammaakbar/why-length-4-is-a-bad-token-estimate-uuids-japanese-emoji-and-pretty-printed-json-measured-2p81) (2026-12-21)
+- [WhatsApp Order Confirmation for COD in Morocco](https://dev.to/mealiclay01/whatsapp-order-confirmation-for-cod-in-morocco-1jh1) (2026-12-21)
+- [Instagram DM mockup: bubbles, story replies and export sizes](https://dev.to/mockupchat/instagram-dm-mockup-bubbles-story-replies-and-export-sizes-7jm) (2026-12-21)
+- [Shopify to Odoo: Connector or Custom Integration?](https://dev.to/mealiclay01/shopify-to-odoo-connector-or-custom-integration-21hj) (2026-12-21)
+- [Discord chat mockup: the details that make a thread look real](https://dev.to/mockupchat/discord-chat-mockup-the-details-that-make-a-thread-look-real-3775) (2026-12-21)
 
 </details>
 
 <details>
 <summary>✍️ Medium - Programming</summary>
 
-- [Top 5 Programmers Who Shaped Bangladesh’s Tech Scene](https://medium.com/@accredisure123/top-5-programmers-who-shaped-bangladeshs-tech-scene-78a4336a6e5d?source=rss------programming-5) (2026-12-21)
-- [Your AI Agent Needs a Sandbox](https://medium.com/@roshan.ok/your-ai-agent-needs-a-sandbox-a7f3d4a1f797?source=rss------programming-5) (2026-12-21)
-- [The Phone Book That Filed Names Wherever Its Finger Was](https://medium.com/@ashokramsi/the-phone-book-that-filed-names-wherever-its-finger-was-6893d4a7d15e?source=rss------programming-5) (2026-12-21)
-- [Auditing Favicons, Apple Touch Icons, and Web App Manifests Across Your Domain in Python](https://medium.com/@robert_25245/auditing-favicons-apple-touch-icons-and-web-app-manifests-across-your-domain-in-python-dcc0e0abde07?source=rss------programming-5) (2026-12-21)
-- [A preview that loads is not a preview that works](https://medium.com/@mishraashutoshmishra424/a-preview-that-loads-is-not-a-preview-that-works-c830d7869a77?source=rss------programming-5) (2026-12-21)
+- [Authentication and Compliance Hydration: An Architectural Review of High-Throughput Casino Nodes](https://medium.com/@ubupimobomu790/authentication-and-compliance-hydration-an-architectural-review-of-high-throughput-casino-nodes-3bf8fc745677?source=rss------programming-5) (2026-12-21)
+- [Expo SDK 59 Makes On-Device AI a Real Option](https://medium.com/@khanzadaabdulrehman1/expo-sdk-59-makes-on-device-ai-a-real-option-bd97219f5fd3?source=rss------programming-5) (2026-12-21)
+- [Infosys Java Developer Interview Questions (Updated for 2026–27) — 3 Rounds, 14 Questions for 3–6…](https://rathod-ajay.medium.com/infosys-java-developer-interview-questions-updated-for-2026-27-3-rounds-14-questions-for-3-6-c9e5aa16b1f1?source=rss------programming-5) (2026-12-21)
+- [Format, Validate and Compare JSON in Seconds](https://medium.com/@devdeskapp/format-validate-and-compare-json-in-seconds-c5f7b46ec95a?source=rss------programming-5) (2026-12-21)
+- [How Do You Integrate an API Into a Chatbot? Webhooks, Auth and Errors](https://medium.com/@conferbot/chatbot-api-integration-70418efe59bf?source=rss------programming-5) (2026-12-21)
 
 </details>
 
@@ -306,11 +306,11 @@
 <details>
 <summary>💎 JetBrains Blog</summary>
 
+- [JetBrains Focus: What Changes for IntelliJ Platform Plugin Developers](https://blog.jetbrains.com/platform/2026/12/jetbrains-focus-what-changes-for-intellij-platform-plugin-developers/) (2026-12-21)
 - [From Build Queue to Production: Monitoring TeamCity With SquaredUp](https://blog.jetbrains.com/teamcity/2026/12/teamcity-squaredup/) (2026-12-18)
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) (2026-12-18)
 - [JetBrains Academy – December Digest](https://blog.jetbrains.com/education/2026/12/18/jetbrains-academy-december-2026/) (2026-12-18)
 - [Running Qwen4-35B-A3B on a 12 GB GPU with full coding quality](https://blog.jetbrains.com/junie/2026/12/qwen4-35b-junie-local/) (2026-12-17)
-- [Sustainability at JetBrains: Our First EcoVadis Assessment](https://blog.jetbrains.com/team/2026/12/17/sustainability-at-jetbrains-our-first-ecovadis-assessment/) (2026-12-17)
 
 </details>
 
@@ -350,11 +350,11 @@
 <details>
 <summary>▲ Vercel Blog</summary>
 
+- [BotID checks now include reason categories](https://vercel.com/changelog/botid-checks-now-include-reason-categories) (2026-12-21)
 - [Muse Glimmer 1.5 now available on AI Gateway](https://vercel.com/changelog/muse-glimmer-1-5-now-available-on-ai-gateway) (2026-12-19)
 - [Holiday bundle: $10 for Pro and Token Pass](https://vercel.com/changelog/holiday-bundle-10-for-pro-and-token-pass) (2026-12-18)
 - [Token Pass now starts at $5 for up to $100 in tokens](https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens) (2026-12-18)
 - [Kling 4.5 Preview now available on AI Gateway](https://vercel.com/changelog/kling-4-5-preview-now-available-on-ai-gateway) (2026-12-18)
-- [Run Android in Vercel Sandbox](https://vercel.com/changelog/run-android-in-vercel-sandbox) (2026-12-18)
 
 </details>
 
@@ -557,11 +557,11 @@ https://www.twilio.com/en-us/blog/developers/tutorials/product/hosting-ai-langua
 <details>
 <summary>🔥 PyTorch Blog</summary>
 
+- [Customizing PyTorch Linux Wheels for Managed Software Stacks](https://pytorch.org/blog/customizing-pytorch-linux-wheels-for-managed-software-stacks/) (2026-12-21)
 - [Capturing a Diffusion Trajectory in a CUDA Graph Inside a Running Speech Service](https://pytorch.org/blog/capturing-a-diffusion-trajectory-in-a-cuda-graph-inside-a-running-speech-service/) (2026-12-18)
 - [PyTorch and vLLM partner with Hugging Face on Xet-optimized container images](https://pytorch.org/blog/pytorch-and-vllm-partner-with-hugging-face-on-xet-optimized-container-images/) (2026-12-18)
 - [PyTorch 2.16 Release Blog](https://pytorch.org/blog/pytorch-2-16-release-blog/) (2026-12-17)
 - [PyTorch Foundation Ambassador Community Highlights December 2026](https://pytorch.org/blog/pytorch-foundation-ambassador-community-highlights-december-2026/) (2026-12-17)
-- [Performant Profiling: Mapping CUDA Graph Kernels to Fully Qualified PyTorch Layer Names](https://pytorch.org/blog/performant-profiling-mapping-cuda-graph-kernels-to-fully-qualified-pytorch-layer-names/) (2026-12-16)
 
 </details>
 
@@ -579,33 +579,33 @@ https://www.twilio.com/en-us/blog/developers/tutorials/product/hosting-ai-langua
 <details>
 <summary>📊 Towards Data Science</summary>
 
+- [Turn the SDLC Into a Loop for Agents That Build and Become Software](https://towardsdatascience.com/turn-the-sdlc-into-a-loop-for-agents-that-build-and-become-software/) (2026-12-21)
+- [OLS vs. Bottom-Up Forecast Reconciliation: Weights Decide Who Wins](https://towardsdatascience.com/ols-vs-bottom-up-forecast-reconciliation-weights-decide-who-wins/) (2026-12-21)
 - [Inverse Problem Identifiability, Explained Through Constraint Sets](https://towardsdatascience.com/inverse-problem-identifiability-explained-through-constraint-sets/) (2026-12-20)
 - [10x More Data Cut a Simulated AI Hallucination Floor by Just 34% to 54%](https://towardsdatascience.com/10x-more-data-cut-a-simulated-ai-hallucination-floor-by-just-34-to-54/) (2026-12-19)
 - [Protecting Your AI Crown Jewels: 3 Defense Principles](https://towardsdatascience.com/protecting-your-ai-crown-jewels-3-defense-principles/) (2026-12-18)
-- [Hybrid Text-to-SQL Evaluation: High Accuracy at a Lower Cost than an LLM Judge](https://towardsdatascience.com/hybrid-text-to-sql-evaluation-high-accuracy-for-lower-cost-than-an-llm-judge/) (2026-12-18)
-- [Freehand vs. Codex: The $25-Per-Failure Break-Even for Agent Harnesses](https://towardsdatascience.com/freehand-vs-codex-the-25-per-failure-break-even-for-agent-harnesses/) (2026-12-17)
 
 </details>
 
 <details>
 <summary>📈 Analytics Vidhya</summary>
 
+- [Top 10 GitHub Repositories of 2026 by Stars Gained](https://www.analyticsvidhya.com/blog/2026/12/top-github-repositories-2026/) (2026-12-21)
 - [What is a Forward Deployed Engineer and Why it Matters?](https://www.analyticsvidhya.com/blog/2026/12/forward-deployed-engineer-fde-skills/) (2026-12-18)
 - [Sarvam’s Token Factory: Strategic Pivot or Distraction?](https://www.analyticsvidhya.com/blog/2026/12/sarvam-token-factory-strategic-pivot/) (2026-12-16)
 - [Microsoft FreeHand: One Tool Beat Claude Code at Half the Cost ](https://www.analyticsvidhya.com/blog/2026/12/microsoft-freehand-ai-coding-agent/) (2026-12-14)
 - [7 Reasons Big Tech Is Buying AI Agent Security Startups](https://www.analyticsvidhya.com/blog/2026/12/ai-agent-security-acquisition-boom/) (2026-12-11)
-- [Top 10 Free Courses to Master Agentic AI](https://www.analyticsvidhya.com/blog/2026/12/free-agentic-ai-courses/) (2026-12-11)
 
 </details>
 
 <details>
 <summary>💎 KDnuggets</summary>
 
+- [The State of Agentic AI in 2027: Where We’re Headed and What’s Overhyped](https://www.kdnuggets.com/the-state-of-agentic-ai-in-2027-where-were-headed-and-whats-overhyped) (2026-12-21)
 - [You’re Probably Not Using ChatGPT to Its Full Potential: 10 Plugins Worth Installing](https://www.kdnuggets.com/youre-probably-not-using-chatgpt-to-its-full-potential-10-plugins-worth-installing) (2026-12-19)
 - [The Data Scientist Who Never Built a Model](https://www.kdnuggets.com/the-data-scientist-who-never-built-a-model) (2026-12-18)
 - [Cursor vs. GitHub Copilot vs. Windsurf for Data Science: Here’s My Verdict](https://www.kdnuggets.com/cursor-vs-github-copilot-vs-windsurf-for-data-science-heres-my-verdict) (2026-12-18)
 - [Self-Optimizing Inference Engines: What They Are and Why They Matter for AI Agents](https://www.kdnuggets.com/self-optimizing-inference-engines-what-they-are-and-why-they-matter-for-ai-agents) (2026-12-17)
-- [This 27B AI Coding Model Is Smaller Than 6GB](https://www.kdnuggets.com/this-27b-ai-coding-model-is-smaller-than-6gb) (2026-12-17)
 
 </details>
 
@@ -628,17 +628,6 @@ https://www.twilio.com/en-us/blog/developers/tutorials/product/hosting-ai-langua
 - [Distill Hiatus](https://distill.pub/2021/distill-hiatus) (2021-07-02)
 - [Adversarial Reprogramming of Neural Cellular Automata](https://distill.pub/selforg/2021/adversarial) (2021-05-06)
 - [Weight Banding](https://distill.pub/2020/circuits/weight-banding) (2021-04-08)
-
-</details>
-
-<details>
-<summary>🧠 DeepMind Blog</summary>
-
-- [Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1](https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/) (2026-12-16)
-- [Advancing frontier cyber defense with Gemini Titanium](https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/) (2026-12-16)
-- [Lyria 4: Evolving music generation into co-production](https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/) (2026-12-15)
-- [How Gemini 4 is helping scientists accelerate their research](https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/) (2026-12-15)
-- [Gemini Decision 2: A frontier decision model](https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/) (2026-12-15)
 
 </details>
 <!-- BLOG-POST-LIST:END -->
