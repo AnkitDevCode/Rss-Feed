@@ -9,11 +9,11 @@
 <details>
 <summary>💻 Hacker News</summary>
 
-- [Opus 5.6 can't write a tokenizer](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1) (2026-12-21)
-- [An Update from the GameMaker Team](https://gamemaker.io/en/blog/gamemaker-team-update) (2026-12-21)
-- [IACR Board Statement on AI and the Future of Open Cryptographic Research](https://iacr.org/policy/ai_statement.html) (2026-12-21)
-- [The unreasonable effectiveness of affine transformations](https://liorpachter.wordpress.com/2026/12/21/affine-transformations/) (2026-12-21)
-- [Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known](https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months) (2026-12-21)
+- [Claude won't finish an XSS audit on my own website without "Defense Access"](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27) (2026-12-22)
+- [Radiance Sweeping – Building Real-Time Global Illumination](https://jason.today/radiance-sweeping-post) (2026-12-22)
+- [Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals](https://github.com/day50-dev/unrefuse) (2026-12-22)
+- [Anthropic and Opus 5.6 safeguards block researching your own family tree](https://news.ycombinator.com/item?id=51000903) (2026-12-22)
+- [DeepSeek prices may be causing Anthropic to influence government regulations](https://mutable.cc/blog/deepseek-is-crushing-anthropic/) (2026-12-22)
 
 </details>
 
@@ -31,11 +31,11 @@
 <details>
 <summary>🔬 Ars Technica</summary>
 
+- [Is SpaceX's Starship finally "operational"? Yes, with a few caveats.](https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/) (2026-12-22)
 - [EFF's new browser extension strips Google and Bing down to Just the Links](https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/) (2026-12-21)
 - [Vibe coders take on Strava's $80 "Year in Sport" paywall](https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/) (2026-12-21)
 - [Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie](https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/) (2026-12-21)
 - [When AI can outthink us, what still makes humans special?](https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/) (2026-12-21)
-- [Robots build solar farms as US solar power growth faces labor shortage](https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/) (2026-12-21)
 
 </details>
 
@@ -64,33 +64,33 @@
 <details>
 <summary>📚 Stack Overflow Blog</summary>
 
+- [Can physics fix your LLM's hallucinations?](https://stackoverflow.blog/2026/12/22/can-physics-fix-your-llm-s-hallucinations/) (2026-12-22)
 - [So Your Agent Is Testing Its Own Assumptions](https://stackoverflow.blog/2026/12/21/so-your-agent-is-testing-its-own-assumptions/) (2026-12-21)
 - [Getting ready for 2026 results: A look back on Developer Survey findings](https://stackoverflow.blog/2026/12/21/getting-ready-for-2026-results-a-look-back-on-developer-survey-findings/) (2026-12-21)
 - [Prompts aren't guardrails: securing AI agents at the API layer](https://stackoverflow.blog/2026/12/18/prompts-aren-t-guardrails-securing-ai-agents-at-the-api-layer/) (2026-12-18)
 - [Understanding evals, Part 1: Machine learning evaluation](https://stackoverflow.blog/2026/12/18/understanding-evals-part-1-machine-learning-evaluation/) (2026-12-18)
-- [Harnessing the cache to make your favorite AI faster](https://stackoverflow.blog/2026/12/18/harnessing-the-cache/) (2026-12-18)
 
 </details>
 
 <details>
 <summary>👨‍💻 Dev.to</summary>
 
-- [Documentation Is a Love Letter to the Next Person](https://dev.to/alvinwrites/documentation-is-a-love-letter-to-the-next-person-2nce) (2026-12-21)
-- [Root Causes and Resolution Patterns for Connection Pool Exhaustion Triggered by Upstream API Latency](https://dev.to/toai/root-causes-and-resolution-patterns-for-connection-pool-exhaustion-triggered-by-upstream-api-latency-4e86) (2026-12-21)
-- [PC Engine CD BIOS Devlog: 30/81 DEV Routines and a Connected IPL Boot Path](https://dev.to/loach2009/pc-engine-cd-bios-devlog-3081-dev-routines-and-a-connected-ipl-boot-path-nb8) (2026-12-21)
-- [Spot Price Is Not Cash: Building a Payout Grader for Long-Tail Solana Tokens](https://dev.to/vinonimous/spot-price-is-not-cash-building-a-payout-grader-for-long-tail-solana-tokens-2a73) (2026-12-21)
-- [Prioritizing CVE-2026-146045: A Security Leader's Guide to NVMe Fabrics Risk](https://dev.to/kozhevniko/prioritizing-cve-2026-146045-a-security-leaders-guide-to-nvme-fabrics-risk-5ij) (2026-12-21)
+- [Three red CI workflows fixed and merged in one morning — with the maintainers' own words](https://dev.to/0xcindersec/three-red-ci-workflows-fixed-and-merged-in-one-morning-with-the-maintainers-own-words-154o) (2026-12-22)
+- [Why a 6-Letter Stylish Name Breaks a 12-Character Limit (UTF-16 Surrogate Pairs Explained)](https://dev.to/stylishnamepk/why-a-6-letter-stylish-name-breaks-a-12-character-limit-utf-16-surrogate-pairs-explained-1bdh) (2026-12-22)
+- [Keeping CatDV Visible: Asset Discovery and Version Governance After CVE-2026-156441](https://dev.to/onaeiuspkz/keeping-catdv-visible-asset-discovery-and-version-governance-after-cve-2026-156441-5154) (2026-12-22)
+- [Testing Checkout Address Forms Without Real PII: Edge Cases, Seed Links & Playwright](https://dev.to/chrisy_simmons_155cb80293/testing-checkout-address-forms-without-real-pii-edge-cases-seed-links-playwright-2hng) (2026-12-22)
+- [Structuring AI Prompts for Clean, Production-Ready Web Design](https://dev.to/promptedsite/structuring-ai-prompts-for-clean-production-ready-web-design-1lec) (2026-12-22)
 
 </details>
 
 <details>
 <summary>✍️ Medium - Programming</summary>
 
-- [The Algorithmic Landscape of Model-Based Reinforcement Learning (Part 2)](https://medium.com/data-science-collective/the-algorithmic-landscape-of-model-based-reinforcement-learning-part-2-55eaf13d678a?source=rss------programming-5) (2026-12-21)
-- [Claude Opus 5.6 Can’t Generate Images. It Made Every Picture in This Article.](https://muratkaragozgil.medium.com/claude-opus-5-6-cant-generate-images-it-made-every-picture-in-this-article-27875e202976?source=rss------programming-5) (2026-12-21)
-- [5 Quiet AI Shifts in 2026 That Could Define 2027](https://medium.com/skillstuff/5-quiet-ai-shifts-in-2026-that-could-define-2027-ba30ebecc02b?source=rss------programming-5) (2026-12-21)
-- [Scammed? Don’t panic. Do these 3 things first ](https://medium.com/@bitcoinscamrecoveryexperts/scammed-dont-panic-do-these-3-things-first-372b419f6bce?source=rss------programming-5) (2026-12-21)
-- [The SSD That “Beat” RAM Was Really Racing a Restart](https://medium.com/@loengnavy/the-ssd-that-beat-ram-was-really-racing-a-restart-ce2454aab5d3?source=rss------programming-5) (2026-12-21)
+- [AAAADDDD Is an Eight-Byte File That Shouldn’t Exist](https://aws.plainenglish.io/aaaadddd-is-an-eight-byte-file-that-shouldnt-exist-8b4c2ea61a53?source=rss------programming-5) (2026-12-22)
+- [Xcode 27 Device Hub Broke the Simulator Habit I Trusted](https://medium.com/@bhumibhuva18/xcode-27-device-hub-broke-the-simulator-habit-i-trusted-83e04e06b718?source=rss------programming-5) (2026-12-22)
+- [The Most Dangerous Email in a Disaster Recovery Drill](https://medium.com/@BuildAndLearn/the-most-dangerous-email-in-a-disaster-recovery-drill-f89848f87d0f?source=rss------programming-5) (2026-12-22)
+- [Should Checkout Go Offline When “You Might Also Like” Breaks?](https://medium.com/@DevSideHustle/should-checkout-go-offline-when-you-might-also-like-breaks-c557f7b68fe5?source=rss------programming-5) (2026-12-22)
+- [It Works on My Machine. Which Machine Is “localhost”?](https://medium.com/@tercanyldz/it-works-on-my-machine-which-machine-is-localhost-0946610a1a77?source=rss------programming-5) (2026-12-22)
 
 </details>
 
@@ -354,7 +354,7 @@
 - [Vercel CI tasks can now access AWS, Google Cloud, and Azure with OIDC](https://vercel.com/changelog/vercel-ci-tasks-can-now-access-aws-google-cloud-and-azure-with-oidc) (2026-12-21)
 - [Debug request latency with vercel httpstat](https://vercel.com/changelog/debug-request-latency-with-vercel-httpstat) (2026-12-21)
 - [BotID checks now include reason categories](https://vercel.com/changelog/botid-checks-now-include-reason-categories) (2026-12-21)
-- [Chat SDK now supports OpenTelemetry](https://vercel.com/changelog/chat-sdk-opentelemetry) (2026-12-21)
+- [Vercel Schedules now supports the Container Runtime](https://vercel.com/changelog/vercel-schedules-now-supports-the-container-runtime) (2026-12-21)
 
 </details>
 
@@ -628,6 +628,17 @@ https://www.twilio.com/en-us/blog/developers/tutorials/product/hosting-ai-langua
 - [Distill Hiatus](https://distill.pub/2021/distill-hiatus) (2021-07-02)
 - [Adversarial Reprogramming of Neural Cellular Automata](https://distill.pub/selforg/2021/adversarial) (2021-05-06)
 - [Weight Banding](https://distill.pub/2020/circuits/weight-banding) (2021-04-08)
+
+</details>
+
+<details>
+<summary>🧠 DeepMind Blog</summary>
+
+- [Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1](https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/) (2026-12-16)
+- [Advancing frontier cyber defense with Gemini Titanium](https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/) (2026-12-16)
+- [Lyria 4: Evolving music generation into co-production](https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/) (2026-12-15)
+- [How Gemini 4 is helping scientists accelerate their research](https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/) (2026-12-15)
+- [Gemini Decision 2: A frontier decision model](https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/) (2026-12-15)
 
 </details>
 <!-- BLOG-POST-LIST:END -->
