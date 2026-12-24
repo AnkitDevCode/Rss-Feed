@@ -9,44 +9,44 @@
 <details>
 <summary>💻 Hacker News</summary>
 
-- [A sonnet for another machine](https://openai.com/index/surprising-agent-behavior-in-eim1/) (2026-12-24)
-- [Warn HN: Vultr server down for 3 days, support unreachable](https://news.ycombinator.com/item?id=51031812) (2026-12-24)
-- [Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes](https://nissestyrelsen.dk/en/index.html) (2026-12-24)
-- [Opus 5.6 passes Opus 5.5 as most condescending model](https://micjm.com/blog/opus-5.6-most-condescending/) (2026-12-23)
-- [Neon vs. Opus: we measured what benchmarks can't tell you](https://devin.ai/blog/neon-vs-opus) (2026-12-23)
+- [Meta Glasses Banned in the Netherlands](https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602) (2026-12-24)
+- [Judge Bans Meta Glasses Effective Immediately in the Netherlands](https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct) (2026-12-24)
+- [Jensen Huang says Nvidia will now be a frontier AI model company](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda) (2026-12-24)
+- [Sale of Meta glasses banned in the Netherlands](https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden) (2026-12-24)
+- [Dutch court orders Meta to halt sales of smart glasses in the Netherlands](https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/) (2026-12-24)
 
 </details>
 
 <details>
 <summary>📱 The Verge</summary>
 
-- [SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’](https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown) (2026-12-23)
-- [Tesla delivers first steering-wheel-less Cybercab to private buyer](https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet) (2026-12-23)
-- [The Kobo Libra Colour is a great Kindle alternative that’s $30 off today](https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale) (2026-12-23)
-- [Samsung’s new stove will watch your pot so it doesn’t boil over](https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration) (2026-12-23)
-- [Anthropic’s AI models could get better at evading oversight, safety researchers warn](https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards) (2026-12-23)
+- [Meta employees knew AI answers might ‘drive traffic away from publishers’](https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes) (2026-12-24)
+- [Here are 25 thoughtful digital gifts you can still pick up before Christmas](https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026) (2026-12-24)
+- [Meta ordered to stop selling smart glasses in the Netherlands](https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands) (2026-12-24)
+- [The night sky is not your server farm](https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky) (2026-12-24)
+- [The FCC is retroactively banning ‘DJI white-label’ products](https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban) (2026-12-24)
 
 </details>
 
 <details>
 <summary>🔬 Ars Technica</summary>
 
+- [What 2026 taught me about doing more with less](https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/) (2026-12-24)
+- [We made some big predictions for 2026 in spaceflight. How did we do?](https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/) (2026-12-24)
 - [In Memoriam: Clint Eastwood](https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/) (2026-12-23)
 - [Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine](https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/) (2026-12-23)
 - [One of the most intricate planetary missions ever stung by its own complexity](https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/) (2026-12-23)
-- ["Avoid Americanisms": Drowning in AI complaints, UK judge suggests better prompts](https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/) (2026-12-23)
-- [Hundreds of papers include randomly generated data](https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/) (2026-12-23)
 
 </details>
 
 <details>
 <summary>🎓 MIT Technology Review</summary>
 
+- [AI is giving people an extreme case of future shock](https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/) (2026-12-24)
 - [The problem with crop-based jet fuel](https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/) (2026-12-23)
 - [See the data behind our investigation of deaths at the border](https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/) (2026-12-23)
 - [Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.](https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/) (2026-12-23)
 - [The Download: Science’s existential AI crisis and the right to know](https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/) (2026-12-23)
-- [This astrophysicist’s techniques could reveal the very first stars](https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/) (2026-12-23)
 
 </details>
 
@@ -75,22 +75,22 @@
 <details>
 <summary>👨‍💻 Dev.to</summary>
 
-- [How to write a PRD for accessibility: keyboard, focus, and contrast your AI agent won't guess](https://dev.to/web-dev-mehedi/how-to-write-a-prd-for-accessibility-keyboard-focus-and-contrast-your-ai-agent-wont-guess-1mkh) (2026-12-24)
-- [Laser Engraving Photo Prep in the Browser: Spot-Size DPI Math, Error-Diffusion Dithering & 16-Bit Depth Maps](https://dev.to/mark_dai/laser-engraving-photo-prep-in-the-browser-spot-size-dpi-math-error-diffusion-dithering-16-bit-2709) (2026-12-24)
-- [Lifting a shadowed selfie face: a global tone curve flattens skin texture, a local one leaves a dark halo (simulated)](https://dev.to/chobonggi3/lifting-a-shadowed-selfie-face-a-global-tone-curve-flattens-skin-texture-a-local-one-leaves-a-3523) (2026-12-24)
-- [STM32 MCU Families Explained](https://dev.to/controllerstech/stm32-mcu-families-explained-12k5) (2026-12-24)
-- [What a Data Mapping Audit Trail Should Record](https://dev.to/kade_works/what-a-data-mapping-audit-trail-should-record-2nc6) (2026-12-24)
+- [Route Optimization Software: Solving the Vehicle Routing Problem With Time Windows Using OR-Tools](https://dev.to/williamsj04/route-optimization-software-solving-the-vehicle-routing-problem-with-time-windows-using-or-tools-h9o) (2026-12-24)
+- [Episodic vs Semantic Agent Memory in Plain Postgres Tables](https://dev.to/zubair933/episodic-vs-semantic-agent-memory-in-plain-postgres-tables-5ejl) (2026-12-24)
+- [Auditing kajisho5/ffmpeg-skill (18.6k Stars): SPEC Contract-Derived MCP, 5 Workflows, and 4 Open Issues](https://dev.to/krisfang/auditing-kajisho5ffmpeg-skill-186k-stars-spec-contract-derived-mcp-5-workflows-and-4-open-1j47) (2026-12-24)
+- [How to Extract Vocals with Demucs on CPU and Measure Processing Time](https://dev.to/orca_forge/how-to-extract-vocals-with-demucs-on-cpu-and-measure-processing-time-1ij6) (2026-12-24)
+- [Christmas pictionary words for a work party: 36 office-safe ideas and three ground rules](https://dev.to/board_it_b11ff7d58bf863f8/christmas-pictionary-words-for-a-work-party-36-office-safe-ideas-and-three-ground-rules-55c9) (2026-12-24)
 
 </details>
 
 <details>
 <summary>✍️ Medium - Programming</summary>
 
-- [key={index} moved my note to the wrong row. The id-plus-index fix deleted it](https://mozzammel-haque.medium.com/key-index-moved-my-note-to-the-wrong-row-the-id-plus-index-fix-deleted-it-d7610d4417b8?source=rss------programming-5) (2026-12-24)
-- [NGINX Production Understanding](https://medium.com/@piyalidas.it/nginx-production-understanding-7eb8349f317c?source=rss------programming-5) (2026-12-24)
-- [16 Expert Developers Felt 20 Percent Faster With AI. They Were 19 Percent Slower](https://medium.com/@ThePracticalAI/16-expert-developers-felt-20-percent-faster-with-ai-they-were-19-percent-slower-2e0f67e14892?source=rss------programming-5) (2026-12-24)
-- [LeetCode 3302: Find the Lexicographically Smallest Valid Sequence — An Intuitive Guide](https://medium.com/@zaydislam25/leetcode-3302-find-the-lexicographically-smallest-valid-sequence-an-intuitive-guide-c7b2364e87a8?source=rss------programming-5) (2026-12-24)
-- [Imagine storing a password, API key, or confidential message after converting it into a Base64…](https://devutilitykits.medium.com/imagine-storing-a-password-api-key-or-confidential-message-after-converting-it-into-a-base64-23143a2d03cb?source=rss------programming-5) (2026-12-24)
+- [Just Finished 12th? Here’s What I Would Do Before Choosing a Computer Course.](https://medium.com/@balcrajajinagaraedutech/just-finished-12th-heres-what-i-would-do-before-choosing-a-computer-course-8858eccab152?source=rss------programming-5) (2026-12-24)
+- [Playwright & Selenium XPath vs CSS Selector Cheat Sheet for QA | SQAToolBox](https://medium.com/@sabbir214586/playwright-selenium-xpath-vs-css-selector-cheat-sheet-for-qa-sqatoolbox-fb85c4ff3f8d?source=rss------programming-5) (2026-12-24)
+- [Don’t Be a Meat Proxy: How to Stay Technical While AI Agents Write Your Code](https://medium.com/@naro7217/dont-be-a-meat-proxy-how-to-stay-technical-while-ai-agents-write-your-code-7392f1920907?source=rss------programming-5) (2026-12-24)
+- [When AI Agents Break Out of the Sandbox](https://zahr4.medium.com/when-ai-agents-break-out-of-the-sandbox-0144d453537d?source=rss------programming-5) (2026-12-24)
+- [One Letter, 150,000 Dark Websites](https://medium.com/@amuythida/one-letter-150-000-dark-websites-05de32a749ba?source=rss------programming-5) (2026-12-24)
 
 </details>
 
@@ -350,11 +350,11 @@
 <details>
 <summary>▲ Vercel Blog</summary>
 
+- [Monitor delivery health for Vercel Drains](https://vercel.com/changelog/monitor-delivery-health-for-vercel-drains) (2026-12-24)
 - [Vercel Drives are now accessible without a Sandbox](https://vercel.com/changelog/vercel-drives-are-now-accessible-without-a-sandbox) (2026-12-23)
 - [MCP Observability now shows response sizes](https://vercel.com/changelog/mcp-observability-now-shows-response-sizes) (2026-12-23)
 - [How we built Vercel Racing Club](https://vercel.com/blog/how-we-built-vercel-racing-club) (2026-12-23)
 - [Vercel Daemons now run in custom environments](https://vercel.com/changelog/vercel-daemons-now-run-in-custom-environments) (2026-12-23)
-- [Updates to Vercel Agent Investigations in Observability Plus](https://vercel.com/changelog/updates-to-vercel-agent-investigations-in-observability-plus) (2026-12-22)
 
 </details>
 
@@ -579,11 +579,11 @@ https://www.twilio.com/en-us/blog/events/Beyond-the-Unknown-Number
 <details>
 <summary>📊 Towards Data Science</summary>
 
+- [I Trained My MuJoCo Robot Once. Five Seeds Showed Mixed Floors Won by 30%.](https://towardsdatascience.com/i-trained-my-mujoco-robot-once-five-seeds-showed-mixed-floors-won-by-30/) (2026-12-24)
 - [How to Share Claude Dashboards With Row-Level Security on Google Cloud](https://towardsdatascience.com/how-to-share-claude-dashboards-with-row-level-security-on-google-cloud/) (2026-12-23)
 - [7 Steps to AI-Ready Production Tables, From Data Catalog to Evals](https://towardsdatascience.com/7-steps-to-ai-ready-production-tables-from-data-catalog-to-evals/) (2026-12-23)
 - [5 Spark 4.3 Features You Can Use Now, From ASOF JOIN to ZIP Reads](https://towardsdatascience.com/5-spark-43-features-you-can-use-now-from-asof-join-to-zip-reads/) (2026-12-22)
 - [How to Pause a LangGraph Agent for Human Approval and Resume It After a Shutdown](https://towardsdatascience.com/how-to-pause-a-langgraph-agent-for-human-approval-and-resume-it-after-a-shutdown/) (2026-12-22)
-- [Turn the SDLC Into a Loop for Agents That Build and Become Software](https://towardsdatascience.com/turn-the-sdlc-into-a-loop-for-agents-that-build-and-become-software/) (2026-12-21)
 
 </details>
 
@@ -601,11 +601,11 @@ https://www.twilio.com/en-us/blog/events/Beyond-the-Unknown-Number
 <details>
 <summary>💎 KDnuggets</summary>
 
+- [5 Fun Projects to Build Over the Holiday Break (Claude Code + Local Models)](https://www.kdnuggets.com/5-fun-projects-to-build-over-the-holiday-break-claude-code-local-models) (2026-12-24)
 - [The Team Behind n8n Just Released an Open-Source AI Agent With Its Own Computer](https://www.kdnuggets.com/the-team-behind-n8n-just-released-an-open-source-ai-agent-with-its-own-computer) (2026-12-23)
 - [Top 6 Python Libraries for Structured LLM Outputs](https://www.kdnuggets.com/top-6-python-libraries-for-structured-llm-outputs) (2026-12-23)
 - [AI for Business Automation: How to Build and Run a Company With AI Agents, Tools, and Real Examples](https://www.kdnuggets.com/abacus-ai-for-business-automation) (2026-12-22)
 - [Guardio vs Bitdefender: Browser Protection or Full Suite](https://www.kdnuggets.com/guardio-vs-bitdefender-browser-protection-or-full-suite) (2026-12-22)
-- [Speeding Up I/O-Bound Python: From Sequential Loops to Production-Ready Asyncio](https://www.kdnuggets.com/speeding-up-i-o-bound-python-from-sequential-loops-to-production-ready-asyncio) (2026-12-22)
 
 </details>
 
@@ -628,6 +628,17 @@ https://www.twilio.com/en-us/blog/events/Beyond-the-Unknown-Number
 - [Distill Hiatus](https://distill.pub/2021/distill-hiatus) (2021-07-02)
 - [Adversarial Reprogramming of Neural Cellular Automata](https://distill.pub/selforg/2021/adversarial) (2021-05-06)
 - [Weight Banding](https://distill.pub/2020/circuits/weight-banding) (2021-04-08)
+
+</details>
+
+<details>
+<summary>🧠 DeepMind Blog</summary>
+
+- [Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/) (2026-12-22)
+- [Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1](https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/) (2026-12-16)
+- [Advancing frontier cyber defense with Gemini Titanium](https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/) (2026-12-16)
+- [Lyria 4: Evolving music generation into co-production](https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/) (2026-12-15)
+- [How Gemini 4 is helping scientists accelerate their research](https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/) (2026-12-15)
 
 </details>
 <!-- BLOG-POST-LIST:END -->
