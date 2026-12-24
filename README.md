@@ -9,33 +9,33 @@
 <details>
 <summary>💻 Hacker News</summary>
 
-- [Meta Glasses Banned in the Netherlands](https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602) (2026-12-24)
-- [Judge Bans Meta Glasses Effective Immediately in the Netherlands](https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct) (2026-12-24)
-- [Jensen Huang says Nvidia will now be a frontier AI model company](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda) (2026-12-24)
-- [Sale of Meta glasses banned in the Netherlands](https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden) (2026-12-24)
-- [Dutch court orders Meta to halt sales of smart glasses in the Netherlands](https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/) (2026-12-24)
+- [Tell HN: Merry Christmas](https://news.ycombinator.com/item?id=51042923) (2026-12-24)
+- [Roc is sans-io](https://arjunbajaj.com/roc-is-sans-io/) (2026-12-24)
+- [Oracle's cloud division faces 100-hour weeks,pay complaints and departures](https://www.businessinsider.com/leaked-memo-shows-oracles-flagship-cloud-units-new-priorities-2021-7) (2026-12-24)
+- [OpenAI Codex now refuses to compose original music via MIDI, notation, and code](https://github.com/openai/codex/issues/70477) (2026-12-24)
+- [Backdoor in upstream anacron since Dec 2025](https://www.openwall.com/lists/oss-security/2026/12/24/12) (2026-12-24)
 
 </details>
 
 <details>
 <summary>📱 The Verge</summary>
 
+- [Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul](https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update) (2026-12-24)
+- [Aqara’s feature-rich smart thermostat is 25 percent off for today only](https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale) (2026-12-24)
 - [Meta employees knew AI answers might ‘drive traffic away from publishers’](https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes) (2026-12-24)
 - [Here are 25 thoughtful digital gifts you can still pick up before Christmas](https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026) (2026-12-24)
 - [Meta ordered to stop selling smart glasses in the Netherlands](https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands) (2026-12-24)
-- [The night sky is not your server farm](https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky) (2026-12-24)
-- [The FCC is retroactively banning ‘DJI white-label’ products](https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban) (2026-12-24)
 
 </details>
 
 <details>
 <summary>🔬 Ars Technica</summary>
 
-- [What 2026 taught me about doing more with less](https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/) (2026-12-24)
+- [Celebrate nature's wild and wacky creatures with Animal Oddballs](https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/) (2026-12-24)
+- [A spacecraft looked back at Earth to see how to spot oceans on exoplanets](https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/) (2026-12-24)
+- [The best tech of 2026 wasn't the stuff companies wanted me to buy](https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/) (2026-12-24)
 - [We made some big predictions for 2026 in spaceflight. How did we do?](https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/) (2026-12-24)
-- [In Memoriam: Clint Eastwood](https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/) (2026-12-23)
-- [Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine](https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/) (2026-12-23)
-- [One of the most intricate planetary missions ever stung by its own complexity](https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/) (2026-12-23)
+- [In Memoriam: Our top 12 Clint Eastwood films](https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/) (2026-12-23)
 
 </details>
 
@@ -64,33 +64,33 @@
 <details>
 <summary>📚 Stack Overflow Blog</summary>
 
+- [Agents on a leash: Agentic AI remains mostly single-agent and monitored at work](https://stackoverflow.blog/2026/12/24/agents-on-a-leash-agentic-ai-remains-mostly-monitored-at-work/) (2026-12-24)
+- [“It builds” is not “it's trustworthy”](https://stackoverflow.blog/2026/12/23/it-builds-is-not-it-s-trustworthy/) (2026-12-23)
 - [Mind the gap: Closing the AI trust gap for developers](https://stackoverflow.blog/2026/12/23/closing-the-developer-ai-trust-gap/) (2026-12-23)
 - [Coding agents are giving everyone decision fatigue](https://stackoverflow.blog/2026/12/22/coding-agents-are-giving-everyone-decision-fatigue/) (2026-12-22)
 - [Can physics fix your LLM's hallucinations?](https://stackoverflow.blog/2026/12/22/can-physics-fix-your-llm-s-hallucinations/) (2026-12-22)
-- [So Your Agent Is Testing Its Own Assumptions](https://stackoverflow.blog/2026/12/21/so-your-agent-is-testing-its-own-assumptions/) (2026-12-21)
-- [Getting ready for 2026 results: A look back on Developer Survey findings](https://stackoverflow.blog/2026/12/21/getting-ready-for-2026-results-a-look-back-on-developer-survey-findings/) (2026-12-21)
 
 </details>
 
 <details>
 <summary>👨‍💻 Dev.to</summary>
 
-- [Route Optimization Software: Solving the Vehicle Routing Problem With Time Windows Using OR-Tools](https://dev.to/williamsj04/route-optimization-software-solving-the-vehicle-routing-problem-with-time-windows-using-or-tools-h9o) (2026-12-24)
-- [Episodic vs Semantic Agent Memory in Plain Postgres Tables](https://dev.to/zubair933/episodic-vs-semantic-agent-memory-in-plain-postgres-tables-5ejl) (2026-12-24)
-- [Auditing kajisho5/ffmpeg-skill (18.6k Stars): SPEC Contract-Derived MCP, 5 Workflows, and 4 Open Issues](https://dev.to/krisfang/auditing-kajisho5ffmpeg-skill-186k-stars-spec-contract-derived-mcp-5-workflows-and-4-open-1j47) (2026-12-24)
-- [How to Extract Vocals with Demucs on CPU and Measure Processing Time](https://dev.to/orca_forge/how-to-extract-vocals-with-demucs-on-cpu-and-measure-processing-time-1ij6) (2026-12-24)
-- [Christmas pictionary words for a work party: 36 office-safe ideas and three ground rules](https://dev.to/board_it_b11ff7d58bf863f8/christmas-pictionary-words-for-a-work-party-36-office-safe-ideas-and-three-ground-rules-55c9) (2026-12-24)
+- [Gate a Rebus message handler on an entitlement](https://dev.to/zero_heartbeat_06a3625d7a/gate-a-rebus-message-handler-on-an-entitlement-5ehe) (2026-12-24)
+- [Gate a RabbitMQ consumer on a license](https://dev.to/zero_heartbeat_06a3625d7a/gate-a-rabbitmq-consumer-on-a-license-4g95) (2026-12-24)
+- [Why Your WordPress Site Needs llms.txt (And How to Serve It Without Bloat or SaaS)](https://dev.to/alexander_b_822c313133545/why-your-wordpress-site-needs-llmstxt-and-how-to-serve-it-without-bloat-or-saas-50en) (2026-12-24)
+- [💋 Your University's Website Might Be Advertising AI Girlfriends](https://dev.to/wildbots/your-universitys-website-might-be-advertising-ai-girlfriends-158) (2026-12-24)
+- [I built Callix to trace dependencies across programming languages](https://dev.to/neko1313/i-built-callix-to-trace-dependencies-across-programming-languages-42h3) (2026-12-24)
 
 </details>
 
 <details>
 <summary>✍️ Medium - Programming</summary>
 
-- [Just Finished 12th? Here’s What I Would Do Before Choosing a Computer Course.](https://medium.com/@balcrajajinagaraedutech/just-finished-12th-heres-what-i-would-do-before-choosing-a-computer-course-8858eccab152?source=rss------programming-5) (2026-12-24)
-- [Playwright & Selenium XPath vs CSS Selector Cheat Sheet for QA | SQAToolBox](https://medium.com/@sabbir214586/playwright-selenium-xpath-vs-css-selector-cheat-sheet-for-qa-sqatoolbox-fb85c4ff3f8d?source=rss------programming-5) (2026-12-24)
-- [Don’t Be a Meat Proxy: How to Stay Technical While AI Agents Write Your Code](https://medium.com/@naro7217/dont-be-a-meat-proxy-how-to-stay-technical-while-ai-agents-write-your-code-7392f1920907?source=rss------programming-5) (2026-12-24)
-- [When AI Agents Break Out of the Sandbox](https://zahr4.medium.com/when-ai-agents-break-out-of-the-sandbox-0144d453537d?source=rss------programming-5) (2026-12-24)
-- [One Letter, 150,000 Dark Websites](https://medium.com/@amuythida/one-letter-150-000-dark-websites-05de32a749ba?source=rss------programming-5) (2026-12-24)
+- [Review and approve each change: what Microsoft’s GPT-Ada note says about staged migrations](https://medium.com/@thomaseide/review-and-approve-each-change-what-microsofts-gpt-ada-note-says-about-staged-migrations-a497f052db42?source=rss------programming-5) (2026-12-24)
+- [ AI Bug Reports vs. the 30-Day Clock: A Maintainer’s 2027 Survival Kit ️](https://medium.com/@Travel4Fun4U/ai-bug-reports-vs-the-30-day-clock-a-maintainers-2027-survival-kit-%EF%B8%8F-27755eaee891?source=rss------programming-5) (2026-12-24)
+- [Second Brain for Developers: One Memory for All Agents](https://medium.com/@theo-james/second-brain-for-developers-one-memory-for-all-agents-d2a0ce317327?source=rss------programming-5) (2026-12-24)
+- [Why Flutter Says Your Row Overflowed](https://medium.com/@tl77/why-flutter-says-your-row-overflowed-f8de166cf7b5?source=rss------programming-5) (2026-12-24)
+- [Why Counting Rows Gets Slow in Postgres](https://medium.com/@tl77/why-counting-rows-gets-slow-in-postgres-64b64ab25b67?source=rss------programming-5) (2026-12-24)
 
 </details>
 
@@ -350,11 +350,11 @@
 <details>
 <summary>▲ Vercel Blog</summary>
 
+- [GLM 5.4 from Z.ai is now available on Vercel Token Pass](https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass) (2026-12-24)
+- [Nitro v3 on Vercel](https://vercel.com/blog/nitro-v3-on-vercel) (2026-12-24)
+- [Building vgpu, a WebGPU library designed by and for agents](https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents) (2026-12-24)
 - [Monitor delivery health for Vercel Drains](https://vercel.com/changelog/monitor-delivery-health-for-vercel-drains) (2026-12-24)
 - [Vercel Drives are now accessible without a Sandbox](https://vercel.com/changelog/vercel-drives-are-now-accessible-without-a-sandbox) (2026-12-23)
-- [MCP Observability now shows response sizes](https://vercel.com/changelog/mcp-observability-now-shows-response-sizes) (2026-12-23)
-- [How we built Vercel Racing Club](https://vercel.com/blog/how-we-built-vercel-racing-club) (2026-12-23)
-- [Vercel Daemons now run in custom environments](https://vercel.com/changelog/vercel-daemons-now-run-in-custom-environments) (2026-12-23)
 
 </details>
 
@@ -372,6 +372,11 @@
 <details>
 <summary>📞 Twilio Blog</summary>
 
+- [
+What the NSA's Post-quantum Advisory Means, and How Twilio is Staying Ahead of It
+](
+https://www.twilio.com/en-us/blog/insights/what-the-nsa-s-post-quantum-advisory-means--and-how-twilio-is-st
+) (2026-12-23)
 - [
 Twilio Joins Poppy as a Design Partner 
 ](
@@ -392,11 +397,6 @@ Secure your Twilio Webhooks with the Webhook Configuration API
 ](
 https://www.twilio.com/en-us/blog/products/launches/secure-twilio-webhook-configuration-api
 ) (2026-12-16)
-- [
-[Webinar] Beyond the Unknown Number
-](
-https://www.twilio.com/en-us/blog/events/Beyond-the-Unknown-Number
-) (2026-12-15)
 
 </details>
 
@@ -579,11 +579,11 @@ https://www.twilio.com/en-us/blog/events/Beyond-the-Unknown-Number
 <details>
 <summary>📊 Towards Data Science</summary>
 
+- [I Spent 2026 Evaluating 39 OCR Engines on 6 Tasks](https://towardsdatascience.com/i-spent-2026-evaluating-39-ocr-engines-on-6-tasks/) (2026-12-24)
 - [I Trained My MuJoCo Robot Once. Five Seeds Showed Mixed Floors Won by 30%.](https://towardsdatascience.com/i-trained-my-mujoco-robot-once-five-seeds-showed-mixed-floors-won-by-30/) (2026-12-24)
 - [How to Share Claude Dashboards With Row-Level Security on Google Cloud](https://towardsdatascience.com/how-to-share-claude-dashboards-with-row-level-security-on-google-cloud/) (2026-12-23)
 - [7 Steps to AI-Ready Production Tables, From Data Catalog to Evals](https://towardsdatascience.com/7-steps-to-ai-ready-production-tables-from-data-catalog-to-evals/) (2026-12-23)
 - [5 Spark 4.3 Features You Can Use Now, From ASOF JOIN to ZIP Reads](https://towardsdatascience.com/5-spark-43-features-you-can-use-now-from-asof-join-to-zip-reads/) (2026-12-22)
-- [How to Pause a LangGraph Agent for Human Approval and Resume It After a Shutdown](https://towardsdatascience.com/how-to-pause-a-langgraph-agent-for-human-approval-and-resume-it-after-a-shutdown/) (2026-12-22)
 
 </details>
 
@@ -612,11 +612,11 @@ https://www.twilio.com/en-us/blog/events/Beyond-the-Unknown-Number
 <details>
 <summary>🎯 Machine Learning Mastery</summary>
 
+- [The Roadmap to Mastering AI Agents: Our 26 Most-Read Articles of 2026](https://machinelearningmastery.com/the-roadmap-to-mastering-ai-agents-our-26-most-read-articles-of-2026/) (2026-12-24)
 - [vLLM Quick Start](https://machinelearningmastery.com/vllm-quick-start/) (2026-12-23)
 - [Choosing the Right Multi-Agent Design Pattern: A Decision-Tree Approach](https://machinelearningmastery.com/choosing-the-right-multi-agent-design-pattern-a-decision-tree-approach/) (2026-12-23)
 - [Compared to What? Why SHAP Can Mislead You on Imbalanced Data](https://machinelearningmastery.com/compared-to-what-why-shap-can-mislead-you-on-imbalanced-data/) (2026-12-23)
 - [The Agent Failure Modes 2026 Taught Us, and the Tests That Catch Them](https://machinelearningmastery.com/the-agent-failure-modes-2026-taught-us-and-the-tests-that-catch-them/) (2026-12-22)
-- [The Complete Guide to Multi-Agent Design Patterns](https://machinelearningmastery.com/the-complete-guide-to-multi-agent-design-patterns/) (2026-12-21)
 
 </details>
 
