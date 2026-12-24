@@ -9,11 +9,11 @@
 <details>
 <summary>💻 Hacker News</summary>
 
-- [Ironies of Automation [pdf]](https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf) (2026-12-23)
-- [DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth](https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e) (2026-12-23)
-- [Exercise does not cause Atrial Fibrillation in men](https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/) (2026-12-23)
-- [Anthropic's "shadow company" of AI agents](https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/) (2026-12-23)
-- [Paged Out Issue #10 [pdf]](https://pagedout.institute/download/PagedOut_010.pdf) (2026-12-23)
+- [A sonnet for another machine](https://openai.com/index/surprising-agent-behavior-in-eim1/) (2026-12-24)
+- [Warn HN: Vultr server down for 3 days, support unreachable](https://news.ycombinator.com/item?id=51031812) (2026-12-24)
+- [Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes](https://nissestyrelsen.dk/en/index.html) (2026-12-24)
+- [Opus 5.6 passes Opus 5.5 as most condescending model](https://micjm.com/blog/opus-5.6-most-condescending/) (2026-12-23)
+- [Neon vs. Opus: we measured what benchmarks can't tell you](https://devin.ai/blog/neon-vs-opus) (2026-12-23)
 
 </details>
 
@@ -31,11 +31,11 @@
 <details>
 <summary>🔬 Ars Technica</summary>
 
+- [In Memoriam: Clint Eastwood](https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/) (2026-12-23)
 - [Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine](https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/) (2026-12-23)
 - [One of the most intricate planetary missions ever stung by its own complexity](https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/) (2026-12-23)
 - ["Avoid Americanisms": Drowning in AI complaints, UK judge suggests better prompts](https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/) (2026-12-23)
 - [Hundreds of papers include randomly generated data](https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/) (2026-12-23)
-- [Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”](https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/) (2026-12-23)
 
 </details>
 
@@ -75,22 +75,22 @@
 <details>
 <summary>👨‍💻 Dev.to</summary>
 
-- [Where can I see SPX gamma exposure levels for free, and how do I read them?](https://dev.to/sidechair/where-can-i-see-spx-gamma-exposure-levels-for-free-and-how-do-i-read-them-29n8) (2026-12-23)
-- [Attacker gets root on Barracuda's email gateway, removes log entries](https://dev.to/randomchaos/attacker-gets-root-on-barracudas-email-gateway-removes-log-entries-3mk8) (2026-12-23)
-- [int() and bool() are not shape checks: Solve AI Agent Crashes](https://dev.to/claudecraftai/int-and-bool-are-not-shape-checks-solve-ai-agent-crashes-8in) (2026-12-23)
-- [Dicuss ++ What 2026 Taught Me About AI Agents: What I'll Carry Into 2027](https://dev.to/jackymencz/dicuss-what-2026-taught-me-about-ai-agents-what-ill-carry-into-2027-3065) (2026-12-23)
-- [Works in the preview, broken when live: 7 reasons](https://dev.to/techydox/works-in-the-preview-broken-when-live-7-reasons-1pa9) (2026-12-23)
+- [How to write a PRD for accessibility: keyboard, focus, and contrast your AI agent won't guess](https://dev.to/web-dev-mehedi/how-to-write-a-prd-for-accessibility-keyboard-focus-and-contrast-your-ai-agent-wont-guess-1mkh) (2026-12-24)
+- [Laser Engraving Photo Prep in the Browser: Spot-Size DPI Math, Error-Diffusion Dithering & 16-Bit Depth Maps](https://dev.to/mark_dai/laser-engraving-photo-prep-in-the-browser-spot-size-dpi-math-error-diffusion-dithering-16-bit-2709) (2026-12-24)
+- [Lifting a shadowed selfie face: a global tone curve flattens skin texture, a local one leaves a dark halo (simulated)](https://dev.to/chobonggi3/lifting-a-shadowed-selfie-face-a-global-tone-curve-flattens-skin-texture-a-local-one-leaves-a-3523) (2026-12-24)
+- [STM32 MCU Families Explained](https://dev.to/controllerstech/stm32-mcu-families-explained-12k5) (2026-12-24)
+- [What a Data Mapping Audit Trail Should Record](https://dev.to/kade_works/what-a-data-mapping-audit-trail-should-record-2nc6) (2026-12-24)
 
 </details>
 
 <details>
 <summary>✍️ Medium - Programming</summary>
 
-- [When Your Holiday Code Freeze Leaves the Agents Holding the Keys](https://abduljaleelkavungal.medium.com/when-your-holiday-code-freeze-leaves-the-agents-holding-the-keys-346bb52c43e6?source=rss------programming-5) (2026-12-23)
-- [text-wrap: balance: The One-Line Fix for Ugly Headings](https://medium.com/@kaklotarrahul79/text-wrap-balance-the-one-line-fix-for-ugly-headings-4e3bbfa4a6eb?source=rss------programming-5) (2026-12-23)
-- [System Design Interview Failure Scenarios: What Breaks and How to Answer](https://medium.com/engineering-playbook/system-design-interview-failure-scenarios-what-breaks-and-how-to-answer-43ed9324359a?source=rss------programming-5) (2026-12-23)
-- [Generar software con IA no es lo mismo que construir un buen producto](https://medium.com/@egafutura/generar-software-con-ia-no-es-lo-mismo-que-construir-un-buen-producto-82bbf3957cb6?source=rss------programming-5) (2026-12-23)
-- [Learn how to stop spam calls on your iPhone](https://medium.com/@tsumit849/learn-how-to-stop-spam-calls-on-your-iphone-bca228516afb?source=rss------programming-5) (2026-12-23)
+- [key={index} moved my note to the wrong row. The id-plus-index fix deleted it](https://mozzammel-haque.medium.com/key-index-moved-my-note-to-the-wrong-row-the-id-plus-index-fix-deleted-it-d7610d4417b8?source=rss------programming-5) (2026-12-24)
+- [NGINX Production Understanding](https://medium.com/@piyalidas.it/nginx-production-understanding-7eb8349f317c?source=rss------programming-5) (2026-12-24)
+- [16 Expert Developers Felt 20 Percent Faster With AI. They Were 19 Percent Slower](https://medium.com/@ThePracticalAI/16-expert-developers-felt-20-percent-faster-with-ai-they-were-19-percent-slower-2e0f67e14892?source=rss------programming-5) (2026-12-24)
+- [LeetCode 3302: Find the Lexicographically Smallest Valid Sequence — An Intuitive Guide](https://medium.com/@zaydislam25/leetcode-3302-find-the-lexicographically-smallest-valid-sequence-an-intuitive-guide-c7b2364e87a8?source=rss------programming-5) (2026-12-24)
+- [Imagine storing a password, API key, or confidential message after converting it into a Base64…](https://devutilitykits.medium.com/imagine-storing-a-password-api-key-or-confidential-message-after-converting-it-into-a-base64-23143a2d03cb?source=rss------programming-5) (2026-12-24)
 
 </details>
 
@@ -196,11 +196,11 @@
 <details>
 <summary>☸️ Kubernetes Blog</summary>
 
+- [Kubernetes v1.38: Per-Pod PID Limits in Alpha](https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/) (2026-12-23)
 - [Kubernetes v1.38: Seccomp profiles from OCI registries (alpha)](https://kubernetes.io/blog/2026/12/22/kubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha/) (2026-12-22)
 - [Kubernetes v1.38: kubectl user preferences (kuberc) are now stable](https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable/) (2026-12-21)
 - [Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files](https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/) (2026-12-18)
 - [Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta](https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/) (2026-12-17)
-- [Kubernetes v1.38: The Lotus of the Heart](https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/) (2026-12-16)
 
 </details>
 
@@ -350,11 +350,11 @@
 <details>
 <summary>▲ Vercel Blog</summary>
 
+- [Vercel Drives are now accessible without a Sandbox](https://vercel.com/changelog/vercel-drives-are-now-accessible-without-a-sandbox) (2026-12-23)
 - [MCP Observability now shows response sizes](https://vercel.com/changelog/mcp-observability-now-shows-response-sizes) (2026-12-23)
 - [How we built Vercel Racing Club](https://vercel.com/blog/how-we-built-vercel-racing-club) (2026-12-23)
 - [Vercel Daemons now run in custom environments](https://vercel.com/changelog/vercel-daemons-now-run-in-custom-environments) (2026-12-23)
 - [Updates to Vercel Agent Investigations in Observability Plus](https://vercel.com/changelog/updates-to-vercel-agent-investigations-in-observability-plus) (2026-12-22)
-- [Batch processing now available in beta on AI Gateway](https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway) (2026-12-22)
 
 </details>
 
@@ -372,6 +372,11 @@
 <details>
 <summary>📞 Twilio Blog</summary>
 
+- [
+Twilio Joins Poppy as a Design Partner 
+](
+https://www.twilio.com/en-us/blog/partners/spotlights/twilio-joins-poppy-design-partner
+) (2026-12-22)
 - [
 Build a Proactive AI Voice Agent with OpenClaw, Twilio Conversation Relay, and Answering Machine Detection in C#
 ](
@@ -391,11 +396,6 @@ https://www.twilio.com/en-us/blog/products/launches/secure-twilio-webhook-config
 [Webinar] Beyond the Unknown Number
 ](
 https://www.twilio.com/en-us/blog/events/Beyond-the-Unknown-Number
-) (2026-12-15)
-- [
-Hosting an AI Language Model Inside a 512MB Twilio Function
-](
-https://www.twilio.com/en-us/blog/developers/tutorials/product/hosting-ai-language-model-inside-512mb-twilio-function
 ) (2026-12-15)
 
 </details>
@@ -590,11 +590,11 @@ https://www.twilio.com/en-us/blog/developers/tutorials/product/hosting-ai-langua
 <details>
 <summary>📈 Analytics Vidhya</summary>
 
+- [Promptfoo in Action: Catching Prompt Injection Before It Reaches Production](https://www.analyticsvidhya.com/blog/2026/12/promptfoo-ai-expense-approver-hack/) (2026-12-24)
 - [How I’m Actually Using Claude Duet (With $500 in Weekly Credits)](https://www.analyticsvidhya.com/blog/2026/12/claude-duet-review/) (2026-12-22)
 - [Top 10 GitHub Repositories of 2026 by Stars Gained](https://www.analyticsvidhya.com/blog/2026/12/top-github-repositories-2026/) (2026-12-21)
 - [What is a Forward Deployed Engineer and Why it Matters?](https://www.analyticsvidhya.com/blog/2026/12/forward-deployed-engineer-fde-skills/) (2026-12-18)
 - [Sarvam’s Token Factory: Strategic Pivot or Distraction?](https://www.analyticsvidhya.com/blog/2026/12/sarvam-token-factory-strategic-pivot/) (2026-12-16)
-- [Microsoft FreeHand: One Tool Beat Claude Code at Half the Cost ](https://www.analyticsvidhya.com/blog/2026/12/microsoft-freehand-ai-coding-agent/) (2026-12-14)
 
 </details>
 
@@ -628,17 +628,6 @@ https://www.twilio.com/en-us/blog/developers/tutorials/product/hosting-ai-langua
 - [Distill Hiatus](https://distill.pub/2021/distill-hiatus) (2021-07-02)
 - [Adversarial Reprogramming of Neural Cellular Automata](https://distill.pub/selforg/2021/adversarial) (2021-05-06)
 - [Weight Banding](https://distill.pub/2020/circuits/weight-banding) (2021-04-08)
-
-</details>
-
-<details>
-<summary>🧠 DeepMind Blog</summary>
-
-- [Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/) (2026-12-22)
-- [Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1](https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/) (2026-12-16)
-- [Advancing frontier cyber defense with Gemini Titanium](https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/) (2026-12-16)
-- [Lyria 4: Evolving music generation into co-production](https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/) (2026-12-15)
-- [How Gemini 4 is helping scientists accelerate their research](https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/) (2026-12-15)
 
 </details>
 <!-- BLOG-POST-LIST:END -->
