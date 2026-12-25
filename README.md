@@ -9,44 +9,44 @@
 <details>
 <summary>💻 Hacker News</summary>
 
-- [What's New in Ruby 4.1](https://nithinbekal.com/posts/ruby-4-1/) (2026-12-25)
-- [Zerotier Data Security Incident](https://status.zerotier.com/posts/details/PEAUZTB) (2026-12-25)
-- [Meta's legal exposure for spammy ads isn't going away quickly](https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm) (2026-12-25)
-- [Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation](https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/) (2026-12-24)
-- [A full 0-click AirDrop chain from a TLS bug](https://calif.io/research/airdrop) (2026-12-24)
+- [Object shot down by Finland "highly likely" a Russian cruise missile](https://yle.fi/a/74-20264001) (2026-12-25)
+- [Show HN: Open-source Pixel Art games harness](https://pixelart.studio/) (2026-12-25)
+- [CollectWise (YC F24) Is Hiring](https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure) (2026-12-25)
+- [Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux](https://regolith-desktop.com/) (2026-12-25)
+- [Evenlab, a new color space](https://meetevenlab.vercel.app/) (2026-12-25)
 
 </details>
 
 <details>
 <summary>📱 The Verge</summary>
 
+- [Jensen Huang and the dark side of the founder myth](https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth) (2026-12-25)
+- [Volkswagen is the canary in China’s automotive coal mine](https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning) (2026-12-25)
 - [Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul](https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update) (2026-12-24)
 - [Aqara’s feature-rich smart thermostat is 25 percent off for today only](https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale) (2026-12-24)
 - [Meta employees knew AI answers might ‘drive traffic away from publishers’](https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes) (2026-12-24)
-- [Here are 25 thoughtful digital gifts you can still pick up before Christmas](https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026) (2026-12-24)
-- [Meta ordered to stop selling smart glasses in the Netherlands](https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands) (2026-12-24)
 
 </details>
 
 <details>
 <summary>🔬 Ars Technica</summary>
 
+- [My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to](https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/) (2026-12-25)
 - [Celebrate nature's wild and wacky creatures with Animal Oddballs](https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/) (2026-12-24)
 - [A spacecraft looked back at Earth to see how to spot oceans on exoplanets](https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/) (2026-12-24)
 - [The best tech of 2026 wasn't the stuff companies wanted me to buy](https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/) (2026-12-24)
 - [We made some big predictions for 2026 in spaceflight. How did we do?](https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/) (2026-12-24)
-- [In Memoriam: Our top 12 Clint Eastwood films](https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/) (2026-12-23)
 
 </details>
 
 <details>
 <summary>🎓 MIT Technology Review</summary>
 
+- [Tiny trackers are unlocking the lives of insects](https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/) (2026-12-25)
 - [AI is giving people an extreme case of future shock](https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/) (2026-12-24)
 - [The problem with crop-based jet fuel](https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/) (2026-12-23)
 - [See the data behind our investigation of deaths at the border](https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/) (2026-12-23)
 - [Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.](https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/) (2026-12-23)
-- [The Download: Science’s existential AI crisis and the right to know](https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/) (2026-12-23)
 
 </details>
 
@@ -64,33 +64,33 @@
 <details>
 <summary>📚 Stack Overflow Blog</summary>
 
+- [A Markdown file isn’t a guardrail](https://stackoverflow.blog/2026/12/25/a-markdown-file-isn-t-a-guardrail/) (2026-12-25)
 - [Agents on a leash: Agentic AI remains mostly single-agent and monitored at work](https://stackoverflow.blog/2026/12/24/agents-on-a-leash-agentic-ai-remains-mostly-monitored-at-work/) (2026-12-24)
 - [“It builds” is not “it's trustworthy”](https://stackoverflow.blog/2026/12/23/it-builds-is-not-it-s-trustworthy/) (2026-12-23)
 - [Mind the gap: Closing the AI trust gap for developers](https://stackoverflow.blog/2026/12/23/closing-the-developer-ai-trust-gap/) (2026-12-23)
 - [Coding agents are giving everyone decision fatigue](https://stackoverflow.blog/2026/12/22/coding-agents-are-giving-everyone-decision-fatigue/) (2026-12-22)
-- [Can physics fix your LLM's hallucinations?](https://stackoverflow.blog/2026/12/22/can-physics-fix-your-llm-s-hallucinations/) (2026-12-22)
 
 </details>
 
 <details>
 <summary>👨‍💻 Dev.to</summary>
 
-- [Omitted or Empty Grant Lists Look the Same in the Editor](https://dev.to/weblab_5019/omitted-or-empty-grant-lists-look-the-same-in-the-editor-449j) (2026-12-25)
-- [I diffed Anthropic's Dec 2026 CCAR-F v1.2 exam guide - here's what most study sheets miss](https://dev.to/eric_qi/i-diffed-anthropics-dec-2026-ccar-f-v12-exam-guide-heres-what-most-study-sheets-miss-1jlg) (2026-12-25)
-- [Open Portal: Artificial Intelligence (AI), Deep Learning, LLMs & Quantum (Free Windows 10 and 11 App on Microsoft Store)](https://dev.to/pefanis27/open-portal-artificial-intelligence-ai-deep-learning-llms-quantum-free-windows-10-and-11-24aa) (2026-12-25)
-- [Copilot in JetBrains Now Runs on a Cron Schedule — Check the One Setting That Is On by Default](https://dev.to/shakeelahmed/copilot-in-jetbrains-now-runs-on-a-cron-schedule-check-the-one-setting-that-is-on-by-default-5cd6) (2026-12-25)
-- [Alt text is a design decision, not a chore](https://dev.to/ufooai/alt-text-is-a-design-decision-not-a-chore-92b) (2026-12-25)
+- [ML-KEM in Python From Scratch (FIPS 203)](https://dev.to/sreya_e_p/ml-kem-in-python-from-scratch-fips-203-1e1n) (2026-12-25)
+- [What your PDF says about you: how to read its metadata, and clean it before you send it](https://dev.to/trampto/what-your-pdf-says-about-you-how-to-read-its-metadata-and-clean-it-before-you-send-it-4f05) (2026-12-25)
+- [Testing Liquid Foundation LFM3–1.7B on a 16GB MacBook Pro](https://dev.to/dragos_roua/testing-liquid-foundation-lfm3-17b-on-a-16gb-macbook-pro-1ddh) (2026-12-25)
+- [# Can an All-in-One PC Handle Coding, Testing, and Daily Productivity?](https://dev.to/nazmus_sakib_ar/-can-an-all-in-one-pc-handle-coding-testing-and-daily-productivity-22ig) (2026-12-25)
+- [Segmenting Nu HTML Checker exposure by IPv4, domain and IPv6](https://dev.to/fredericktolliver/segmenting-nu-html-checker-exposure-by-ipv4-domain-and-ipv6-14bl) (2026-12-25)
 
 </details>
 
 <details>
 <summary>✍️ Medium - Programming</summary>
 
-- [How to Connect a Python Application to a Database](https://medium.com/@laibamufti24/how-to-connect-a-python-application-to-a-database-ccc65cf64c23?source=rss------programming-5) (2026-12-25)
-- [A Solo Builder Won $500,000 at a Hackathon. Most of the Other 26,000 Got $0](https://medium.com/@jashambaliya1/a-solo-builder-won-500-000-at-a-hackathon-most-of-the-other-26-000-got-0-9739c9440632?source=rss------programming-5) (2026-12-25)
-- [I’ve Built for 50 Days With Almost No Users. Here’s What It Taught Me.](https://medium.com/@ghostchattech/ive-built-for-50-days-with-almost-no-users-here-s-what-it-taught-me-3f8cd5ed7c78?source=rss------programming-5) (2026-12-25)
-- [15 Frequently Asked Angular Interview Questions for Java Full Stack Developers](https://medium.com/@pardeepgill82/15-frequently-asked-angular-interview-questions-for-java-full-stack-developers-f4d7566335d3?source=rss------programming-5) (2026-12-25)
-- [Codex CLI 0.180: Check 7 New Exec Controls](https://medium.com/@kdjayakody/codex-cli-0-180-check-7-new-exec-controls-bee63751b801?source=rss------programming-5) (2026-12-25)
+- [Your Frontend Is Not Complete Until It Handles Loading, Empty and Error States](https://am-soft.medium.com/your-frontend-is-not-complete-until-it-handles-loading-empty-and-error-states-205c5fd7b3d8?source=rss------programming-5) (2026-12-25)
+- [Flutter’s “No MediaQuery Widget Ancestor Found” Is Mostly History](https://ahmadmukhtiardev.medium.com/flutters-no-mediaquery-widget-ancestor-found-is-mostly-history-f891c27e7b13?source=rss------programming-5) (2026-12-25)
+- [Christmas Morning! Pause. Reflect. Celebrate!](https://medium.com/@mikesulka/christmas-morning-pause-reflect-celebrate-195aadee9567?source=rss------programming-5) (2026-12-25)
+- [go_router’s “There Is Nothing to Pop” Error, Traced](https://ahmadmukhtiardev.medium.com/go-routers-there-is-nothing-to-pop-error-traced-7fe58a87162e?source=rss------programming-5) (2026-12-25)
+- [How a Senior Would Build a Background Job](https://blog.stackademic.com/how-a-senior-would-build-a-background-job-227412185e66?source=rss------programming-5) (2026-12-25)
 
 </details>
 
@@ -579,11 +579,11 @@ https://www.twilio.com/en-us/blog/products/launches/secure-twilio-webhook-config
 <details>
 <summary>📊 Towards Data Science</summary>
 
-- [I Spent 2026 Evaluating 39 OCR Engines on 6 Tasks](https://towardsdatascience.com/i-spent-2026-evaluating-39-ocr-engines-on-6-tasks/) (2026-12-24)
+- [4 Design Choices Behind Our Claude Code Agent That Edits YouTube Shorts](https://towardsdatascience.com/4-design-choices-behind-our-claude-code-agent-that-edits-youtube-shorts/) (2026-12-25)
+- [I Spent 2026 Evaluating 39 Engines for OCR](https://towardsdatascience.com/i-spent-2026-evaluating-39-ocr-engines-on-6-tasks/) (2026-12-24)
 - [I Trained My MuJoCo Robot Once. Five Seeds Showed Mixed Floors Won by 30%.](https://towardsdatascience.com/i-trained-my-mujoco-robot-once-five-seeds-showed-mixed-floors-won-by-30/) (2026-12-24)
 - [How to Share Claude Dashboards With Row-Level Security on Google Cloud](https://towardsdatascience.com/how-to-share-claude-dashboards-with-row-level-security-on-google-cloud/) (2026-12-23)
 - [7 Steps to AI-Ready Production Tables, From Data Catalog to Evals](https://towardsdatascience.com/7-steps-to-ai-ready-production-tables-from-data-catalog-to-evals/) (2026-12-23)
-- [5 Spark 4.3 Features You Can Use Now, From ASOF JOIN to ZIP Reads](https://towardsdatascience.com/5-spark-43-features-you-can-use-now-from-asof-join-to-zip-reads/) (2026-12-22)
 
 </details>
 
