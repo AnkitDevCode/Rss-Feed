@@ -9,11 +9,11 @@
 <details>
 <summary>💻 Hacker News</summary>
 
-- [Tell HN: Merry Christmas](https://news.ycombinator.com/item?id=51042923) (2026-12-24)
-- [Roc is sans-io](https://arjunbajaj.com/roc-is-sans-io/) (2026-12-24)
-- [Oracle's cloud division faces 100-hour weeks,pay complaints and departures](https://www.businessinsider.com/leaked-memo-shows-oracles-flagship-cloud-units-new-priorities-2021-7) (2026-12-24)
-- [OpenAI Codex now refuses to compose original music via MIDI, notation, and code](https://github.com/openai/codex/issues/70477) (2026-12-24)
-- [Backdoor in upstream anacron since Dec 2025](https://www.openwall.com/lists/oss-security/2026/12/24/12) (2026-12-24)
+- [What's New in Ruby 4.1](https://nithinbekal.com/posts/ruby-4-1/) (2026-12-25)
+- [Zerotier Data Security Incident](https://status.zerotier.com/posts/details/PEAUZTB) (2026-12-25)
+- [Meta's legal exposure for spammy ads isn't going away quickly](https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm) (2026-12-25)
+- [Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation](https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/) (2026-12-24)
+- [A full 0-click AirDrop chain from a TLS bug](https://calif.io/research/airdrop) (2026-12-24)
 
 </details>
 
@@ -75,22 +75,22 @@
 <details>
 <summary>👨‍💻 Dev.to</summary>
 
-- [Gate a Rebus message handler on an entitlement](https://dev.to/zero_heartbeat_06a3625d7a/gate-a-rebus-message-handler-on-an-entitlement-5ehe) (2026-12-24)
-- [Gate a RabbitMQ consumer on a license](https://dev.to/zero_heartbeat_06a3625d7a/gate-a-rabbitmq-consumer-on-a-license-4g95) (2026-12-24)
-- [Why Your WordPress Site Needs llms.txt (And How to Serve It Without Bloat or SaaS)](https://dev.to/alexander_b_822c313133545/why-your-wordpress-site-needs-llmstxt-and-how-to-serve-it-without-bloat-or-saas-50en) (2026-12-24)
-- [💋 Your University's Website Might Be Advertising AI Girlfriends](https://dev.to/wildbots/your-universitys-website-might-be-advertising-ai-girlfriends-158) (2026-12-24)
-- [I built Callix to trace dependencies across programming languages](https://dev.to/neko1313/i-built-callix-to-trace-dependencies-across-programming-languages-42h3) (2026-12-24)
+- [Omitted or Empty Grant Lists Look the Same in the Editor](https://dev.to/weblab_5019/omitted-or-empty-grant-lists-look-the-same-in-the-editor-449j) (2026-12-25)
+- [I diffed Anthropic's Dec 2026 CCAR-F v1.2 exam guide - here's what most study sheets miss](https://dev.to/eric_qi/i-diffed-anthropics-dec-2026-ccar-f-v12-exam-guide-heres-what-most-study-sheets-miss-1jlg) (2026-12-25)
+- [Open Portal: Artificial Intelligence (AI), Deep Learning, LLMs & Quantum (Free Windows 10 and 11 App on Microsoft Store)](https://dev.to/pefanis27/open-portal-artificial-intelligence-ai-deep-learning-llms-quantum-free-windows-10-and-11-24aa) (2026-12-25)
+- [Copilot in JetBrains Now Runs on a Cron Schedule — Check the One Setting That Is On by Default](https://dev.to/shakeelahmed/copilot-in-jetbrains-now-runs-on-a-cron-schedule-check-the-one-setting-that-is-on-by-default-5cd6) (2026-12-25)
+- [Alt text is a design decision, not a chore](https://dev.to/ufooai/alt-text-is-a-design-decision-not-a-chore-92b) (2026-12-25)
 
 </details>
 
 <details>
 <summary>✍️ Medium - Programming</summary>
 
-- [Review and approve each change: what Microsoft’s GPT-Ada note says about staged migrations](https://medium.com/@thomaseide/review-and-approve-each-change-what-microsofts-gpt-ada-note-says-about-staged-migrations-a497f052db42?source=rss------programming-5) (2026-12-24)
-- [ AI Bug Reports vs. the 30-Day Clock: A Maintainer’s 2027 Survival Kit ️](https://medium.com/@Travel4Fun4U/ai-bug-reports-vs-the-30-day-clock-a-maintainers-2027-survival-kit-%EF%B8%8F-27755eaee891?source=rss------programming-5) (2026-12-24)
-- [Second Brain for Developers: One Memory for All Agents](https://medium.com/@theo-james/second-brain-for-developers-one-memory-for-all-agents-d2a0ce317327?source=rss------programming-5) (2026-12-24)
-- [Why Flutter Says Your Row Overflowed](https://medium.com/@tl77/why-flutter-says-your-row-overflowed-f8de166cf7b5?source=rss------programming-5) (2026-12-24)
-- [Why Counting Rows Gets Slow in Postgres](https://medium.com/@tl77/why-counting-rows-gets-slow-in-postgres-64b64ab25b67?source=rss------programming-5) (2026-12-24)
+- [How to Connect a Python Application to a Database](https://medium.com/@laibamufti24/how-to-connect-a-python-application-to-a-database-ccc65cf64c23?source=rss------programming-5) (2026-12-25)
+- [A Solo Builder Won $500,000 at a Hackathon. Most of the Other 26,000 Got $0](https://medium.com/@jashambaliya1/a-solo-builder-won-500-000-at-a-hackathon-most-of-the-other-26-000-got-0-9739c9440632?source=rss------programming-5) (2026-12-25)
+- [I’ve Built for 50 Days With Almost No Users. Here’s What It Taught Me.](https://medium.com/@ghostchattech/ive-built-for-50-days-with-almost-no-users-here-s-what-it-taught-me-3f8cd5ed7c78?source=rss------programming-5) (2026-12-25)
+- [15 Frequently Asked Angular Interview Questions for Java Full Stack Developers](https://medium.com/@pardeepgill82/15-frequently-asked-angular-interview-questions-for-java-full-stack-developers-f4d7566335d3?source=rss------programming-5) (2026-12-25)
+- [Codex CLI 0.180: Check 7 New Exec Controls](https://medium.com/@kdjayakody/codex-cli-0-180-check-7-new-exec-controls-bee63751b801?source=rss------programming-5) (2026-12-25)
 
 </details>
 
@@ -628,17 +628,6 @@ https://www.twilio.com/en-us/blog/products/launches/secure-twilio-webhook-config
 - [Distill Hiatus](https://distill.pub/2021/distill-hiatus) (2021-07-02)
 - [Adversarial Reprogramming of Neural Cellular Automata](https://distill.pub/selforg/2021/adversarial) (2021-05-06)
 - [Weight Banding](https://distill.pub/2020/circuits/weight-banding) (2021-04-08)
-
-</details>
-
-<details>
-<summary>🧠 DeepMind Blog</summary>
-
-- [Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/) (2026-12-22)
-- [Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1](https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/) (2026-12-16)
-- [Advancing frontier cyber defense with Gemini Titanium](https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/) (2026-12-16)
-- [Lyria 4: Evolving music generation into co-production](https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/) (2026-12-15)
-- [How Gemini 4 is helping scientists accelerate their research](https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/) (2026-12-15)
 
 </details>
 <!-- BLOG-POST-LIST:END -->
