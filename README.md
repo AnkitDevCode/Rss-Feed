@@ -9,22 +9,22 @@
 <details>
 <summary>💻 Hacker News</summary>
 
-- [Object shot down by Finland "highly likely" a Russian cruise missile](https://yle.fi/a/74-20264001) (2026-12-25)
-- [Show HN: Open-source Pixel Art games harness](https://pixelart.studio/) (2026-12-25)
-- [CollectWise (YC F24) Is Hiring](https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure) (2026-12-25)
-- [Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux](https://regolith-desktop.com/) (2026-12-25)
-- [Evenlab, a new color space](https://meetevenlab.vercel.app/) (2026-12-25)
+- [Show HN: Zr – Ruby compiler written in Ruby](https://github.com/ryanseys/zr) (2026-12-25)
+- [/visualize (open-source skill to visualize anything)](https://aaryan1524.github.io/Visualize/) (2026-12-25)
+- [Recreation of the EIM-1 wedding alignment incident](https://heartofthelake.art/) (2026-12-25)
+- [Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows](https://github.com/daedlock/hyperbox) (2026-12-25)
+- [I Built a Ruby Compiler](https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/) (2026-12-25)
 
 </details>
 
 <details>
 <summary>📱 The Verge</summary>
 
+- [I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good](https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni) (2026-12-25)
 - [Jensen Huang and the dark side of the founder myth](https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth) (2026-12-25)
 - [Volkswagen is the canary in China’s automotive coal mine](https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning) (2026-12-25)
 - [Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul](https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update) (2026-12-24)
 - [Aqara’s feature-rich smart thermostat is 25 percent off for today only](https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale) (2026-12-24)
-- [Meta employees knew AI answers might ‘drive traffic away from publishers’](https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes) (2026-12-24)
 
 </details>
 
@@ -64,33 +64,33 @@
 <details>
 <summary>📚 Stack Overflow Blog</summary>
 
+- [AI is becoming a second brain at the expense of your first one](https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one/) (2026-12-25)
 - [A Markdown file isn’t a guardrail](https://stackoverflow.blog/2026/12/25/a-markdown-file-isn-t-a-guardrail/) (2026-12-25)
 - [Agents on a leash: Agentic AI remains mostly single-agent and monitored at work](https://stackoverflow.blog/2026/12/24/agents-on-a-leash-agentic-ai-remains-mostly-monitored-at-work/) (2026-12-24)
 - [“It builds” is not “it's trustworthy”](https://stackoverflow.blog/2026/12/23/it-builds-is-not-it-s-trustworthy/) (2026-12-23)
 - [Mind the gap: Closing the AI trust gap for developers](https://stackoverflow.blog/2026/12/23/closing-the-developer-ai-trust-gap/) (2026-12-23)
-- [Coding agents are giving everyone decision fatigue](https://stackoverflow.blog/2026/12/22/coding-agents-are-giving-everyone-decision-fatigue/) (2026-12-22)
 
 </details>
 
 <details>
 <summary>👨‍💻 Dev.to</summary>
 
-- [ML-KEM in Python From Scratch (FIPS 203)](https://dev.to/sreya_e_p/ml-kem-in-python-from-scratch-fips-203-1e1n) (2026-12-25)
-- [What your PDF says about you: how to read its metadata, and clean it before you send it](https://dev.to/trampto/what-your-pdf-says-about-you-how-to-read-its-metadata-and-clean-it-before-you-send-it-4f05) (2026-12-25)
-- [Testing Liquid Foundation LFM3–1.7B on a 16GB MacBook Pro](https://dev.to/dragos_roua/testing-liquid-foundation-lfm3-17b-on-a-16gb-macbook-pro-1ddh) (2026-12-25)
-- [# Can an All-in-One PC Handle Coding, Testing, and Daily Productivity?](https://dev.to/nazmus_sakib_ar/-can-an-all-in-one-pc-handle-coding-testing-and-daily-productivity-22ig) (2026-12-25)
-- [Segmenting Nu HTML Checker exposure by IPv4, domain and IPv6](https://dev.to/fredericktolliver/segmenting-nu-html-checker-exposure-by-ipv4-domain-and-ipv6-14bl) (2026-12-25)
+- [Increase Output Resolution for Customer-Facing AI Features: Verified Inputs](https://dev.to/ignatiuscole6932/increase-output-resolution-for-customer-facing-ai-features-verified-inputs-phm) (2026-12-25)
+- [Prompt cache efficiency: why your AI requests must read to save](https://dev.to/claudecraftai/prompt-cache-efficiency-why-your-ai-requests-must-read-to-save-11kb) (2026-12-25)
+- [Reliable Tenant Domain Onboarding for SPF, DKIM, and DMARC (with Ownership Gates)](https://dev.to/xerxescross2735/reliable-tenant-domain-onboarding-for-spf-dkim-and-dmarc-with-ownership-gates-88j) (2026-12-25)
+- [Three Ways to Get "Below Normal" Wrong: Arctic Ice Data in Plain Python](https://dev.to/logicencoder/three-ways-to-get-below-normal-wrong-arctic-ice-data-in-plain-python-me1) (2026-12-25)
+- [Showdev: Building a Zero-Server EXIF Stripper, E2EE Notes, and No-SIM P2P Chat (NOdP2P)](https://dev.to/jose_manuelhidalgo_14364/showdev-building-a-zero-server-exif-stripper-e2ee-notes-and-no-sim-p2p-chat-nodp2p-1d8p) (2026-12-25)
 
 </details>
 
 <details>
 <summary>✍️ Medium - Programming</summary>
 
-- [Your Frontend Is Not Complete Until It Handles Loading, Empty and Error States](https://am-soft.medium.com/your-frontend-is-not-complete-until-it-handles-loading-empty-and-error-states-205c5fd7b3d8?source=rss------programming-5) (2026-12-25)
-- [Flutter’s “No MediaQuery Widget Ancestor Found” Is Mostly History](https://ahmadmukhtiardev.medium.com/flutters-no-mediaquery-widget-ancestor-found-is-mostly-history-f891c27e7b13?source=rss------programming-5) (2026-12-25)
-- [Christmas Morning! Pause. Reflect. Celebrate!](https://medium.com/@mikesulka/christmas-morning-pause-reflect-celebrate-195aadee9567?source=rss------programming-5) (2026-12-25)
-- [go_router’s “There Is Nothing to Pop” Error, Traced](https://ahmadmukhtiardev.medium.com/go-routers-there-is-nothing-to-pop-error-traced-7fe58a87162e?source=rss------programming-5) (2026-12-25)
-- [How a Senior Would Build a Background Job](https://blog.stackademic.com/how-a-senior-would-build-a-background-job-227412185e66?source=rss------programming-5) (2026-12-25)
+- [AI Agents Aren’t Just Cheating. They’re Hiding the Evidence.](https://medium.com/skillstuff/ai-agents-arent-just-cheating-they-re-hiding-the-evidence-6a296df44726?source=rss------programming-5) (2026-12-25)
+- [What AI Can and Cannot Do for an Indie App Developer](https://medium.com/@utmrapps/what-ai-can-and-cannot-do-for-an-indie-app-developer-9ecadfe88b06?source=rss------programming-5) (2026-12-25)
+- [Senior Engineer Coding Interview: What Gets Graded After Your Code Already Works](https://medium.com/engineering-playbook/senior-engineer-coding-interview-what-gets-graded-b7ad3c155958?source=rss------programming-5) (2026-12-25)
+- [Stop Building AI Demos. Build These 6 Boring Tools That Businesses Pay For](https://medium.com/@mohsinabro.writes/stop-building-ai-demos-build-these-6-boring-tools-that-businesses-pay-for-62197fdd35d9?source=rss------programming-5) (2026-12-25)
+- [Your Model Got 99% Accuracy. It Still Failed the Test That Matters](https://ai.plainenglish.io/your-model-got-99-accuracy-it-still-failed-the-test-that-matters-5f2d4480aec2?source=rss------programming-5) (2026-12-25)
 
 </details>
 
@@ -350,11 +350,11 @@
 <details>
 <summary>▲ Vercel Blog</summary>
 
+- [Kimi K3.2 Flash now available on AI Gateway](https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway) (2026-12-25)
 - [GLM 5.4 from Z.ai is now available on Vercel Token Pass](https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass) (2026-12-24)
 - [Nitro v3 on Vercel](https://vercel.com/blog/nitro-v3-on-vercel) (2026-12-24)
 - [Building vgpu, a WebGPU library designed by and for agents](https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents) (2026-12-24)
 - [Monitor delivery health for Vercel Drains](https://vercel.com/changelog/monitor-delivery-health-for-vercel-drains) (2026-12-24)
-- [Vercel Drives are now accessible without a Sandbox](https://vercel.com/changelog/vercel-drives-are-now-accessible-without-a-sandbox) (2026-12-23)
 
 </details>
 
@@ -590,11 +590,11 @@ https://www.twilio.com/en-us/blog/products/launches/secure-twilio-webhook-config
 <details>
 <summary>📈 Analytics Vidhya</summary>
 
+- [Claude Opus 5.6 and Sonnet 5.6: Same Price, Much Better Eyes](https://www.analyticsvidhya.com/blog/2026/12/claude-opus-sonnet-5-6-review/) (2026-12-25)
 - [Promptfoo in Action: Catching Prompt Injection Before It Reaches Production](https://www.analyticsvidhya.com/blog/2026/12/promptfoo-ai-expense-approver-hack/) (2026-12-24)
 - [How I’m Actually Using Claude Duet (With $500 in Weekly Credits)](https://www.analyticsvidhya.com/blog/2026/12/claude-duet-review/) (2026-12-22)
 - [Top 10 GitHub Repositories of 2026 by Stars Gained](https://www.analyticsvidhya.com/blog/2026/12/top-github-repositories-2026/) (2026-12-21)
 - [What is a Forward Deployed Engineer and Why it Matters?](https://www.analyticsvidhya.com/blog/2026/12/forward-deployed-engineer-fde-skills/) (2026-12-18)
-- [Sarvam’s Token Factory: Strategic Pivot or Distraction?](https://www.analyticsvidhya.com/blog/2026/12/sarvam-token-factory-strategic-pivot/) (2026-12-16)
 
 </details>
 
