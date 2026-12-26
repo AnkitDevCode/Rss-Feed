@@ -9,11 +9,11 @@
 <details>
 <summary>💻 Hacker News</summary>
 
-- [Show HN: Zr – Ruby compiler written in Ruby](https://github.com/ryanseys/zr) (2026-12-25)
-- [/visualize (open-source skill to visualize anything)](https://aaryan1524.github.io/Visualize/) (2026-12-25)
-- [Recreation of the EIM-1 wedding alignment incident](https://heartofthelake.art/) (2026-12-25)
-- [Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows](https://github.com/daedlock/hyperbox) (2026-12-25)
-- [I Built a Ruby Compiler](https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/) (2026-12-25)
+- [The Coming Technological Singularity, Vernor Vinge (1993)](https://mindstalk.net/vinge/vinge-sing.html) (2026-12-26)
+- [In-browser STM32 bare metal Arduino-like IDE](https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/) (2026-12-26)
+- [Thin NbP wires outperform copper in computer chips](https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/) (2026-12-26)
+- [Dolphin Progress Release 2612](https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/) (2026-12-26)
+- [Bash is the only tool a coding agent needs](https://ytimesy.com/blog/bash-only) (2026-12-26)
 
 </details>
 
@@ -75,22 +75,22 @@
 <details>
 <summary>👨‍💻 Dev.to</summary>
 
-- [Increase Output Resolution for Customer-Facing AI Features: Verified Inputs](https://dev.to/ignatiuscole6932/increase-output-resolution-for-customer-facing-ai-features-verified-inputs-phm) (2026-12-25)
-- [Prompt cache efficiency: why your AI requests must read to save](https://dev.to/claudecraftai/prompt-cache-efficiency-why-your-ai-requests-must-read-to-save-11kb) (2026-12-25)
-- [Reliable Tenant Domain Onboarding for SPF, DKIM, and DMARC (with Ownership Gates)](https://dev.to/xerxescross2735/reliable-tenant-domain-onboarding-for-spf-dkim-and-dmarc-with-ownership-gates-88j) (2026-12-25)
-- [Three Ways to Get "Below Normal" Wrong: Arctic Ice Data in Plain Python](https://dev.to/logicencoder/three-ways-to-get-below-normal-wrong-arctic-ice-data-in-plain-python-me1) (2026-12-25)
-- [Showdev: Building a Zero-Server EXIF Stripper, E2EE Notes, and No-SIM P2P Chat (NOdP2P)](https://dev.to/jose_manuelhidalgo_14364/showdev-building-a-zero-server-exif-stripper-e2ee-notes-and-no-sim-p2p-chat-nodp2p-1d8p) (2026-12-25)
+- [A Guide to Custom Domain Onboarding and Ownership Checks for Support Teams](https://dev.to/valerianblack3895/a-guide-to-custom-domain-onboarding-and-ownership-checks-for-support-teams-2f26) (2026-12-26)
+- [Over half our Search Console clicks come from queries it will never name](https://dev.to/support24htrack/over-half-our-search-console-clicks-come-from-queries-it-will-never-name-3f77) (2026-12-26)
+- [vLLM 0.36.0 Is Out: Qwen4 MoE, Rust /v1/messages, and the Removals to Check Before You Upgrade](https://dev.to/shakeelahmed/vllm-0360-is-out-qwen4-moe-rust-v1messages-and-the-removals-to-check-before-you-upgrade-5ako) (2026-12-26)
+- [Two bytes in Unbound's DoQ callback turn memory accounting into an RCE risk](https://dev.to/onaeiuspkz/two-bytes-in-unbounds-doq-callback-turn-memory-accounting-into-an-rce-risk-17l6) (2026-12-26)
+- [Playit.gg Alternative for Generic TCP + UDP Tunnels (Free)](https://dev.to/hoangtuvungcao/playitgg-alternative-for-generic-tcp-udp-tunnels-free-34kl) (2026-12-26)
 
 </details>
 
 <details>
 <summary>✍️ Medium - Programming</summary>
 
-- [AI Agents Aren’t Just Cheating. They’re Hiding the Evidence.](https://medium.com/skillstuff/ai-agents-arent-just-cheating-they-re-hiding-the-evidence-6a296df44726?source=rss------programming-5) (2026-12-25)
-- [What AI Can and Cannot Do for an Indie App Developer](https://medium.com/@utmrapps/what-ai-can-and-cannot-do-for-an-indie-app-developer-9ecadfe88b06?source=rss------programming-5) (2026-12-25)
-- [Senior Engineer Coding Interview: What Gets Graded After Your Code Already Works](https://medium.com/engineering-playbook/senior-engineer-coding-interview-what-gets-graded-b7ad3c155958?source=rss------programming-5) (2026-12-25)
-- [Stop Building AI Demos. Build These 6 Boring Tools That Businesses Pay For](https://medium.com/@mohsinabro.writes/stop-building-ai-demos-build-these-6-boring-tools-that-businesses-pay-for-62197fdd35d9?source=rss------programming-5) (2026-12-25)
-- [Your Model Got 99% Accuracy. It Still Failed the Test That Matters](https://ai.plainenglish.io/your-model-got-99-accuracy-it-still-failed-the-test-that-matters-5f2d4480aec2?source=rss------programming-5) (2026-12-25)
+- [ไม้จิ้มฟันในน้ำเชี่ยว: ทำไมยิ่งแก้กฎถี่ ระบบยิ่งร้อนตัวเอง (ส่งท้ายปี 2026)…](https://umarinzy1512531.medium.com/%E0%B9%84%E0%B8%A1%E0%B9%89%E0%B8%88%E0%B8%B4%E0%B9%89%E0%B8%A1%E0%B8%9F%E0%B8%B1%E0%B8%99%E0%B9%83%E0%B8%99%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B9%80%E0%B8%8A%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%A7-%E0%B8%97%E0%B8%B3%E0%B9%84%E0%B8%A1%E0%B8%A2%E0%B8%B4%E0%B9%88%E0%B8%87%E0%B9%81%E0%B8%81%E0%B9%89%E0%B8%81%E0%B8%8E%E0%B8%96%E0%B8%B5%E0%B9%88-%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%9A%E0%B8%A2%E0%B8%B4%E0%B9%88%E0%B8%87%E0%B8%A3%E0%B9%89%E0%B8%AD%E0%B8%99%E0%B8%95%E0%B8%B1%E0%B8%A7%E0%B9%80%E0%B8%AD%E0%B8%87-%E0%B8%AA%E0%B9%88%E0%B8%87%E0%B8%97%E0%B9%89%E0%B8%B2%E0%B8%A2%E0%B8%9B%E0%B8%B5-2026-9254af2c476d?source=rss------programming-5) (2026-12-26)
+- [5 Mac Cleaner Apps That Are Actually Free (2026)](https://medium.com/@kitdarrow/5-mac-cleaner-apps-that-are-actually-free-2026-617ea46a37ad?source=rss------programming-5) (2026-12-26)
+- [I Kept Chasing the Smart Fix. The Ugly One Was Already Working.](https://medium.com/@diya.sambharia/i-kept-chasing-the-smart-fix-the-ugly-one-was-already-working-dd95d44873c4?source=rss------programming-5) (2026-12-26)
+- [I’m an Engineer with 9+ Years of Experience, and I Can’t Keep Up with the Tech Stack Treadmill…](https://medium.com/@karanchauhan1131/im-an-engineer-with-9-years-of-experience-and-i-can-t-keep-up-with-the-tech-stack-treadmill-2bdf055a0b3b?source=rss------programming-5) (2026-12-26)
+- [LangChain: Answer 7 Questions Before Your Agent Ships](https://medium.com/@kdjayakody/langchain-answer-7-questions-before-your-agent-ships-a50b8a3c9cfc?source=rss------programming-5) (2026-12-26)
 
 </details>
 
@@ -599,17 +599,6 @@ https://www.twilio.com/en-us/blog/products/launches/secure-twilio-webhook-config
 </details>
 
 <details>
-<summary>💎 KDnuggets</summary>
-
-- [5 Fun Projects to Build Over the Holiday Break (Claude Code + Local Models)](https://www.kdnuggets.com/5-fun-projects-to-build-over-the-holiday-break-claude-code-local-models) (2026-12-24)
-- [The Team Behind n8n Just Released an Open-Source AI Agent With Its Own Computer](https://www.kdnuggets.com/the-team-behind-n8n-just-released-an-open-source-ai-agent-with-its-own-computer) (2026-12-23)
-- [Top 6 Python Libraries for Structured LLM Outputs](https://www.kdnuggets.com/top-6-python-libraries-for-structured-llm-outputs) (2026-12-23)
-- [AI for Business Automation: How to Build and Run a Company With AI Agents, Tools, and Real Examples](https://www.kdnuggets.com/abacus-ai-for-business-automation) (2026-12-22)
-- [Guardio vs Bitdefender: Browser Protection or Full Suite](https://www.kdnuggets.com/guardio-vs-bitdefender-browser-protection-or-full-suite) (2026-12-22)
-
-</details>
-
-<details>
 <summary>🎯 Machine Learning Mastery</summary>
 
 - [The Roadmap to Mastering AI Agents: Our 26 Most-Read Articles of 2026](https://machinelearningmastery.com/the-roadmap-to-mastering-ai-agents-our-26-most-read-articles-of-2026/) (2026-12-24)
@@ -628,6 +617,17 @@ https://www.twilio.com/en-us/blog/products/launches/secure-twilio-webhook-config
 - [Distill Hiatus](https://distill.pub/2021/distill-hiatus) (2021-07-02)
 - [Adversarial Reprogramming of Neural Cellular Automata](https://distill.pub/selforg/2021/adversarial) (2021-05-06)
 - [Weight Banding](https://distill.pub/2020/circuits/weight-banding) (2021-04-08)
+
+</details>
+
+<details>
+<summary>🧠 DeepMind Blog</summary>
+
+- [Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/) (2026-12-22)
+- [Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1](https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/) (2026-12-16)
+- [Advancing frontier cyber defense with Gemini Titanium](https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/) (2026-12-16)
+- [Lyria 4: Evolving music generation into co-production](https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/) (2026-12-15)
+- [How Gemini 4 is helping scientists accelerate their research](https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/) (2026-12-15)
 
 </details>
 <!-- BLOG-POST-LIST:END -->
