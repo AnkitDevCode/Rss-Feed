@@ -9,22 +9,22 @@
 <details>
 <summary>💻 Hacker News</summary>
 
-- [9 Mothers (YC P26) Is Hiring in Austin, TX](https://9mothers.com/careers) (2026-12-26)
-- [London's facial recognition cameras blur the lines between security and privacy](https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr) (2026-12-26)
-- [Show HN: Touch screens for Home Assistant – esphome / lvgl](https://github.com/MaxGramser/homeassistant_espscreen) (2026-12-26)
-- [Glibc cbrt is not monotonic](https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic) (2026-12-26)
-- [SonicBoom-v0.2.0, Vulkan and compacted SBoM](https://hardenedvault.com/articles/sonicboom-v0-2-0) (2026-12-26)
+- [UK Pirate Radio – the archive of British pirate radio stations](https://ukpirateradio.co.uk/) (2026-12-26)
+- [C/C++: Faster Than Light Compiler](https://rysana.com/ftlc) (2026-12-26)
+- [Proxmox VE flaw lets container console users run commands as root on the host](https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root) (2026-12-26)
+- [Ask HN: How are you hoping to build a business in the AI era?](https://news.ycombinator.com/item?id=51063812) (2026-12-26)
+- [My blog does not have DNSSEC any more](https://www.ralfj.de/blog/2026/12/22/dnssec.html) (2026-12-26)
 
 </details>
 
 <details>
 <summary>📱 The Verge</summary>
 
+- [One company says Congress just gave it a green light for deep-sea mining](https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit) (2026-12-26)
 - [Europe finally builds world-class EVs — but will Americans pay the price?](https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs) (2026-12-26)
 - [I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good](https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni) (2026-12-25)
 - [Jensen Huang and the dark side of the founder myth](https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth) (2026-12-25)
 - [Volkswagen is the canary in China’s automotive coal mine](https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning) (2026-12-25)
-- [Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul](https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update) (2026-12-24)
 
 </details>
 
@@ -75,22 +75,22 @@
 <details>
 <summary>👨‍💻 Dev.to</summary>
 
-- [Quanto custa cada download do Suno? Script em Python pra escolher o plano (dez/2026)](https://dev.to/nuvemdev/quanto-custa-cada-download-do-suno-script-em-python-pra-escolher-o-plano-dez2026-14ih) (2026-12-26)
-- [El panel decía «enviado», pero el correo seguía en la cola](https://dev.to/pedrinquitico/el-panel-decia-pero-el-correo-seguia-en-la-cola-3a9d) (2026-12-26)
-- [Discussion: a delete is loud, a silent edit is not — what diff do you require before an agent's data change ships?](https://dev.to/leandrocaladoapiglitch/discussion-a-delete-is-loud-a-silent-edit-is-not-what-diff-do-you-require-before-an-agents-43od) (2026-12-26)
-- [Bringing AirPods features to Android: what I added to LibrePods in Podstem](https://dev.to/harshit_sehgal/bringing-airpods-features-to-android-what-i-added-to-librepods-in-podstem-331n) (2026-12-26)
-- [Git worktree : travailler sur deux branches en même temps, sans stash](https://dev.to/lesignaltech/git-worktree-travailler-sur-deux-branches-en-meme-temps-sans-stash-186b) (2026-12-26)
+- [Why Two Posts an Hour Apart Share One Python Dict Key](https://dev.to/smtasker-official/why-two-posts-an-hour-apart-share-one-python-dict-key-4nhh) (2026-12-26)
+- [Weekly reminders in Flutter: why add(Duration(days: 1)) rings an hour late twice a year](https://dev.to/ricco020/weekly-reminders-in-flutter-why-adddurationdays-1-rings-an-hour-late-twice-a-year-52o8) (2026-12-26)
+- [Kenapa rencana belajar sertifikasi Anda berantakan di minggu kedua, dan bagaimana Claude dan osFoundry memperbaikinya](https://dev.to/bbt-id/kenapa-rencana-belajar-sertifikasi-anda-berantakan-di-minggu-kedua-dan-bagaimana-claude-dan-1136) (2026-12-26)
+- [A $14.50 pack of soy wax is 5,000 g. What one 8 oz candle actually costs to make](https://dev.to/cleverassets/a-1450-pack-of-soy-wax-is-5000-g-what-one-8-oz-candle-actually-costs-to-make-4pi5) (2026-12-26)
+- [Your GPU container is Up but nvidia-smi says 'Failed to initialize NVML: Unknown Error' — cause and fix](https://dev.to/metaqsolapp/your-gpu-container-is-up-but-nvidia-smi-says-failed-to-initialize-nvml-unknown-error-cause-and-1mml) (2026-12-26)
 
 </details>
 
 <details>
 <summary>✍️ Medium - Programming</summary>
 
-- [JavaScript async and await Explained: Writing Cleaner Asynchronous Code](https://medium.com/@samarthbhosale/javascript-async-and-await-explained-writing-cleaner-asynchronous-code-9d927c8af2c6?source=rss------programming-5) (2026-12-26)
-- [8 of 12 Claude Agents Missed a Rule Without a Handoff Note](https://briefs.aiadvances.org/8-of-12-claude-agents-missed-a-rule-without-a-handoff-note-df3dac21e94f?source=rss------programming-5) (2026-12-26)
-- [Making a Web App Work Offline: What a PWA Really Caches](https://chalidade.medium.com/making-a-web-app-work-offline-what-a-pwa-really-caches-db13463ff46d?source=rss------programming-5) (2026-12-26)
-- [He Co-Created Unix and Taught Us Not to Trust Code. Now AI Writes Our Code.](https://peoplebehind.net/he-co-created-unix-and-taught-us-not-to-trust-code-now-ai-writes-our-code-c5928afa38ea?source=rss------programming-5) (2026-12-26)
-- [Your AI Agent Passed 99% of Tests. One Changed Setting Cut It to 48%.](https://medium.com/@ravi.bhojani_11989/your-ai-agent-passed-99-of-tests-one-changed-setting-cut-it-to-48-60001d8e0ef5?source=rss------programming-5) (2026-12-26)
+- [Why did Python pick 9 ms over 100 ms?](https://medium.com/@cploutarchou/why-did-python-pick-9-ms-over-100-ms-415e6c7288f3?source=rss------programming-5) (2026-12-26)
+- [How I Cut My Coolify Deployment Time From ~8 Minutes to 1 Minute](https://medium.com/@ochiengherman32/how-i-cut-my-coolify-deployment-time-from-8-minutes-to-1-minute-433914772039?source=rss------programming-5) (2026-12-26)
+- [Making Edge Cases Explicit: Decision Tables and the Specification Pattern](https://towardsdev.com/making-edge-cases-explicit-decision-tables-and-the-specification-pattern-4bbc89402f76?source=rss------programming-5) (2026-12-26)
+- [Why I’m Building My Own Graphics Engine for Android Apps on macOS](https://medium.com/@italomatos.developer/why-im-building-my-own-graphics-engine-for-android-apps-on-macos-ea67747cc85e?source=rss------programming-5) (2026-12-26)
+- [LET and LAMBDA: Write Excel Formulas Like a Programmer](https://medium.com/@arabirawa.work/let-and-lambda-write-excel-formulas-like-a-programmer-bf3519ebada5?source=rss------programming-5) (2026-12-26)
 
 </details>
 
@@ -581,7 +581,7 @@ https://www.twilio.com/en-us/blog/products/launches/secure-twilio-webhook-config
 
 - [Teaching Claude My Dashboard Style With One Reusable Skill](https://towardsdatascience.com/teaching-claude-my-dashboard-style-with-one-reusable-skill/) (2026-12-26)
 - [4 Design Choices Behind Our Claude Code Agent That Edits YouTube Shorts](https://towardsdatascience.com/4-design-choices-behind-our-claude-code-agent-that-edits-youtube-shorts/) (2026-12-25)
-- [I Spent 2026 Evaluating 39 Engines for OCR](https://towardsdatascience.com/i-spent-2026-evaluating-39-ocr-engines-on-6-tasks/) (2026-12-24)
+- [I Spent 2026 Evaluating 39 Engines for 6 OCR Tasks](https://towardsdatascience.com/i-spent-2026-evaluating-39-ocr-engines-on-6-tasks/) (2026-12-24)
 - [I Trained My MuJoCo Robot Once. Five Seeds Showed Mixed Floors Won by 30%.](https://towardsdatascience.com/i-trained-my-mujoco-robot-once-five-seeds-showed-mixed-floors-won-by-30/) (2026-12-24)
 - [How to Share Claude Dashboards With Row-Level Security on Google Cloud](https://towardsdatascience.com/how-to-share-claude-dashboards-with-row-level-security-on-google-cloud/) (2026-12-23)
 
@@ -601,11 +601,11 @@ https://www.twilio.com/en-us/blog/products/launches/secure-twilio-webhook-config
 <details>
 <summary>💎 KDnuggets</summary>
 
+- [12 New Python Libraries You Need to Try in 2027](https://www.kdnuggets.com/12-new-python-libraries-you-need-to-try-in-2027) (2026-12-26)
 - [5 Fun Projects to Build Over the Holiday Break (Claude Code + Local Models)](https://www.kdnuggets.com/5-fun-projects-to-build-over-the-holiday-break-claude-code-local-models) (2026-12-24)
 - [The Team Behind n8n Just Released an Open-Source AI Agent With Its Own Computer](https://www.kdnuggets.com/the-team-behind-n8n-just-released-an-open-source-ai-agent-with-its-own-computer) (2026-12-23)
 - [Top 6 Python Libraries for Structured LLM Outputs](https://www.kdnuggets.com/top-6-python-libraries-for-structured-llm-outputs) (2026-12-23)
 - [AI for Business Automation: How to Build and Run a Company With AI Agents, Tools, and Real Examples](https://www.kdnuggets.com/abacus-ai-for-business-automation) (2026-12-22)
-- [Guardio vs Bitdefender: Browser Protection or Full Suite](https://www.kdnuggets.com/guardio-vs-bitdefender-browser-protection-or-full-suite) (2026-12-22)
 
 </details>
 
