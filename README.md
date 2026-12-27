@@ -9,22 +9,22 @@
 <details>
 <summary>💻 Hacker News</summary>
 
-- [Ask HN: How Would AI Smell?](https://news.ycombinator.com/item?id=51069669) (2026-12-27)
-- [Show HN: An ESP32 Car Gauge](https://github.com/zhengnanli/round-gauge) (2026-12-27)
-- [Offline 2026 IRS Schedule C bank CSV categorizer (MIT Python, zero deps)](https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer) (2026-12-27)
-- [Compute on Demand – P2P GPU Compute Marketplace and MCP Server on Base](https://github.com/Pinchloaf/compute-on-demand-mainnet) (2026-12-27)
-- [Toyota says its all-solid-state EV batteries are coming in 2027 or 2028](https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/) (2026-12-27)
+- [New Collision Attacks on SHA-512 (37- and 38-step practical collisions)](https://eprint.iacr.org/2026/3595) (2026-12-27)
+- [Asahi Linux Progress Linux 7.4](https://asahilinux.org/2026/12/progress-report-7-4/) (2026-12-27)
+- [Japan's word of the year is 'gyurareru', a term for losing your job to AI](https://www.nippon.com/en/articles/-/58275) (2026-12-27)
+- [Dav1d 1.6.0 Concorde](https://jbkempf.com/blog/2026/dav1d-1.6.0/) (2026-12-27)
+- [Stryker – What is mutation testing?](https://stryker-mutator.io/docs/) (2026-12-27)
 
 </details>
 
 <details>
 <summary>📱 The Verge</summary>
 
+- [How China’s EVs became an existential threat to the US](https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit) (2026-12-27)
 - [One company says Congress just gave it a green light for deep-sea mining](https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit) (2026-12-26)
 - [Europe finally builds world-class EVs — but will Americans pay the price?](https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs) (2026-12-26)
 - [I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good](https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni) (2026-12-25)
 - [Jensen Huang and the dark side of the founder myth](https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth) (2026-12-25)
-- [Volkswagen is the canary in China’s automotive coal mine](https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning) (2026-12-25)
 
 </details>
 
@@ -75,22 +75,22 @@
 <details>
 <summary>👨‍💻 Dev.to</summary>
 
-- [Full-Stack Web Engineering 2027: Why Architecture Beats UI Alone](https://dev.to/coderkhayrul/full-stack-web-engineering-2027-why-architecture-beats-ui-alone-2pi7) (2026-12-27)
-- [Come elencare tutte le revisioni di un docx con Python senza librerie esterne](https://dev.to/bestaitools-it/come-elencare-tutte-le-revisioni-di-un-docx-con-python-senza-librerie-esterne-1h5d) (2026-12-27)
-- [Handling Model Context Overflow With Sliding-Window Summarizers](https://dev.to/zubair933/handling-model-context-overflow-with-sliding-window-summarizers-18ha) (2026-12-27)
-- [The Cyclone Warning Reached the Phone. It Did Not Reach the Boat](https://dev.to/faraz_farhan_83ed23a154a2/the-cyclone-warning-reached-the-phone-it-did-not-reach-the-boat-82b) (2026-12-27)
-- [CISA Sets Nov 27 Deadline for Drupal Fail2Install RCE (CVE-2026-132165)](https://dev.to/mango7777/cisa-sets-nov-27-deadline-for-drupal-fail2install-rce-cve-2026-132165-2m8j) (2026-12-27)
+- [Merge PDFs in the Browser With pdf-lib (No Server, No Uploads)](https://dev.to/unzipworld/merge-pdfs-in-the-browser-with-pdf-lib-no-server-no-uploads-3mc6) (2026-12-27)
+- [One Switch: A voice and a call bell for people who can't move or speak, pressed with your face](https://dev.to/pawan003/one-switch-a-voice-and-a-call-bell-for-people-who-cant-move-or-speak-pressed-with-your-face-22c1) (2026-12-27)
+- [Manjha | I flew a Makar Sankranti kite with my breath](https://dev.to/himanshu_748/manjha-i-flew-a-makar-sankranti-kite-with-my-breath-4ig0) (2026-12-27)
+- [My AI Wrote a Tutorial. I Trashed It and Started Over.](https://dev.to/embedded/my-ai-wrote-a-tutorial-i-trashed-it-and-started-over-4i48) (2026-12-27)
+- [Portfolio Museum Night 🌙🏛️](https://dev.to/necoz/portfolio-museum-night-4jhp) (2026-12-27)
 
 </details>
 
 <details>
 <summary>✍️ Medium - Programming</summary>
 
-- [OpenCode’s Makers Release Blood, a Programming Language Shaped by AI Agents](https://medium.com/@yash140498/opencodes-makers-release-blood-a-programming-language-shaped-by-ai-agents-31c6407a8bcb?source=rss------programming-5) (2026-12-27)
-- [I Built Sydra Themes: 50 VS Code Themes in One Extension](https://medium.com/@researchersajid/i-built-sydra-themes-50-vs-code-themes-in-one-extension-62f1ce520402?source=rss------programming-5) (2026-12-27)
-- [Java Virtual Threads in Spring Boot: When They Help, When They Hurt, and How to Enable Them](https://medium.com/@s.saru7072/java-virtual-threads-in-spring-boot-when-they-help-when-they-hurt-and-how-to-enable-them-69033308b864?source=rss------programming-5) (2026-12-27)
-- [Go 1.28 Builds 20% Faster. 7 Changes to Know Before February](https://medium.com/@jayeshm.2318/go-1-28-builds-20-faster-7-changes-to-know-before-february-21e4e92d4e1a?source=rss------programming-5) (2026-12-27)
-- [Upgrading to Spring Boot 4.2? 7 Things You Should Check Before Deploying](https://medium.com/@ritanshbagal/upgrading-to-spring-boot-4-2-7-things-you-should-check-before-deploying-9bb9f0477399?source=rss------programming-5) (2026-12-27)
+- [5 Python Projects That Could Become Useful Digital Products](https://medium.com/codetodeploy/5-python-projects-that-could-become-useful-digital-products-41294b59928f?source=rss------programming-5) (2026-12-27)
+- [How I Built a More Reliable Financial Engine with JavaScript BigInt and Intl.NumberFormat](https://medium.com/@pawan.appzlogic/how-i-built-a-more-reliable-financial-engine-with-javascript-bigint-and-intl-numberformat-410a3697c5a1?source=rss------programming-5) (2026-12-27)
+- [Build Interactive Python Applications With the Gradio Library](https://python.plainenglish.io/build-interactive-python-applications-with-the-gradio-library-e4272c99839d?source=rss------programming-5) (2026-12-27)
+- [Morse Code for Beginners: Learn, Translate, and Decode Morse Code](https://medium.com/@kalanawanniarachchi2002/morse-code-for-beginners-learn-translate-and-decode-morse-code-5ba710c51889?source=rss------programming-5) (2026-12-27)
+- [How to Use Python to Connect Different Applications and Automate Workflows](https://medium.com/codetodeploy/how-to-use-python-to-connect-different-applications-and-automate-workflows-adb4f991ca3e?source=rss------programming-5) (2026-12-27)
 
 </details>
 
@@ -311,17 +311,6 @@
 - [Datalore 2026.5: Agentic AI Chats, Data Apps, SharePoint and OneDrive Integration, and More](https://blog.jetbrains.com/datalore/2026/12/22/datalore-2026-5/) (2026-12-22)
 - [DCEVM: Change the Class, Keep the Process](https://blog.jetbrains.com/idea/2026/12/dcevm-change-the-class-keep-the-process/) (2026-12-21)
 - [Bridging the Frontier With Efficiency: Self-Hosting Junie Lite](https://blog.jetbrains.com/ai/2026/12/bridging-the-frontier-with-efficiency-self-hosting-junie-lite/) (2026-12-21)
-
-</details>
-
-<details>
-<summary>📝 Visual Studio Code</summary>
-
-- [Visual Studio Code 1.152 (Insiders)](https://code.visualstudio.com/updates/v1_152) (2027-01-06)
-- [Visual Studio Code 1.151](https://code.visualstudio.com/updates/v1_151) (2026-12-15)
-- [VS Code Sweeper: reviewing 25,000 issues, and when we let a bot close one](https://code.visualstudio.com/blogs/2026/12/10/vscode-sweeper) (2026-12-10)
-- [Visual Studio Code 1.150](https://code.visualstudio.com/updates/v1_150) (2026-12-09)
-- [Visual Studio Code 1.149](https://code.visualstudio.com/updates/v1_149) (2026-12-02)
 
 </details>
 
@@ -579,11 +568,11 @@ https://www.twilio.com/en-us/blog/products/launches/secure-twilio-webhook-config
 <details>
 <summary>📊 Towards Data Science</summary>
 
+- [Prompt Injection Detectors in Practice: Testing Three Models on a Support Inbox](https://towardsdatascience.com/prompt-injection-detectors-in-practice-testing-three-models-on-a-support-inbox/) (2026-12-27)
 - [Teaching Claude My Dashboard Style With One Reusable Skill](https://towardsdatascience.com/teaching-claude-my-dashboard-style-with-one-reusable-skill/) (2026-12-26)
 - [4 Design Choices Behind Our Claude Code Agent That Edits YouTube Shorts](https://towardsdatascience.com/4-design-choices-behind-our-claude-code-agent-that-edits-youtube-shorts/) (2026-12-25)
 - [I Spent 2026 Evaluating 39 Engines for 6 OCR Tasks](https://towardsdatascience.com/i-spent-2026-evaluating-39-ocr-engines-on-6-tasks/) (2026-12-24)
 - [I Trained My MuJoCo Robot Once. Five Seeds Showed Mixed Floors Won by 30%.](https://towardsdatascience.com/i-trained-my-mujoco-robot-once-five-seeds-showed-mixed-floors-won-by-30/) (2026-12-24)
-- [How to Share Claude Dashboards With Row-Level Security on Google Cloud](https://towardsdatascience.com/how-to-share-claude-dashboards-with-row-level-security-on-google-cloud/) (2026-12-23)
 
 </details>
 
