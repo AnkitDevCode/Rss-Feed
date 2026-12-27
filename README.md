@@ -9,22 +9,22 @@
 <details>
 <summary>💻 Hacker News</summary>
 
-- [New Collision Attacks on SHA-512 (37- and 38-step practical collisions)](https://eprint.iacr.org/2026/3595) (2026-12-27)
-- [Asahi Linux Progress Linux 7.4](https://asahilinux.org/2026/12/progress-report-7-4/) (2026-12-27)
-- [Japan's word of the year is 'gyurareru', a term for losing your job to AI](https://www.nippon.com/en/articles/-/58275) (2026-12-27)
-- [Dav1d 1.6.0 Concorde](https://jbkempf.com/blog/2026/dav1d-1.6.0/) (2026-12-27)
-- [Stryker – What is mutation testing?](https://stryker-mutator.io/docs/) (2026-12-27)
+- [The anime girl blocking bots from websites](https://www.keyspace.blog/p/the-anime-girl-protecting-websites) (2026-12-27)
+- [AI debt insurance cost surges to record level](https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de) (2026-12-27)
+- [Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual](https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/) (2026-12-27)
+- [New stool test detects 90% of colorectal cancer cases](https://www.sciencedaily.com/releases/2026/12/261220230524.htm) (2026-12-27)
+- [Windows 3.1 source code leaked](https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/) (2026-12-27)
 
 </details>
 
 <details>
 <summary>📱 The Verge</summary>
 
+- [The latest Yoto Mini is my kid’s favorite (and only) gadget](https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on) (2026-12-27)
 - [How China’s EVs became an existential threat to the US](https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit) (2026-12-27)
 - [One company says Congress just gave it a green light for deep-sea mining](https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit) (2026-12-26)
 - [Europe finally builds world-class EVs — but will Americans pay the price?](https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs) (2026-12-26)
 - [I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good](https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni) (2026-12-25)
-- [Jensen Huang and the dark side of the founder myth](https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth) (2026-12-25)
 
 </details>
 
@@ -75,22 +75,22 @@
 <details>
 <summary>👨‍💻 Dev.to</summary>
 
-- [Merge PDFs in the Browser With pdf-lib (No Server, No Uploads)](https://dev.to/unzipworld/merge-pdfs-in-the-browser-with-pdf-lib-no-server-no-uploads-3mc6) (2026-12-27)
-- [One Switch: A voice and a call bell for people who can't move or speak, pressed with your face](https://dev.to/pawan003/one-switch-a-voice-and-a-call-bell-for-people-who-cant-move-or-speak-pressed-with-your-face-22c1) (2026-12-27)
-- [Manjha | I flew a Makar Sankranti kite with my breath](https://dev.to/himanshu_748/manjha-i-flew-a-makar-sankranti-kite-with-my-breath-4ig0) (2026-12-27)
-- [My AI Wrote a Tutorial. I Trashed It and Started Over.](https://dev.to/embedded/my-ai-wrote-a-tutorial-i-trashed-it-and-started-over-4i48) (2026-12-27)
-- [Portfolio Museum Night 🌙🏛️](https://dev.to/necoz/portfolio-museum-night-4jhp) (2026-12-27)
+- [I built a zero-dependency security checker for AI-coded apps (and handled 147 MB GitHub repos)](https://dev.to/aditya_semwal/i-built-a-zero-dependency-security-checker-for-ai-coded-apps-and-handled-147-mb-github-repos-1225) (2026-12-27)
+- [Message Ordering in Pub/Sub: Why Partitioning by Key Is the Answer (System Design)](https://dev.to/no_by/message-ordering-in-pubsub-why-partitioning-by-key-is-the-answer-system-design-13pk) (2026-12-27)
+- [The AI Box on My Desk Makes My Game's Assets](https://dev.to/smolabuilds/the-ai-box-on-my-desk-makes-my-games-assets-18km) (2026-12-27)
+- [Living Pseudocode: A Different Approach to AI-Assisted Software Development](https://dev.to/mikehoh/living-pseudocode-a-different-approach-to-ai-assisted-software-development-3djo) (2026-12-27)
+- [SPU Protocol: A Verifiable Receipt Is a Boundary, Not a Badge](https://dev.to/reinaldo_freitas_2f1d4b5e/spu-protocol-a-verifiable-receipt-is-a-boundary-not-a-badge-59hg) (2026-12-27)
 
 </details>
 
 <details>
 <summary>✍️ Medium - Programming</summary>
 
-- [5 Python Projects That Could Become Useful Digital Products](https://medium.com/codetodeploy/5-python-projects-that-could-become-useful-digital-products-41294b59928f?source=rss------programming-5) (2026-12-27)
-- [How I Built a More Reliable Financial Engine with JavaScript BigInt and Intl.NumberFormat](https://medium.com/@pawan.appzlogic/how-i-built-a-more-reliable-financial-engine-with-javascript-bigint-and-intl-numberformat-410a3697c5a1?source=rss------programming-5) (2026-12-27)
-- [Build Interactive Python Applications With the Gradio Library](https://python.plainenglish.io/build-interactive-python-applications-with-the-gradio-library-e4272c99839d?source=rss------programming-5) (2026-12-27)
-- [Morse Code for Beginners: Learn, Translate, and Decode Morse Code](https://medium.com/@kalanawanniarachchi2002/morse-code-for-beginners-learn-translate-and-decode-morse-code-5ba710c51889?source=rss------programming-5) (2026-12-27)
-- [How to Use Python to Connect Different Applications and Automate Workflows](https://medium.com/codetodeploy/how-to-use-python-to-connect-different-applications-and-automate-workflows-adb4f991ca3e?source=rss------programming-5) (2026-12-27)
+- [Before You Log Off for the Holidays, Write Down These 3 Stories for Your Next Tech Interview](https://medium.com/@emilyhustlenyc/before-you-log-off-for-the-holidays-write-down-these-3-stories-for-your-next-tech-interview-acbbfc54caa0?source=rss------programming-5) (2026-12-27)
+- [7 Claude Prompts I Use to Review Every Pull Request](https://suhailroushan.medium.com/7-claude-prompts-i-use-to-review-every-pull-request-1ff92cdcca9a?source=rss------programming-5) (2026-12-27)
+- [ripgrep vs grep in Scripts: Speed Was Not the Interesting Part](https://medium.com/@hlibserediuk/ripgrep-vs-grep-in-scripts-speed-was-not-the-interesting-part-cfb19cfb1976?source=rss------programming-5) (2026-12-27)
+- [The Harness Is the Product: Claude Code vs Grok Build](https://jorgepit-14189.medium.com/the-harness-is-the-product-claude-code-vs-grok-build-52c5c3519ab7?source=rss------programming-5) (2026-12-27)
+- [Your Prompts Are Fine. Your Repo Is the Problem.](https://medium.com/@mohsinabro.writes/your-prompts-are-fine-your-repo-is-the-problem-85e77a046fea?source=rss------programming-5) (2026-12-27)
 
 </details>
 
@@ -249,17 +249,6 @@
 </details>
 
 <details>
-<summary>📦 Dropbox Tech Blog</summary>
-
-- [Shaping how AI tools save files: Building the MCP upload standard with Claude](https://dropbox.tech/machine-learning/enabling-direct-saves-from-claude-to-dropbox-with-mcp) (2026-12-23)
-- [How AI Protected helps creators share their work with an invisible watermark](https://dropbox.tech/machine-learning/how-ai-protected-helps-creators-share-work-invisible-watermark) (2026-12-17)
-- [How Nova helps Dropbox connect AI token spend to measurable engineering ROI](https://dropbox.tech/machine-learning/nova-helps-dropbox-connect-ai-token-spend-to-measurable-engineering-roi) (2026-12-09)
-- [How two engineer side projects became the agent taking action inside Dropbox](https://dropbox.tech/machine-learning/how-two-engineer-side-projects-became-the-agent-taking-action-inside-dropbox) (2026-11-05)
-- [How AI-assisted development helped us build the new Dropbox experience](https://dropbox.tech/machine-learning/how-aiassisted-development-helped-us-build-the-new-dropbox-experience) (2026-11-05)
-
-</details>
-
-<details>
 <summary>🛒 Shopify Engineering</summary>
 
 - [Making the internet faster: Shopify’s 90-day Storefront Renderer rewrite in Rust](https://shopify.engineering/rust) (2026-12-08)
@@ -311,6 +300,17 @@
 - [Datalore 2026.5: Agentic AI Chats, Data Apps, SharePoint and OneDrive Integration, and More](https://blog.jetbrains.com/datalore/2026/12/22/datalore-2026-5/) (2026-12-22)
 - [DCEVM: Change the Class, Keep the Process](https://blog.jetbrains.com/idea/2026/12/dcevm-change-the-class-keep-the-process/) (2026-12-21)
 - [Bridging the Frontier With Efficiency: Self-Hosting Junie Lite](https://blog.jetbrains.com/ai/2026/12/bridging-the-frontier-with-efficiency-self-hosting-junie-lite/) (2026-12-21)
+
+</details>
+
+<details>
+<summary>📝 Visual Studio Code</summary>
+
+- [Visual Studio Code 1.152 (Insiders)](https://code.visualstudio.com/updates/v1_152) (2027-01-06)
+- [Visual Studio Code 1.151](https://code.visualstudio.com/updates/v1_151) (2026-12-15)
+- [VS Code Sweeper: reviewing 25,000 issues, and when we let a bot close one](https://code.visualstudio.com/blogs/2026/12/10/vscode-sweeper) (2026-12-10)
+- [Visual Studio Code 1.150](https://code.visualstudio.com/updates/v1_150) (2026-12-09)
+- [Visual Studio Code 1.149](https://code.visualstudio.com/updates/v1_149) (2026-12-02)
 
 </details>
 
@@ -594,7 +594,7 @@ https://www.twilio.com/en-us/blog/products/launches/secure-twilio-webhook-config
 - [5 Fun Projects to Build Over the Holiday Break (Claude Code + Local Models)](https://www.kdnuggets.com/5-fun-projects-to-build-over-the-holiday-break-claude-code-local-models) (2026-12-24)
 - [The Team Behind n8n Just Released an Open-Source AI Agent With Its Own Computer](https://www.kdnuggets.com/the-team-behind-n8n-just-released-an-open-source-ai-agent-with-its-own-computer) (2026-12-23)
 - [Top 6 Python Libraries for Structured LLM Outputs](https://www.kdnuggets.com/top-6-python-libraries-for-structured-llm-outputs) (2026-12-23)
-- [AI for Business Automation: How to Build and Run a Company With AI Agents, Tools, and Real Examples](https://www.kdnuggets.com/abacus-ai-for-business-automation) (2026-12-22)
+- [AI for Business Automation: Build and Run a Company With AI Agents](https://www.kdnuggets.com/abacus-ai-for-business-automation) (2026-12-22)
 
 </details>
 
@@ -623,11 +623,11 @@ https://www.twilio.com/en-us/blog/products/launches/secure-twilio-webhook-config
 <details>
 <summary>🧠 DeepMind Blog</summary>
 
+- [Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/) (2026-12-27)
 - [Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/) (2026-12-22)
 - [Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1](https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/) (2026-12-16)
 - [Advancing frontier cyber defense with Gemini Titanium](https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/) (2026-12-16)
 - [Lyria 4: Evolving music generation into co-production](https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/) (2026-12-15)
-- [How Gemini 4 is helping scientists accelerate their research](https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/) (2026-12-15)
 
 </details>
 <!-- BLOG-POST-LIST:END -->
