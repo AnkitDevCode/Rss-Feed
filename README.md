@@ -9,11 +9,11 @@
 <details>
 <summary>💻 Hacker News</summary>
 
-- [UK Pirate Radio – the archive of British pirate radio stations](https://ukpirateradio.co.uk/) (2026-12-26)
-- [C/C++: Faster Than Light Compiler](https://rysana.com/ftlc) (2026-12-26)
-- [Proxmox VE flaw lets container console users run commands as root on the host](https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root) (2026-12-26)
-- [Ask HN: How are you hoping to build a business in the AI era?](https://news.ycombinator.com/item?id=51063812) (2026-12-26)
-- [My blog does not have DNSSEC any more](https://www.ralfj.de/blog/2026/12/22/dnssec.html) (2026-12-26)
+- [Ask HN: How Would AI Smell?](https://news.ycombinator.com/item?id=51069669) (2026-12-27)
+- [Show HN: An ESP32 Car Gauge](https://github.com/zhengnanli/round-gauge) (2026-12-27)
+- [Offline 2026 IRS Schedule C bank CSV categorizer (MIT Python, zero deps)](https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer) (2026-12-27)
+- [Compute on Demand – P2P GPU Compute Marketplace and MCP Server on Base](https://github.com/Pinchloaf/compute-on-demand-mainnet) (2026-12-27)
+- [Toyota says its all-solid-state EV batteries are coming in 2027 or 2028](https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/) (2026-12-27)
 
 </details>
 
@@ -75,22 +75,22 @@
 <details>
 <summary>👨‍💻 Dev.to</summary>
 
-- [Why Two Posts an Hour Apart Share One Python Dict Key](https://dev.to/smtasker-official/why-two-posts-an-hour-apart-share-one-python-dict-key-4nhh) (2026-12-26)
-- [Weekly reminders in Flutter: why add(Duration(days: 1)) rings an hour late twice a year](https://dev.to/ricco020/weekly-reminders-in-flutter-why-adddurationdays-1-rings-an-hour-late-twice-a-year-52o8) (2026-12-26)
-- [Kenapa rencana belajar sertifikasi Anda berantakan di minggu kedua, dan bagaimana Claude dan osFoundry memperbaikinya](https://dev.to/bbt-id/kenapa-rencana-belajar-sertifikasi-anda-berantakan-di-minggu-kedua-dan-bagaimana-claude-dan-1136) (2026-12-26)
-- [A $14.50 pack of soy wax is 5,000 g. What one 8 oz candle actually costs to make](https://dev.to/cleverassets/a-1450-pack-of-soy-wax-is-5000-g-what-one-8-oz-candle-actually-costs-to-make-4pi5) (2026-12-26)
-- [Your GPU container is Up but nvidia-smi says 'Failed to initialize NVML: Unknown Error' — cause and fix](https://dev.to/metaqsolapp/your-gpu-container-is-up-but-nvidia-smi-says-failed-to-initialize-nvml-unknown-error-cause-and-1mml) (2026-12-26)
+- [Full-Stack Web Engineering 2027: Why Architecture Beats UI Alone](https://dev.to/coderkhayrul/full-stack-web-engineering-2027-why-architecture-beats-ui-alone-2pi7) (2026-12-27)
+- [Come elencare tutte le revisioni di un docx con Python senza librerie esterne](https://dev.to/bestaitools-it/come-elencare-tutte-le-revisioni-di-un-docx-con-python-senza-librerie-esterne-1h5d) (2026-12-27)
+- [Handling Model Context Overflow With Sliding-Window Summarizers](https://dev.to/zubair933/handling-model-context-overflow-with-sliding-window-summarizers-18ha) (2026-12-27)
+- [The Cyclone Warning Reached the Phone. It Did Not Reach the Boat](https://dev.to/faraz_farhan_83ed23a154a2/the-cyclone-warning-reached-the-phone-it-did-not-reach-the-boat-82b) (2026-12-27)
+- [CISA Sets Nov 27 Deadline for Drupal Fail2Install RCE (CVE-2026-132165)](https://dev.to/mango7777/cisa-sets-nov-27-deadline-for-drupal-fail2install-rce-cve-2026-132165-2m8j) (2026-12-27)
 
 </details>
 
 <details>
 <summary>✍️ Medium - Programming</summary>
 
-- [Why did Python pick 9 ms over 100 ms?](https://medium.com/@cploutarchou/why-did-python-pick-9-ms-over-100-ms-415e6c7288f3?source=rss------programming-5) (2026-12-26)
-- [How I Cut My Coolify Deployment Time From ~8 Minutes to 1 Minute](https://medium.com/@ochiengherman32/how-i-cut-my-coolify-deployment-time-from-8-minutes-to-1-minute-433914772039?source=rss------programming-5) (2026-12-26)
-- [Making Edge Cases Explicit: Decision Tables and the Specification Pattern](https://towardsdev.com/making-edge-cases-explicit-decision-tables-and-the-specification-pattern-4bbc89402f76?source=rss------programming-5) (2026-12-26)
-- [Why I’m Building My Own Graphics Engine for Android Apps on macOS](https://medium.com/@italomatos.developer/why-im-building-my-own-graphics-engine-for-android-apps-on-macos-ea67747cc85e?source=rss------programming-5) (2026-12-26)
-- [LET and LAMBDA: Write Excel Formulas Like a Programmer](https://medium.com/@arabirawa.work/let-and-lambda-write-excel-formulas-like-a-programmer-bf3519ebada5?source=rss------programming-5) (2026-12-26)
+- [OpenCode’s Makers Release Blood, a Programming Language Shaped by AI Agents](https://medium.com/@yash140498/opencodes-makers-release-blood-a-programming-language-shaped-by-ai-agents-31c6407a8bcb?source=rss------programming-5) (2026-12-27)
+- [I Built Sydra Themes: 50 VS Code Themes in One Extension](https://medium.com/@researchersajid/i-built-sydra-themes-50-vs-code-themes-in-one-extension-62f1ce520402?source=rss------programming-5) (2026-12-27)
+- [Java Virtual Threads in Spring Boot: When They Help, When They Hurt, and How to Enable Them](https://medium.com/@s.saru7072/java-virtual-threads-in-spring-boot-when-they-help-when-they-hurt-and-how-to-enable-them-69033308b864?source=rss------programming-5) (2026-12-27)
+- [Go 1.28 Builds 20% Faster. 7 Changes to Know Before February](https://medium.com/@jayeshm.2318/go-1-28-builds-20-faster-7-changes-to-know-before-february-21e4e92d4e1a?source=rss------programming-5) (2026-12-27)
+- [Upgrading to Spring Boot 4.2? 7 Things You Should Check Before Deploying](https://medium.com/@ritanshbagal/upgrading-to-spring-boot-4-2-7-things-you-should-check-before-deploying-9bb9f0477399?source=rss------programming-5) (2026-12-27)
 
 </details>
 
@@ -350,11 +350,11 @@
 <details>
 <summary>▲ Vercel Blog</summary>
 
+- [Auto Routing is now available on AI Gateway](https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway) (2026-12-26)
 - [Kimi K3.2 Flash now available on AI Gateway](https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway) (2026-12-25)
 - [GLM 5.4 from Z.ai is now available on Vercel Token Pass](https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass) (2026-12-24)
 - [Nitro v3 on Vercel](https://vercel.com/blog/nitro-v3-on-vercel) (2026-12-24)
 - [Building vgpu, a WebGPU library designed by and for agents](https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents) (2026-12-24)
-- [Monitor delivery health for Vercel Drains](https://vercel.com/changelog/monitor-delivery-health-for-vercel-drains) (2026-12-24)
 
 </details>
 
