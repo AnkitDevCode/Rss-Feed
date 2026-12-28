@@ -9,44 +9,44 @@
 <details>
 <summary>💻 Hacker News</summary>
 
-- [Show HN: Multiplayer ADE for Teams Alignment](https://chord.xerus.ai) (2026-12-28)
-- [Ask HN: Why don't tech workers have a strong union?](https://news.ycombinator.com/item?id=51081228) (2026-12-28)
-- [Claude Desktop for Windows device checks: An analysis of Umber Finch](https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md) (2026-12-28)
-- [Writing Leads to Thinking (and Not the Other Way Around)](https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/) (2026-12-28)
-- [My Little Software Factory](https://obryant.dev/p/little-software-factory/) (2026-12-28)
+- [Ask HN: What's your optimistic take on Software Engineering going forward?](https://news.ycombinator.com/item?id=51088098) (2026-12-28)
+- [OpenSSH 10.7 Released](https://www.openssh.org/releasenotes.html) (2026-12-28)
+- [Cacti flaw (CVSS 9.8): unauthenticated visitor creates an admin account](https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g) (2026-12-28)
+- [A SpaceX Odyssey: Hacking the Starlink User Terminal](https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/) (2026-12-28)
+- [FastAPI now supports MCP (powered by FastMCP)](https://fastapi.tiangolo.com/tutorial/mcp/) (2026-12-28)
 
 </details>
 
 <details>
 <summary>📱 The Verge</summary>
 
-- [The latest Yoto Mini is my kid’s favorite (and only) gadget](https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on) (2026-12-27)
-- [How China’s EVs became an existential threat to the US](https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit) (2026-12-27)
-- [One company says Congress just gave it a green light for deep-sea mining](https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit) (2026-12-26)
-- [Europe finally builds world-class EVs — but will Americans pay the price?](https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs) (2026-12-26)
-- [I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good](https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni) (2026-12-25)
+- [Trump refuses to sign tougher AI export control bill — but will let it become law](https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act) (2026-12-28)
+- [With the Echo Show 16, Amazon finally put a computer in my kitchen](https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display) (2026-12-28)
+- [I’m ready to hand my inbox over to AI](https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents) (2026-12-28)
+- [The year AI broke our faith in the written world](https://www.theverge.com/tech/1062023/pangram-ai-writing-2026) (2026-12-28)
+- [The Pixel Tag is almost the best Android tracker around](https://www.theverge.com/tech/1059189/google-pixel-tag-review) (2026-12-28)
 
 </details>
 
 <details>
 <summary>🔬 Ars Technica</summary>
 
+- [Big scientific publisher down for five days due to cybersecurity incident](https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/) (2026-12-28)
+- [Pigeons in mo-cap gear show how attention spreads predator alerts](https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/) (2026-12-28)
+- [2026 was the year that AI changed security forever](https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/) (2026-12-28)
+- [TV Technica: Our picks for best 2026 shows](https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/) (2026-12-28)
 - [My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to](https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/) (2026-12-25)
-- [Celebrate nature's wild and wacky creatures with Animal Oddballs](https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/) (2026-12-24)
-- [A spacecraft looked back at Earth to see how to spot oceans on exoplanets](https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/) (2026-12-24)
-- [The best tech of 2026 wasn't the stuff companies wanted me to buy](https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/) (2026-12-24)
-- [We made some big predictions for 2026 in spaceflight. How did we do?](https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/) (2026-12-24)
 
 </details>
 
 <details>
 <summary>🎓 MIT Technology Review</summary>
 
+- [This invisible light could make indoor air safer](https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/) (2026-12-28)
+- [What’s next in space for 2027](https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/) (2026-12-28)
 - [Tiny trackers are unlocking the lives of insects](https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/) (2026-12-25)
 - [AI is giving people an extreme case of future shock](https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/) (2026-12-24)
 - [The problem with crop-based jet fuel](https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/) (2026-12-23)
-- [See the data behind our investigation of deaths at the border](https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/) (2026-12-23)
-- [Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.](https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/) (2026-12-23)
 
 </details>
 
@@ -64,33 +64,33 @@
 <details>
 <summary>📚 Stack Overflow Blog</summary>
 
+- [Is that allowed? Authentication and authorization in Model Context Protocol](https://stackoverflow.blog/2026/12/28/is-that-allowed-authentication-and-authorization-in-model-context-protocol/) (2026-12-28)
 - [AI is becoming a second brain at the expense of your first one](https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one/) (2026-12-25)
 - [A Markdown file isn’t a guardrail](https://stackoverflow.blog/2026/12/25/a-markdown-file-isn-t-a-guardrail/) (2026-12-25)
 - [Agents on a leash: Agentic AI remains mostly single-agent and monitored at work](https://stackoverflow.blog/2026/12/24/agents-on-a-leash-agentic-ai-remains-mostly-monitored-at-work/) (2026-12-24)
 - [“It builds” is not “it's trustworthy”](https://stackoverflow.blog/2026/12/23/it-builds-is-not-it-s-trustworthy/) (2026-12-23)
-- [Mind the gap: Closing the AI trust gap for developers](https://stackoverflow.blog/2026/12/23/closing-the-developer-ai-trust-gap/) (2026-12-23)
 
 </details>
 
 <details>
 <summary>👨‍💻 Dev.to</summary>
 
-- [Claude 5.6 Structured Output Fails but Returns Success](https://dev.to/robat_das_3c6e956212f6408/claude-56-structured-output-fails-but-returns-success-5eoe) (2026-12-28)
-- [How I Turned Claude Into My Daily Fitness Coach](https://dev.to/akshit_behera/how-i-turned-claude-into-my-daily-fitness-coach-1j9g) (2026-12-28)
-- [Programming Systemic Stealth: Sandbox AI Architecture](https://dev.to/whitecubestudios/programming-systemic-stealth-sandbox-ai-architecture-1ehm) (2026-12-28)
-- [WordPress to Sanity migration: how to move your content safely](https://dev.to/sagarbharvadiya1/wordpress-to-sanity-migration-how-to-move-your-content-safely-1non) (2026-12-28)
-- [Design Patterns: Composite Pattern](https://dev.to/rohithv07/design-patterns-composite-pattern-4d7n) (2026-12-28)
+- [A Modest Proposal for a Small Protocol](https://dev.to/lorendavie/a-modest-proposal-for-a-small-protocol-4hop) (2026-12-28)
+- [One install path had the security defaults. The other had none.](https://dev.to/sunwukhan/one-install-path-had-the-security-defaults-the-other-had-none-5503) (2026-12-28)
+- [Key-based redaction leaked 6 of 11 secrets; value regexes leaked 3; the pass that leaked none ate the checksum](https://dev.to/saranshbuilds/key-based-redaction-leaked-6-of-11-secrets-value-regexes-leaked-3-the-pass-that-leaked-none-ate-363f) (2026-12-28)
+- [Two late style tags were causing our layout shift](https://dev.to/niralsura/two-late-style-tags-were-causing-our-layout-shift-n8m) (2026-12-28)
+- [Automating Pago Móvil verification: checkout sessions, matching rules and signed webhooks](https://dev.to/chuventures/automating-pago-movil-verification-checkout-sessions-matching-rules-and-signed-webhooks-569n) (2026-12-28)
 
 </details>
 
 <details>
 <summary>✍️ Medium - Programming</summary>
 
-- [I Tried Audiocraft, and Generating AI Music Became a Python Experiment](https://medium.com/top-python-libraries/i-tried-audiocraft-and-generating-ai-music-became-a-python-experiment-0a3d7f7dbcd8?source=rss------programming-5) (2026-12-28)
-- [How 10 Bits per Key Let RocksDB and Cassandra Skip Disk Reads](https://medium.com/@jashambaliya1/how-10-bits-per-key-let-rocksdb-and-cassandra-skip-disk-reads-3c0b2aca6df5?source=rss------programming-5) (2026-12-28)
-- [How to Clean Up a Shared Drive Without Disrupting Your Team](https://medium.com/@manahilfatima33324/how-to-clean-up-a-shared-drive-without-disrupting-your-team-05f372f4584d?source=rss------programming-5) (2026-12-28)
-- [Boris Cherny’s 12 Claude Code Tips](https://medium.com/@proflead/boris-chernys-12-claude-code-tips-f6d1260030b9?source=rss------programming-5) (2026-12-28)
-- [Why Everything in JavaScript Tooling Just Rewrote Itself in Rust (December 2026)](https://sadiqueali.medium.com/why-everything-in-javascript-tooling-just-rewrote-itself-in-rust-december-2026-715565c76a09?source=rss------programming-5) (2026-12-28)
+- [Self-improving software: what it is and how it works](https://medium.com/@tsenart/self-improving-software-what-it-is-and-how-it-works-93e135e1672a?source=rss------programming-5) (2026-12-28)
+- [Critical Flaws in Seven Top Programming Languages](https://medium.com/majordigest/critical-flaws-in-seven-top-programming-languages-cf4eaff36656?source=rss------programming-5) (2026-12-28)
+- [Why Strong Engineers Freeze on Coding Interviews They Already Know How to Solve](https://medium.com/interview-clozo/why-strong-engineers-freeze-on-coding-interviews-they-already-know-how-to-solve-83b2b7aa7474?source=rss------programming-5) (2026-12-28)
+- [Why tiny browser games are a good first product](https://medium.com/@tjtktmtjmt/why-tiny-browser-games-are-a-good-first-product-7779b903577e?source=rss------programming-5) (2026-12-28)
+- [How to Compare AI Coding Agents Fairly: Give Them the Same App](https://medium.com/@prakhar.eduonix/how-to-compare-ai-coding-agents-fairly-give-them-the-same-app-b66d2de1790c?source=rss------programming-5) (2026-12-28)
 
 </details>
 
@@ -306,11 +306,11 @@
 <details>
 <summary>💎 JetBrains Blog</summary>
 
+- [ReSharper 2026.3.2.1 Is Here!](https://blog.jetbrains.com/dotnet/2026/12/28/resharper-2026-3-2-1/) (2026-12-28)
 - [Small Talk With Andrew Tolesnikov, Founder of Soul Studios](https://blog.jetbrains.com/startups/2026/12/small-talk-soul-studios/) (2026-12-23)
 - [What’s Fixed and Improved in PyCharm 2026.3.1](https://blog.jetbrains.com/pycharm/2026/12/what-s-fixed-and-improved-in-pycharm-2026-3-1/) (2026-12-22)
 - [Datalore 2026.5: Agentic AI Chats, Data Apps, SharePoint and OneDrive Integration, and More](https://blog.jetbrains.com/datalore/2026/12/22/datalore-2026-5/) (2026-12-22)
 - [DCEVM: Change the Class, Keep the Process](https://blog.jetbrains.com/idea/2026/12/dcevm-change-the-class-keep-the-process/) (2026-12-21)
-- [Bridging the Frontier With Efficiency: Self-Hosting Junie Lite](https://blog.jetbrains.com/ai/2026/12/bridging-the-frontier-with-efficiency-self-hosting-junie-lite/) (2026-12-21)
 
 </details>
 
@@ -579,44 +579,44 @@ https://www.twilio.com/en-us/blog/products/launches/secure-twilio-webhook-config
 <details>
 <summary>📊 Towards Data Science</summary>
 
+- [Extraction Models vs. Cheap LLMs: What You Get for the Lower Price](https://towardsdatascience.com/extraction-models-vs-cheap-llms-what-you-get-for-the-lower-price/) (2026-12-28)
+- [One "Equals" Sign Flips Claude's ChatGPT-Filename Gap From -26 to +117](https://towardsdatascience.com/did-a-chatgpt-filename-hurt-the-pass-rate-it-depends-on-one-equals-sign/) (2026-12-28)
 - [Prompt Injection Detectors in Practice: Testing Three Models on a Support Inbox](https://towardsdatascience.com/prompt-injection-detectors-in-practice-testing-three-models-on-a-support-inbox/) (2026-12-27)
 - [Teaching Claude My Dashboard Style With One Reusable Skill](https://towardsdatascience.com/teaching-claude-my-dashboard-style-with-one-reusable-skill/) (2026-12-26)
 - [4 Design Choices Behind Our Claude Code Agent That Edits YouTube Shorts](https://towardsdatascience.com/4-design-choices-behind-our-claude-code-agent-that-edits-youtube-shorts/) (2026-12-25)
-- [I Spent 2026 Evaluating 39 Engines for 6 OCR Tasks](https://towardsdatascience.com/i-spent-2026-evaluating-39-ocr-engines-on-6-tasks/) (2026-12-24)
-- [I Trained My MuJoCo Robot Once. Five Seeds Showed Mixed Floors Won by 30%.](https://towardsdatascience.com/i-trained-my-mujoco-robot-once-five-seeds-showed-mixed-floors-won-by-30/) (2026-12-24)
 
 </details>
 
 <details>
 <summary>📈 Analytics Vidhya</summary>
 
+- [10 Most Downloaded Hugging Face Datasets Created in 2026](https://www.analyticsvidhya.com/blog/2026/12/most-downloaded-hugging-face-datasets-2/) (2026-12-28)
 - [Claude Opus 5.6 and Sonnet 5.6: Same Price, Much Better Eyes](https://www.analyticsvidhya.com/blog/2026/12/claude-opus-sonnet-5-6-review/) (2026-12-25)
 - [Promptfoo in Action: Catching Prompt Injection Before It Reaches Production](https://www.analyticsvidhya.com/blog/2026/12/promptfoo-ai-expense-approver-hack/) (2026-12-24)
 - [How I’m Actually Using Claude Duet (With $500 in Weekly Credits)](https://www.analyticsvidhya.com/blog/2026/12/claude-duet-review/) (2026-12-22)
 - [Top 10 GitHub Repositories of 2026 by Stars Gained](https://www.analyticsvidhya.com/blog/2026/12/top-github-repositories-2026/) (2026-12-21)
-- [What is a Forward Deployed Engineer and Why it Matters?](https://www.analyticsvidhya.com/blog/2026/12/forward-deployed-engineer-fde-skills/) (2026-12-18)
 
 </details>
 
 <details>
 <summary>💎 KDnuggets</summary>
 
+- [5 Open-Source Tools to Debug and Monitor AI Agents](https://www.kdnuggets.com/5-open-source-tools-to-debug-and-monitor-ai-agents) (2026-12-28)
 - [12 New Python Libraries You Need to Try in 2027](https://www.kdnuggets.com/12-new-python-libraries-you-need-to-try-in-2027) (2026-12-26)
 - [5 Fun Projects to Build Over the Holiday Break (Claude Code + Local Models)](https://www.kdnuggets.com/5-fun-projects-to-build-over-the-holiday-break-claude-code-local-models) (2026-12-24)
 - [The Team Behind n8n Just Released an Open-Source AI Agent With Its Own Computer](https://www.kdnuggets.com/the-team-behind-n8n-just-released-an-open-source-ai-agent-with-its-own-computer) (2026-12-23)
 - [Top 6 Python Libraries for Structured LLM Outputs](https://www.kdnuggets.com/top-6-python-libraries-for-structured-llm-outputs) (2026-12-23)
-- [AI for Business Automation: Build and Run a Company With AI Agents](https://www.kdnuggets.com/abacus-ai-for-business-automation) (2026-12-22)
 
 </details>
 
 <details>
 <summary>🎯 Machine Learning Mastery</summary>
 
+- [Build a Local AI Agent Over the Holidays: A Weekend Project with Small Language Models](https://machinelearningmastery.com/build-a-local-ai-agent-over-the-holidays-a-weekend-project-with-small-language-models/) (2026-12-28)
 - [The Roadmap to Mastering AI Agents: Our 26 Most-Read Articles of 2026](https://machinelearningmastery.com/the-roadmap-to-mastering-ai-agents-our-26-most-read-articles-of-2026/) (2026-12-24)
 - [vLLM Quick Start](https://machinelearningmastery.com/vllm-quick-start/) (2026-12-23)
 - [Choosing the Right Multi-Agent Design Pattern: A Decision-Tree Approach](https://machinelearningmastery.com/choosing-the-right-multi-agent-design-pattern-a-decision-tree-approach/) (2026-12-23)
 - [Compared to What? Why SHAP Can Mislead You on Imbalanced Data](https://machinelearningmastery.com/compared-to-what-why-shap-can-mislead-you-on-imbalanced-data/) (2026-12-23)
-- [The Agent Failure Modes 2026 Taught Us, and the Tests That Catch Them](https://machinelearningmastery.com/the-agent-failure-modes-2026-taught-us-and-the-tests-that-catch-them/) (2026-12-22)
 
 </details>
 
