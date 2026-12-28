@@ -9,11 +9,11 @@
 <details>
 <summary>💻 Hacker News</summary>
 
-- [The anime girl blocking bots from websites](https://www.keyspace.blog/p/the-anime-girl-protecting-websites) (2026-12-27)
-- [AI debt insurance cost surges to record level](https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de) (2026-12-27)
-- [Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual](https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/) (2026-12-27)
-- [New stool test detects 90% of colorectal cancer cases](https://www.sciencedaily.com/releases/2026/12/261220230524.htm) (2026-12-27)
-- [Windows 3.1 source code leaked](https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/) (2026-12-27)
+- [Show HN: Multiplayer ADE for Teams Alignment](https://chord.xerus.ai) (2026-12-28)
+- [Ask HN: Why don't tech workers have a strong union?](https://news.ycombinator.com/item?id=51081228) (2026-12-28)
+- [Claude Desktop for Windows device checks: An analysis of Umber Finch](https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md) (2026-12-28)
+- [Writing Leads to Thinking (and Not the Other Way Around)](https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/) (2026-12-28)
+- [My Little Software Factory](https://obryant.dev/p/little-software-factory/) (2026-12-28)
 
 </details>
 
@@ -75,22 +75,22 @@
 <details>
 <summary>👨‍💻 Dev.to</summary>
 
-- [I built a zero-dependency security checker for AI-coded apps (and handled 147 MB GitHub repos)](https://dev.to/aditya_semwal/i-built-a-zero-dependency-security-checker-for-ai-coded-apps-and-handled-147-mb-github-repos-1225) (2026-12-27)
-- [Message Ordering in Pub/Sub: Why Partitioning by Key Is the Answer (System Design)](https://dev.to/no_by/message-ordering-in-pubsub-why-partitioning-by-key-is-the-answer-system-design-13pk) (2026-12-27)
-- [The AI Box on My Desk Makes My Game's Assets](https://dev.to/smolabuilds/the-ai-box-on-my-desk-makes-my-games-assets-18km) (2026-12-27)
-- [Living Pseudocode: A Different Approach to AI-Assisted Software Development](https://dev.to/mikehoh/living-pseudocode-a-different-approach-to-ai-assisted-software-development-3djo) (2026-12-27)
-- [SPU Protocol: A Verifiable Receipt Is a Boundary, Not a Badge](https://dev.to/reinaldo_freitas_2f1d4b5e/spu-protocol-a-verifiable-receipt-is-a-boundary-not-a-badge-59hg) (2026-12-27)
+- [Claude 5.6 Structured Output Fails but Returns Success](https://dev.to/robat_das_3c6e956212f6408/claude-56-structured-output-fails-but-returns-success-5eoe) (2026-12-28)
+- [How I Turned Claude Into My Daily Fitness Coach](https://dev.to/akshit_behera/how-i-turned-claude-into-my-daily-fitness-coach-1j9g) (2026-12-28)
+- [Programming Systemic Stealth: Sandbox AI Architecture](https://dev.to/whitecubestudios/programming-systemic-stealth-sandbox-ai-architecture-1ehm) (2026-12-28)
+- [WordPress to Sanity migration: how to move your content safely](https://dev.to/sagarbharvadiya1/wordpress-to-sanity-migration-how-to-move-your-content-safely-1non) (2026-12-28)
+- [Design Patterns: Composite Pattern](https://dev.to/rohithv07/design-patterns-composite-pattern-4d7n) (2026-12-28)
 
 </details>
 
 <details>
 <summary>✍️ Medium - Programming</summary>
 
-- [Before You Log Off for the Holidays, Write Down These 3 Stories for Your Next Tech Interview](https://medium.com/@emilyhustlenyc/before-you-log-off-for-the-holidays-write-down-these-3-stories-for-your-next-tech-interview-acbbfc54caa0?source=rss------programming-5) (2026-12-27)
-- [7 Claude Prompts I Use to Review Every Pull Request](https://suhailroushan.medium.com/7-claude-prompts-i-use-to-review-every-pull-request-1ff92cdcca9a?source=rss------programming-5) (2026-12-27)
-- [ripgrep vs grep in Scripts: Speed Was Not the Interesting Part](https://medium.com/@hlibserediuk/ripgrep-vs-grep-in-scripts-speed-was-not-the-interesting-part-cfb19cfb1976?source=rss------programming-5) (2026-12-27)
-- [The Harness Is the Product: Claude Code vs Grok Build](https://jorgepit-14189.medium.com/the-harness-is-the-product-claude-code-vs-grok-build-52c5c3519ab7?source=rss------programming-5) (2026-12-27)
-- [Your Prompts Are Fine. Your Repo Is the Problem.](https://medium.com/@mohsinabro.writes/your-prompts-are-fine-your-repo-is-the-problem-85e77a046fea?source=rss------programming-5) (2026-12-27)
+- [I Tried Audiocraft, and Generating AI Music Became a Python Experiment](https://medium.com/top-python-libraries/i-tried-audiocraft-and-generating-ai-music-became-a-python-experiment-0a3d7f7dbcd8?source=rss------programming-5) (2026-12-28)
+- [How 10 Bits per Key Let RocksDB and Cassandra Skip Disk Reads](https://medium.com/@jashambaliya1/how-10-bits-per-key-let-rocksdb-and-cassandra-skip-disk-reads-3c0b2aca6df5?source=rss------programming-5) (2026-12-28)
+- [How to Clean Up a Shared Drive Without Disrupting Your Team](https://medium.com/@manahilfatima33324/how-to-clean-up-a-shared-drive-without-disrupting-your-team-05f372f4584d?source=rss------programming-5) (2026-12-28)
+- [Boris Cherny’s 12 Claude Code Tips](https://medium.com/@proflead/boris-chernys-12-claude-code-tips-f6d1260030b9?source=rss------programming-5) (2026-12-28)
+- [Why Everything in JavaScript Tooling Just Rewrote Itself in Rust (December 2026)](https://sadiqueali.medium.com/why-everything-in-javascript-tooling-just-rewrote-itself-in-rust-december-2026-715565c76a09?source=rss------programming-5) (2026-12-28)
 
 </details>
 
@@ -245,6 +245,17 @@
 - [Exploring AI-Assisted Privacy Vulnerability Discovery](https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/) (2026-12-14)
 - [From Batch to Streaming: Reusing a Migration Methodology at Meta Scale](https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/) (2026-12-14)
 - [Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta](https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/) (2026-12-10)
+
+</details>
+
+<details>
+<summary>📦 Dropbox Tech Blog</summary>
+
+- [Shaping how AI tools save files: Building the MCP upload standard with Claude](https://dropbox.tech/machine-learning/enabling-direct-saves-from-claude-to-dropbox-with-mcp) (2026-12-23)
+- [How AI Protected helps creators share their work with an invisible watermark](https://dropbox.tech/machine-learning/how-ai-protected-helps-creators-share-work-invisible-watermark) (2026-12-17)
+- [How Nova helps Dropbox connect AI token spend to measurable engineering ROI](https://dropbox.tech/machine-learning/nova-helps-dropbox-connect-ai-token-spend-to-measurable-engineering-roi) (2026-12-09)
+- [How two engineer side projects became the agent taking action inside Dropbox](https://dropbox.tech/machine-learning/how-two-engineer-side-projects-became-the-agent-taking-action-inside-dropbox) (2026-11-05)
+- [How AI-assisted development helped us build the new Dropbox experience](https://dropbox.tech/machine-learning/how-aiassisted-development-helped-us-build-the-new-dropbox-experience) (2026-11-05)
 
 </details>
 
@@ -617,17 +628,6 @@ https://www.twilio.com/en-us/blog/products/launches/secure-twilio-webhook-config
 - [Distill Hiatus](https://distill.pub/2021/distill-hiatus) (2021-07-02)
 - [Adversarial Reprogramming of Neural Cellular Automata](https://distill.pub/selforg/2021/adversarial) (2021-05-06)
 - [Weight Banding](https://distill.pub/2020/circuits/weight-banding) (2021-04-08)
-
-</details>
-
-<details>
-<summary>🧠 DeepMind Blog</summary>
-
-- [Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/) (2026-12-27)
-- [Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/) (2026-12-22)
-- [Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1](https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/) (2026-12-16)
-- [Advancing frontier cyber defense with Gemini Titanium](https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/) (2026-12-16)
-- [Lyria 4: Evolving music generation into co-production](https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/) (2026-12-15)
 
 </details>
 <!-- BLOG-POST-LIST:END -->
