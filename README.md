@@ -9,33 +9,33 @@
 <details>
 <summary>💻 Hacker News</summary>
 
-- [Google says attacker copied Gemini 4 Hydrogen and Carbon code](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) (2026-12-29)
-- [Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.](https://github.com/constantterm/gln/tree/main) (2026-12-29)
-- [Langlands reciprocity for GLₙ over number fields and Grand Riemann Hypothesis](https://github.com/constantterm/gln) (2026-12-29)
-- [Sony updates PlayStation privacy policy with AI rules users can't opt out of](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html) (2026-12-29)
-- [Anthropic removes Claude feature that silently scanned your devices](https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner) (2026-12-29)
+- [Why is everyone making the same game?](https://hkattelu.com/blog/why-is-everyone-making-the-same-game/) (2026-12-29)
+- [String operations are evil, pick a better data structure instead](https://boppreh.com/strings) (2026-12-29)
+- [Simulation of Gravitation](https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/) (2026-12-29)
+- [Ask HN: Best short but information dense books?](https://news.ycombinator.com/item?id=51109767) (2026-12-29)
+- [ConfusedTCP: Linux remote kernel memory corruption on default configuration](https://www.openwall.com/lists/oss-security/2026/12/29/9) (2026-12-29)
 
 </details>
 
 <details>
 <summary>📱 The Verge</summary>
 
+- [Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work](https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording) (2026-12-29)
+- [The Beats Powerbeats Pro 2 are $80 off, marking a new low price](https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale) (2026-12-29)
+- [Wooting’s 100HE is its next full-size keyboard, coming in 2027](https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard) (2026-12-29)
 - [The Aeon Pro is an elite controller for the gamer who has everything else](https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review) (2026-12-29)
 - [A new app tries to redefine your relationship with phone calls](https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks) (2026-12-29)
-- [PlayStation has been training AI on your personal data for months](https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training) (2026-12-29)
-- [Claude’s office suite is a logical step toward workplace slopification](https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop) (2026-12-29)
-- [A guide to Congress’ big plans for Big Tech](https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers) (2026-12-29)
 
 </details>
 
 <details>
 <summary>🔬 Ars Technica</summary>
 
+- [Politics overrules personal experience: partisanship and antidepressants](https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/) (2026-12-29)
+- [Eggs survive 13-meter drop thanks to sponge soaked in hydrogel](https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/) (2026-12-29)
 - [A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.](https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/) (2026-12-29)
 - [Film Technica: Our top picks for the best films of 2026](https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/) (2026-12-29)
 - [Trump's attempts to prop up coal aren't working](https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/) (2026-12-28)
-- [Scientists turned fish cells into lasers](https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/) (2026-12-28)
-- [Why zombie-ant corpses linger longer](https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/) (2026-12-28)
 
 </details>
 
@@ -53,44 +53,44 @@
 <details>
 <summary>🐙 GitHub Blog</summary>
 
+- [Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong](https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/) (2026-12-29)
 - [Re-architecting GitHub’s DNS: Building a simpler, more resilient stack](https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/) (2026-12-28)
 - [What if your data analytics agent can learn in between requests?](https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/) (2026-12-22)
 - [Highlights from Git 2.98](https://blog.github.com/open-source/git/highlights-from-git-2-98/) (2026-12-21)
 - [These are the Copilot skills GitHub employees use every day](https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/) (2026-12-21)
-- [Adding custom CodeQL queries to Code Scanning](https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/) (2026-12-18)
 
 </details>
 
 <details>
 <summary>📚 Stack Overflow Blog</summary>
 
+- [The results of the 2026 Developer Survey are here!](https://stackoverflow.blog/2026/12/29/the-results-of-the-2026-developer-survey-are-here/) (2026-12-29)
 - [What about Bob? The coding agent with governance baked in](https://stackoverflow.blog/2026/12/29/what-about-bob-the-coding-agent-with-governance-baked-in/) (2026-12-29)
 - [Is that allowed? Authentication and authorization in Model Context Protocol](https://stackoverflow.blog/2026/12/28/is-that-allowed-authentication-and-authorization-in-model-context-protocol/) (2026-12-28)
 - [AI is becoming a second brain at the expense of your first one](https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one/) (2026-12-25)
 - [A Markdown file isn’t a guardrail](https://stackoverflow.blog/2026/12/25/a-markdown-file-isn-t-a-guardrail/) (2026-12-25)
-- [Agents on a leash: Agentic AI remains mostly single-agent and monitored at work](https://stackoverflow.blog/2026/12/24/agents-on-a-leash-agentic-ai-remains-mostly-monitored-at-work/) (2026-12-24)
 
 </details>
 
 <details>
 <summary>👨‍💻 Dev.to</summary>
 
-- [Shopify Outdoor Power Storefront Engineering: Separating Wattage vs. Watt-Hours, Charge/Discharge Temp Bounds & Duty-Cycle Runtime Estimators](https://dev.to/weswoodtc/shopify-outdoor-power-storefront-engineering-separating-wattage-vs-watt-hours-chargedischarge-12pj) (2026-12-29)
-- [How to write a clear salary range into your 2027 job postings](https://dev.to/infyva/how-to-write-a-clear-salary-range-into-your-2027-job-postings-1e2o) (2026-12-29)
-- [I built a flashcard app for phrases, not single words](https://dev.to/nkovalchuk/i-built-a-flashcard-app-for-phrases-not-single-words-16ch) (2026-12-29)
-- [三丰云免费云服务器实测：每5天手动续期，运行节奏与稳定性记录](https://dev.to/king010/san-feng-yun-mian-fei-yun-fu-wu-qi-shi-ce-mei-5tian-shou-dong-xu-qi-yun-xing-jie-zou-yu-wen-ding-xing-ji-lu-1mjc) (2026-12-29)
-- [Your holiday job is ending: what to do before your last seasonal shift](https://dev.to/infyva/your-holiday-job-is-ending-what-to-do-before-your-last-seasonal-shift-1c40) (2026-12-29)
+- [An AI checker called 300 words 100% AI and the full essay around them 100% human](https://dev.to/galascribe/an-ai-checker-called-300-words-100-ai-and-the-full-essay-around-them-100-human-4if) (2026-12-29)
+- [I Rebuilt My City as a Driving Game. 167 Drives Later, Only 10 Cars Have Parked.](https://dev.to/aryamangodara/i-rebuilt-my-city-as-a-driving-game-167-drives-later-only-10-cars-have-parked-1e2j) (2026-12-29)
+- [Stop Running Headless Chrome Just to Render CJK PDFs in Python (200ms PyMuPDF Pattern)](https://dev.to/crayonhua/stop-running-headless-chrome-just-to-render-cjk-pdfs-in-python-200ms-pymupdf-pattern-2ich) (2026-12-29)
+- [Checking SMS Opt-Out Records Before Game Order Receipts — A Backend Decision](https://dev.to/knutberg8412/checking-sms-opt-out-records-before-game-order-receipts-a-backend-decision-48pc) (2026-12-29)
+- [Alegerea bazei de comparație pentru variațiile de preț](https://dev.to/plingoweb/alegerea-bazei-de-comparatie-pentru-variatiile-de-pret-2o9o) (2026-12-29)
 
 </details>
 
 <details>
 <summary>✍️ Medium - Programming</summary>
 
-- [100 idempotency keys. 1,000 orders. The code looked fine.](https://medium.com/@mohakbajaj/100-idempotency-keys-1-000-orders-the-code-looked-fine-0c33e1d9307a?source=rss------programming-5) (2026-12-29)
-- [A real name showed up on my public leaderboard, so I made it vanish on write, on read, and inside…](https://medium.com/@ljh5494/a-real-name-showed-up-on-my-public-leaderboard-so-i-made-it-vanish-on-write-on-read-and-inside-df68b521b478?source=rss------programming-5) (2026-12-29)
-- [I’m Turning What I’ve Learned Into Practical Programming Education — Help Me Build More](https://medium.com/@am.shiii2003/im-turning-what-i-ve-learned-into-practical-programming-education-help-me-build-more-ef75f19ba3c5?source=rss------programming-5) (2026-12-29)
-- [Temperature and Top-p: What Really Happens When an LLM Picks a Word](https://medium.com/@devbygs/temperature-and-top-p-what-really-happens-when-an-llm-picks-a-word-56fc94f86f72?source=rss------programming-5) (2026-12-29)
-- [Google Killing Perspective Is the Push Your Moderation Needed](https://medium.com/@tomer.n.shivuk/google-killing-perspective-is-the-push-your-moderation-needed-f7f4efdaa126?source=rss------programming-5) (2026-12-29)
+- [Maximal Update Parametrization: Tuning a Small Model and Transferring the Hyperparameters](https://medium.com/@izzetcansorna/maximal-update-parametrization-tuning-a-small-model-and-transferring-the-hyperparameters-41b3c1e9694a?source=rss------programming-5) (2026-12-29)
+- [I Rebuilt My City as a Driving Game. 167 Drives Later, Only 10 Cars Have Parked.](https://medium.com/@aryamangodara/i-rebuilt-my-city-as-a-driving-game-167-drives-later-only-10-cars-have-parked-bc548e59972f?source=rss------programming-5) (2026-12-29)
+- [8 Python Tools for Automating Servers Over SSH](https://blog.stackademic.com/8-python-tools-for-automating-servers-over-ssh-c128f80311c7?source=rss------programming-5) (2026-12-29)
+- [What makes a software engineer? Beyond writing code.](https://babayevnurlan.medium.com/what-makes-a-software-engineer-beyond-writing-code-6818a38cfad0?source=rss------programming-5) (2026-12-29)
+- [How I Choose the Right Claude Model for Software Development](https://medium.com/@ravikumar.makwana/how-i-choose-the-right-claude-model-for-software-development-fbe458d14c0e?source=rss------programming-5) (2026-12-29)
 
 </details>
 
@@ -141,11 +141,11 @@
 <details>
 <summary>🤖 Android Developers Blog</summary>
 
+- [Securing Android's network connections for the quantum era](https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era) (2026-12-29)
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) (2026-12-17)
 - [How it works: time-based garbage collection triggering](https://developer.android.com/blog/posts/time-based-garbage-collection-triggering) (2026-12-17)
 - [Notes from Google Play 2026: Broader reach, smarter tools, lasting growth](https://developer.android.com/blog/posts/notes-from-google-play-2026) (2026-12-16)
 - [Catching Jetpack Compose performance gotchas with your AI coding agent](https://developer.android.com/blog/posts/jetpack-compose-performance-skill-ai-agent) (2026-12-15)
-- [Compose Previews, Crashlytics signals, profiling, and 40+ skills — what's new in Android CLI and skills](https://developer.android.com/blog/posts/android-cli-skills-compose-previews-crashlytics-profiling) (2026-12-15)
 
 </details>
 
@@ -557,11 +557,11 @@ https://www.twilio.com/en-us/blog/products/launches/secure-twilio-webhook-config
 <details>
 <summary>🔥 PyTorch Blog</summary>
 
+- [From Atomic Contention to 100x Speedups: Redesigning PyTorch’s index_select Backward on AMD GPUs](https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus/) (2026-12-29)
 - [Customizing PyTorch Linux Wheels for Managed Software Stacks](https://pytorch.org/blog/customizing-pytorch-linux-wheels-for-managed-software-stacks/) (2026-12-21)
 - [Capturing a Diffusion Trajectory in a CUDA Graph Inside a Running Speech Service](https://pytorch.org/blog/capturing-a-diffusion-trajectory-in-a-cuda-graph-inside-a-running-speech-service/) (2026-12-18)
 - [PyTorch and vLLM partner with Hugging Face on Xet-optimized container images](https://pytorch.org/blog/pytorch-and-vllm-partner-with-hugging-face-on-xet-optimized-container-images/) (2026-12-18)
 - [PyTorch 2.16 Release Blog](https://pytorch.org/blog/pytorch-2-16-release-blog/) (2026-12-17)
-- [PyTorch Foundation Ambassador Community Highlights December 2026](https://pytorch.org/blog/pytorch-foundation-ambassador-community-highlights-december-2026/) (2026-12-17)
 
 </details>
 
@@ -579,11 +579,11 @@ https://www.twilio.com/en-us/blog/products/launches/secure-twilio-webhook-config
 <details>
 <summary>📊 Towards Data Science</summary>
 
+- [A Grid Prompt Made Gemini Storyboard Shots 1.57x More Distinct](https://towardsdatascience.com/a-grid-prompt-made-gemini-storyboard-shots-157x-more-distinct/) (2026-12-29)
+- [Estimating the True Quality of Your AI Application With an Imperfect LLM Judge](https://towardsdatascience.com/estimating-the-true-quality-of-your-ai-application-with-an-imperfect-llm-judge/) (2026-12-29)
 - [Extraction Models vs. Cheap LLMs: What You Get for the Lower Price](https://towardsdatascience.com/extraction-models-vs-cheap-llms-what-you-get-for-the-lower-price/) (2026-12-28)
 - [One "Equals" Sign Flips Claude's ChatGPT-Filename Gap From -26 to +117](https://towardsdatascience.com/did-a-chatgpt-filename-hurt-the-pass-rate-it-depends-on-one-equals-sign/) (2026-12-28)
 - [Prompt Injection Detectors in Practice: Testing Three Models on a Support Inbox](https://towardsdatascience.com/prompt-injection-detectors-in-practice-testing-three-models-on-a-support-inbox/) (2026-12-27)
-- [Teaching Claude My Dashboard Style With One Reusable Skill](https://towardsdatascience.com/teaching-claude-my-dashboard-style-with-one-reusable-skill/) (2026-12-26)
-- [4 Design Choices Behind Our Claude Code Agent That Edits YouTube Shorts](https://towardsdatascience.com/4-design-choices-behind-our-claude-code-agent-that-edits-youtube-shorts/) (2026-12-25)
 
 </details>
 
