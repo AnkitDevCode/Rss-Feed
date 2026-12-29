@@ -9,44 +9,44 @@
 <details>
 <summary>💻 Hacker News</summary>
 
-- [Springer Nature websites offline for days after cyberattack](https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack) (2026-12-29)
-- [Inference Cooperative](https://inference.coop/) (2026-12-29)
-- [Progress in the slow removal of high memory](https://lwn.net/Articles/1111617/) (2026-12-28)
-- [New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike](https://www.petervijeh.com/projects/cuba-strike) (2026-12-28)
-- [The CIA's Covert Playbook in Cuba: An "Amtrunk" Precedent](https://nsarchive.gwu.edu/briefing-book/cuba/2026-11-17/cias-covert-playbook-cuba-amtrunk-precedent) (2026-12-28)
+- [Google says attacker copied Gemini 4 Hydrogen and Carbon code](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) (2026-12-29)
+- [Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.](https://github.com/constantterm/gln/tree/main) (2026-12-29)
+- [Langlands reciprocity for GLₙ over number fields and Grand Riemann Hypothesis](https://github.com/constantterm/gln) (2026-12-29)
+- [Sony updates PlayStation privacy policy with AI rules users can't opt out of](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html) (2026-12-29)
+- [Anthropic removes Claude feature that silently scanned your devices](https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner) (2026-12-29)
 
 </details>
 
 <details>
 <summary>📱 The Verge</summary>
 
-- [The Apple Watch Series 12 is back to its best price ahead of the new year](https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale) (2026-12-28)
-- [Springer Nature’s websites have been offline for days after a cyberattack](https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack) (2026-12-28)
-- [Trump refuses to sign tougher AI export control bill — but will let it become law](https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act) (2026-12-28)
-- [With the Echo Show 16, Amazon finally put a computer in my kitchen](https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display) (2026-12-28)
-- [I’m ready to hand my inbox over to AI](https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents) (2026-12-28)
+- [The Aeon Pro is an elite controller for the gamer who has everything else](https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review) (2026-12-29)
+- [A new app tries to redefine your relationship with phone calls](https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks) (2026-12-29)
+- [PlayStation has been training AI on your personal data for months](https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training) (2026-12-29)
+- [Claude’s office suite is a logical step toward workplace slopification](https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop) (2026-12-29)
+- [A guide to Congress’ big plans for Big Tech](https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers) (2026-12-29)
 
 </details>
 
 <details>
 <summary>🔬 Ars Technica</summary>
 
+- [A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.](https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/) (2026-12-29)
+- [Film Technica: Our top picks for the best films of 2026](https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/) (2026-12-29)
 - [Trump's attempts to prop up coal aren't working](https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/) (2026-12-28)
 - [Scientists turned fish cells into lasers](https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/) (2026-12-28)
 - [Why zombie-ant corpses linger longer](https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/) (2026-12-28)
-- [Big scientific publisher down for five days due to cybersecurity incident](https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/) (2026-12-28)
-- [Pigeons in mo-cap gear show how attention spreads predator alerts](https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/) (2026-12-28)
 
 </details>
 
 <details>
 <summary>🎓 MIT Technology Review</summary>
 
+- [How will we know when we’ve found life beyond Earth?](https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/) (2026-12-29)
+- [Four predictions for cybersecurity in 2027](https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/) (2026-12-29)
 - [This invisible light could make indoor air safer](https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/) (2026-12-28)
 - [What’s next in space for 2027](https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/) (2026-12-28)
 - [Tiny trackers are unlocking the lives of insects](https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/) (2026-12-25)
-- [AI is giving people an extreme case of future shock](https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/) (2026-12-24)
-- [The problem with crop-based jet fuel](https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/) (2026-12-23)
 
 </details>
 
@@ -64,33 +64,33 @@
 <details>
 <summary>📚 Stack Overflow Blog</summary>
 
+- [What about Bob? The coding agent with governance baked in](https://stackoverflow.blog/2026/12/29/what-about-bob-the-coding-agent-with-governance-baked-in/) (2026-12-29)
 - [Is that allowed? Authentication and authorization in Model Context Protocol](https://stackoverflow.blog/2026/12/28/is-that-allowed-authentication-and-authorization-in-model-context-protocol/) (2026-12-28)
 - [AI is becoming a second brain at the expense of your first one](https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one/) (2026-12-25)
 - [A Markdown file isn’t a guardrail](https://stackoverflow.blog/2026/12/25/a-markdown-file-isn-t-a-guardrail/) (2026-12-25)
 - [Agents on a leash: Agentic AI remains mostly single-agent and monitored at work](https://stackoverflow.blog/2026/12/24/agents-on-a-leash-agentic-ai-remains-mostly-monitored-at-work/) (2026-12-24)
-- [“It builds” is not “it's trustworthy”](https://stackoverflow.blog/2026/12/23/it-builds-is-not-it-s-trustworthy/) (2026-12-23)
 
 </details>
 
 <details>
 <summary>👨‍💻 Dev.to</summary>
 
-- [What goes into a smart-infrastructure solution document? Anatomy of 1,182 projects](https://dev.to/jie_zhang/what-goes-into-a-smart-infrastructure-solution-document-anatomy-of-1182-projects-4f1c) (2026-12-29)
-- [Rootman The Dev - 🎮 The entire distro hopping saga summed up in one game!](https://dev.to/marcosplusplus/rootman-the-dev-the-entire-distro-hopping-saga-summed-up-in-one-game-4o78) (2026-12-29)
-- [Calculating a Delivery Charge From Order Weight in JavaScript](https://dev.to/hiba_e/calculating-a-delivery-charge-from-order-weight-in-javascript-13dk) (2026-12-29)
-- [Ce que le flux de versions de Claude Code transporte vraiment, mesuré puis comparé à un rapport osFoundry](https://dev.to/bbt-fr/ce-que-le-flux-de-versions-de-claude-code-transporte-vraiment-mesure-puis-compare-a-un-rapport-17g) (2026-12-29)
-- [iToriBridge v2.1.5: Control Your iPhones from Windows in 33 Languages](https://dev.to/jensenkim1207/itoribridge-v215-control-your-iphones-from-windows-in-33-languages-5kj) (2026-12-29)
+- [Shopify Outdoor Power Storefront Engineering: Separating Wattage vs. Watt-Hours, Charge/Discharge Temp Bounds & Duty-Cycle Runtime Estimators](https://dev.to/weswoodtc/shopify-outdoor-power-storefront-engineering-separating-wattage-vs-watt-hours-chargedischarge-12pj) (2026-12-29)
+- [How to write a clear salary range into your 2027 job postings](https://dev.to/infyva/how-to-write-a-clear-salary-range-into-your-2027-job-postings-1e2o) (2026-12-29)
+- [I built a flashcard app for phrases, not single words](https://dev.to/nkovalchuk/i-built-a-flashcard-app-for-phrases-not-single-words-16ch) (2026-12-29)
+- [三丰云免费云服务器实测：每5天手动续期，运行节奏与稳定性记录](https://dev.to/king010/san-feng-yun-mian-fei-yun-fu-wu-qi-shi-ce-mei-5tian-shou-dong-xu-qi-yun-xing-jie-zou-yu-wen-ding-xing-ji-lu-1mjc) (2026-12-29)
+- [Your holiday job is ending: what to do before your last seasonal shift](https://dev.to/infyva/your-holiday-job-is-ending-what-to-do-before-your-last-seasonal-shift-1c40) (2026-12-29)
 
 </details>
 
 <details>
 <summary>✍️ Medium - Programming</summary>
 
-- [LeetCode Alternatives for Hiring: 8 Practical Coding Interview Questions to Use Instead](https://medium.com/@abhinavbajpai/leetcode-alternatives-for-hiring-8-practical-coding-interview-questions-to-use-instead-61da9bf290cc?source=rss------programming-5) (2026-12-29)
-- [7 Python Libraries for Map Routes, GPS Tracks, Subtitles, Quick Databases, Image Blobs and Drawing…](https://blog.stackademic.com/7-python-libraries-for-map-routes-gps-tracks-subtitles-quick-databases-image-blobs-and-drawing-e8cd7f83cb4b?source=rss------programming-5) (2026-12-29)
-- [A Test Is a Question Put to Reality](https://medium.com/@aludanyi/a-test-is-a-question-put-to-reality-ebbcd09a59eb?source=rss------programming-5) (2026-12-29)
-- [How to Stop Claude Code From Compacting: I Tested 5 Settings. It Lost No Rules and Cost Less.](https://medium.com/@syanzen/claude-code-stop-compacting-88b6b6b38fe2?source=rss------programming-5) (2026-12-29)
-- [Hexwords bilingüe EN/ES: el diccionario inglés/castellano de “palabras que son colores”](https://medium.com/santiagobustelo/hexwords-biling%C3%BCe-en-es-el-diccionario-ingl%C3%A9s-castellano-de-palabras-que-son-colores-bfa5b8a7481b?source=rss------programming-5) (2026-12-28)
+- [100 idempotency keys. 1,000 orders. The code looked fine.](https://medium.com/@mohakbajaj/100-idempotency-keys-1-000-orders-the-code-looked-fine-0c33e1d9307a?source=rss------programming-5) (2026-12-29)
+- [A real name showed up on my public leaderboard, so I made it vanish on write, on read, and inside…](https://medium.com/@ljh5494/a-real-name-showed-up-on-my-public-leaderboard-so-i-made-it-vanish-on-write-on-read-and-inside-df68b521b478?source=rss------programming-5) (2026-12-29)
+- [I’m Turning What I’ve Learned Into Practical Programming Education — Help Me Build More](https://medium.com/@am.shiii2003/im-turning-what-i-ve-learned-into-practical-programming-education-help-me-build-more-ef75f19ba3c5?source=rss------programming-5) (2026-12-29)
+- [Temperature and Top-p: What Really Happens When an LLM Picks a Word](https://medium.com/@devbygs/temperature-and-top-p-what-really-happens-when-an-llm-picks-a-word-56fc94f86f72?source=rss------programming-5) (2026-12-29)
+- [Google Killing Perspective Is the Push Your Moderation Needed](https://medium.com/@tomer.n.shivuk/google-killing-perspective-is-the-push-your-moderation-needed-f7f4efdaa126?source=rss------programming-5) (2026-12-29)
 
 </details>
 
@@ -590,33 +590,33 @@ https://www.twilio.com/en-us/blog/products/launches/secure-twilio-webhook-config
 <details>
 <summary>📈 Analytics Vidhya</summary>
 
+- [What Is PixelRAG and How Does It Work?](https://www.analyticsvidhya.com/blog/2026/12/understanding-pixelrag-retrieval-augmented-generation/) (2026-12-29)
 - [10 Most Downloaded Hugging Face Datasets Created in 2026](https://www.analyticsvidhya.com/blog/2026/12/most-downloaded-hugging-face-datasets-2/) (2026-12-28)
 - [Claude Opus 5.6 and Sonnet 5.6: Same Price, Much Better Eyes](https://www.analyticsvidhya.com/blog/2026/12/claude-opus-sonnet-5-6-review/) (2026-12-25)
 - [Promptfoo in Action: Catching Prompt Injection Before It Reaches Production](https://www.analyticsvidhya.com/blog/2026/12/promptfoo-ai-expense-approver-hack/) (2026-12-24)
 - [How I’m Actually Using Claude Duet (With $500 in Weekly Credits)](https://www.analyticsvidhya.com/blog/2026/12/claude-duet-review/) (2026-12-22)
-- [Top 10 GitHub Repositories of 2026 by Stars Gained](https://www.analyticsvidhya.com/blog/2026/12/top-github-repositories-2026/) (2026-12-21)
 
 </details>
 
 <details>
 <summary>💎 KDnuggets</summary>
 
+- [The 10 GitHub Repositories That Defined 2026 (and Are Still Worth Starring)](https://www.kdnuggets.com/the-10-github-repositories-that-defined-2026-and-are-still-worth-starring) (2026-12-29)
 - [5 Open-Source Tools to Debug and Monitor AI Agents](https://www.kdnuggets.com/5-open-source-tools-to-debug-and-monitor-ai-agents) (2026-12-28)
 - [12 New Python Libraries You Need to Try in 2027](https://www.kdnuggets.com/12-new-python-libraries-you-need-to-try-in-2027) (2026-12-26)
 - [5 Fun Projects to Build Over the Holiday Break (Claude Code + Local Models)](https://www.kdnuggets.com/5-fun-projects-to-build-over-the-holiday-break-claude-code-local-models) (2026-12-24)
 - [The Team Behind n8n Just Released an Open-Source AI Agent With Its Own Computer](https://www.kdnuggets.com/the-team-behind-n8n-just-released-an-open-source-ai-agent-with-its-own-computer) (2026-12-23)
-- [Top 6 Python Libraries for Structured LLM Outputs](https://www.kdnuggets.com/top-6-python-libraries-for-structured-llm-outputs) (2026-12-23)
 
 </details>
 
 <details>
 <summary>🎯 Machine Learning Mastery</summary>
 
+- [Teaching AI Agents to Say ‘I Don’t Know’: Abstention and Escalation in Python](https://machinelearningmastery.com/teaching-ai-agents-to-say-i-dont-know-abstention-and-escalation-in-python/) (2026-12-29)
 - [Build a Local AI Agent Over the Holidays: A Weekend Project with Small Language Models](https://machinelearningmastery.com/build-a-local-ai-agent-over-the-holidays-a-weekend-project-with-small-language-models/) (2026-12-28)
 - [The Roadmap to Mastering AI Agents: Our 26 Most-Read Articles of 2026](https://machinelearningmastery.com/the-roadmap-to-mastering-ai-agents-our-26-most-read-articles-of-2026/) (2026-12-24)
 - [vLLM Quick Start](https://machinelearningmastery.com/vllm-quick-start/) (2026-12-23)
 - [Choosing the Right Multi-Agent Design Pattern: A Decision-Tree Approach](https://machinelearningmastery.com/choosing-the-right-multi-agent-design-pattern-a-decision-tree-approach/) (2026-12-23)
-- [Compared to What? Why SHAP Can Mislead You on Imbalanced Data](https://machinelearningmastery.com/compared-to-what-why-shap-can-mislead-you-on-imbalanced-data/) (2026-12-23)
 
 </details>
 
