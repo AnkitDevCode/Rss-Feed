@@ -9,33 +9,33 @@
 <details>
 <summary>💻 Hacker News</summary>
 
-- [Ask HN: What's your optimistic take on Software Engineering going forward?](https://news.ycombinator.com/item?id=51088098) (2026-12-28)
-- [OpenSSH 10.7 Released](https://www.openssh.org/releasenotes.html) (2026-12-28)
-- [Cacti flaw (CVSS 9.8): unauthenticated visitor creates an admin account](https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g) (2026-12-28)
-- [A SpaceX Odyssey: Hacking the Starlink User Terminal](https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/) (2026-12-28)
-- [FastAPI now supports MCP (powered by FastMCP)](https://fastapi.tiangolo.com/tutorial/mcp/) (2026-12-28)
+- [Springer Nature websites offline for days after cyberattack](https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack) (2026-12-29)
+- [Inference Cooperative](https://inference.coop/) (2026-12-29)
+- [Progress in the slow removal of high memory](https://lwn.net/Articles/1111617/) (2026-12-28)
+- [New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike](https://www.petervijeh.com/projects/cuba-strike) (2026-12-28)
+- [The CIA's Covert Playbook in Cuba: An "Amtrunk" Precedent](https://nsarchive.gwu.edu/briefing-book/cuba/2026-11-17/cias-covert-playbook-cuba-amtrunk-precedent) (2026-12-28)
 
 </details>
 
 <details>
 <summary>📱 The Verge</summary>
 
+- [The Apple Watch Series 12 is back to its best price ahead of the new year](https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale) (2026-12-28)
+- [Springer Nature’s websites have been offline for days after a cyberattack](https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack) (2026-12-28)
 - [Trump refuses to sign tougher AI export control bill — but will let it become law](https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act) (2026-12-28)
 - [With the Echo Show 16, Amazon finally put a computer in my kitchen](https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display) (2026-12-28)
 - [I’m ready to hand my inbox over to AI](https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents) (2026-12-28)
-- [The year AI broke our faith in the written world](https://www.theverge.com/tech/1062023/pangram-ai-writing-2026) (2026-12-28)
-- [The Pixel Tag is almost the best Android tracker around](https://www.theverge.com/tech/1059189/google-pixel-tag-review) (2026-12-28)
 
 </details>
 
 <details>
 <summary>🔬 Ars Technica</summary>
 
+- [Trump's attempts to prop up coal aren't working](https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/) (2026-12-28)
+- [Scientists turned fish cells into lasers](https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/) (2026-12-28)
+- [Why zombie-ant corpses linger longer](https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/) (2026-12-28)
 - [Big scientific publisher down for five days due to cybersecurity incident](https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/) (2026-12-28)
 - [Pigeons in mo-cap gear show how attention spreads predator alerts](https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/) (2026-12-28)
-- [2026 was the year that AI changed security forever](https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/) (2026-12-28)
-- [TV Technica: Our picks for best 2026 shows](https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/) (2026-12-28)
-- [My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to](https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/) (2026-12-25)
 
 </details>
 
@@ -53,11 +53,11 @@
 <details>
 <summary>🐙 GitHub Blog</summary>
 
+- [Re-architecting GitHub’s DNS: Building a simpler, more resilient stack](https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/) (2026-12-28)
 - [What if your data analytics agent can learn in between requests?](https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/) (2026-12-22)
 - [Highlights from Git 2.98](https://blog.github.com/open-source/git/highlights-from-git-2-98/) (2026-12-21)
 - [These are the Copilot skills GitHub employees use every day](https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/) (2026-12-21)
 - [Adding custom CodeQL queries to Code Scanning](https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/) (2026-12-18)
-- [How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day](https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/) (2026-12-17)
 
 </details>
 
@@ -75,22 +75,22 @@
 <details>
 <summary>👨‍💻 Dev.to</summary>
 
-- [A Modest Proposal for a Small Protocol](https://dev.to/lorendavie/a-modest-proposal-for-a-small-protocol-4hop) (2026-12-28)
-- [One install path had the security defaults. The other had none.](https://dev.to/sunwukhan/one-install-path-had-the-security-defaults-the-other-had-none-5503) (2026-12-28)
-- [Key-based redaction leaked 6 of 11 secrets; value regexes leaked 3; the pass that leaked none ate the checksum](https://dev.to/saranshbuilds/key-based-redaction-leaked-6-of-11-secrets-value-regexes-leaked-3-the-pass-that-leaked-none-ate-363f) (2026-12-28)
-- [Two late style tags were causing our layout shift](https://dev.to/niralsura/two-late-style-tags-were-causing-our-layout-shift-n8m) (2026-12-28)
-- [Automating Pago Móvil verification: checkout sessions, matching rules and signed webhooks](https://dev.to/chuventures/automating-pago-movil-verification-checkout-sessions-matching-rules-and-signed-webhooks-569n) (2026-12-28)
+- [What goes into a smart-infrastructure solution document? Anatomy of 1,182 projects](https://dev.to/jie_zhang/what-goes-into-a-smart-infrastructure-solution-document-anatomy-of-1182-projects-4f1c) (2026-12-29)
+- [Rootman The Dev - 🎮 The entire distro hopping saga summed up in one game!](https://dev.to/marcosplusplus/rootman-the-dev-the-entire-distro-hopping-saga-summed-up-in-one-game-4o78) (2026-12-29)
+- [Calculating a Delivery Charge From Order Weight in JavaScript](https://dev.to/hiba_e/calculating-a-delivery-charge-from-order-weight-in-javascript-13dk) (2026-12-29)
+- [Ce que le flux de versions de Claude Code transporte vraiment, mesuré puis comparé à un rapport osFoundry](https://dev.to/bbt-fr/ce-que-le-flux-de-versions-de-claude-code-transporte-vraiment-mesure-puis-compare-a-un-rapport-17g) (2026-12-29)
+- [iToriBridge v2.1.5: Control Your iPhones from Windows in 33 Languages](https://dev.to/jensenkim1207/itoribridge-v215-control-your-iphones-from-windows-in-33-languages-5kj) (2026-12-29)
 
 </details>
 
 <details>
 <summary>✍️ Medium - Programming</summary>
 
-- [Self-improving software: what it is and how it works](https://medium.com/@tsenart/self-improving-software-what-it-is-and-how-it-works-93e135e1672a?source=rss------programming-5) (2026-12-28)
-- [Critical Flaws in Seven Top Programming Languages](https://medium.com/majordigest/critical-flaws-in-seven-top-programming-languages-cf4eaff36656?source=rss------programming-5) (2026-12-28)
-- [Why Strong Engineers Freeze on Coding Interviews They Already Know How to Solve](https://medium.com/interview-clozo/why-strong-engineers-freeze-on-coding-interviews-they-already-know-how-to-solve-83b2b7aa7474?source=rss------programming-5) (2026-12-28)
-- [Why tiny browser games are a good first product](https://medium.com/@tjtktmtjmt/why-tiny-browser-games-are-a-good-first-product-7779b903577e?source=rss------programming-5) (2026-12-28)
-- [How to Compare AI Coding Agents Fairly: Give Them the Same App](https://medium.com/@prakhar.eduonix/how-to-compare-ai-coding-agents-fairly-give-them-the-same-app-b66d2de1790c?source=rss------programming-5) (2026-12-28)
+- [LeetCode Alternatives for Hiring: 8 Practical Coding Interview Questions to Use Instead](https://medium.com/@abhinavbajpai/leetcode-alternatives-for-hiring-8-practical-coding-interview-questions-to-use-instead-61da9bf290cc?source=rss------programming-5) (2026-12-29)
+- [7 Python Libraries for Map Routes, GPS Tracks, Subtitles, Quick Databases, Image Blobs and Drawing…](https://blog.stackademic.com/7-python-libraries-for-map-routes-gps-tracks-subtitles-quick-databases-image-blobs-and-drawing-e8cd7f83cb4b?source=rss------programming-5) (2026-12-29)
+- [A Test Is a Question Put to Reality](https://medium.com/@aludanyi/a-test-is-a-question-put-to-reality-ebbcd09a59eb?source=rss------programming-5) (2026-12-29)
+- [How to Stop Claude Code From Compacting: I Tested 5 Settings. It Lost No Rules and Cost Less.](https://medium.com/@syanzen/claude-code-stop-compacting-88b6b6b38fe2?source=rss------programming-5) (2026-12-29)
+- [Hexwords bilingüe EN/ES: el diccionario inglés/castellano de “palabras que son colores”](https://medium.com/santiagobustelo/hexwords-biling%C3%BCe-en-es-el-diccionario-ingl%C3%A9s-castellano-de-palabras-que-son-colores-bfa5b8a7481b?source=rss------programming-5) (2026-12-28)
 
 </details>
 
@@ -218,11 +218,11 @@
 <details>
 <summary>🎬 Netflix Tech Blog</summary>
 
+- [From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog](https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4) (2026-12-28)
 - [Building a Real-Time Ads Entity Graph](https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4) (2026-12-21)
 - [Generative Recommendation at Netflix with Semantic IDs](https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4) (2026-12-19)
 - [Isolating, observing and controlling AI agents](https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4) (2026-12-15)
 - [How Netflix Sees Inside GenAI Requests](https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4) (2026-12-15)
-- [Inference in Netflix’s Model Serving: From Classical ML to LLMs](https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4) (2026-12-11)
 
 </details>
 
@@ -240,11 +240,11 @@
 <details>
 <summary>👥 Facebook Engineering</summary>
 
+- [Astryx: Building a Design System With the Community](https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/) (2026-12-28)
 - [Accelerating Meta’s Migration to Post-Quantum Cryptography](https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/) (2026-12-21)
 - [A Framework for Anonymizing Unstructured Data](https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/) (2026-12-17)
 - [Exploring AI-Assisted Privacy Vulnerability Discovery](https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/) (2026-12-14)
 - [From Batch to Streaming: Reusing a Migration Methodology at Meta Scale](https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/) (2026-12-14)
-- [Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta](https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/) (2026-12-10)
 
 </details>
 
@@ -628,6 +628,17 @@ https://www.twilio.com/en-us/blog/products/launches/secure-twilio-webhook-config
 - [Distill Hiatus](https://distill.pub/2021/distill-hiatus) (2021-07-02)
 - [Adversarial Reprogramming of Neural Cellular Automata](https://distill.pub/selforg/2021/adversarial) (2021-05-06)
 - [Weight Banding](https://distill.pub/2020/circuits/weight-banding) (2021-04-08)
+
+</details>
+
+<details>
+<summary>🧠 DeepMind Blog</summary>
+
+- [Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/) (2026-12-27)
+- [Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/) (2026-12-22)
+- [Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1](https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/) (2026-12-16)
+- [Advancing frontier cyber defense with Gemini Titanium](https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/) (2026-12-16)
+- [Lyria 4: Evolving music generation into co-production](https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/) (2026-12-15)
 
 </details>
 <!-- BLOG-POST-LIST:END -->
