@@ -9,33 +9,33 @@
 <details>
 <summary>💻 Hacker News</summary>
 
-- [The end of coding, and the beginning of doing](https://pointlessramblings.com/posts/on-the-end-of-coding-and-the-beginning-of-doing/) (2026-12-30)
-- [1986: Email – The Perfect Tech for the Jet Set – Micro Live – BBC Archives](https://www.youtube.com/watch?v=JqJ159pngY8) (2026-12-30)
-- [Show HN: Websites that closed for the holidays for security reasons](https://www.adriankrebs.ch/blog/holiday-shutdowns/) (2026-12-30)
-- [A fast, formally verified, and trustworthy Wasm compiler](https://arxiv.org/abs/2612.42643) (2026-12-30)
-- [Beating Neural Nets with Code](https://trinkle23897.github.io/beating-neural-nets/) (2026-12-30)
+- [How to Install Anubis on SteamOS](https://xeiaso.net/blog/2026/anubis-steam-deck/) (2026-12-30)
+- [NIST – Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions) (2026-12-30)
+- [Running Windows NT on a PlayStation 2](https://rgsilva.com/blog/ps2-nt/) (2026-12-30)
+- [SlopBench: Model judges prefer revised essays 69-100%, human raters only 8%](https://arxiv.org/abs/2612.40127) (2026-12-30)
+- [USG Follow-Up Joint Statement on Post Quantum Cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/) (2026-12-30)
 
 </details>
 
 <details>
 <summary>📱 The Verge</summary>
 
-- [Nvidia funded an explosion of AI companies — now it might leave them hanging](https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing) (2026-12-30)
-- [The year AI hacked it all](https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic) (2026-12-30)
-- [Google pulls yet another Pixel AI feature that it hyped at launch](https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature) (2026-12-30)
-- [Trump’s strikes on Cuba put key energy shipping routes at risk](https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs) (2026-12-29)
-- [Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work](https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording) (2026-12-29)
+- [The EPA won’t pull the plug on its online archive just yet](https://www.theverge.com/policy/1063798/epa-web-archive-delay) (2026-12-30)
+- [Trump signs ban on prediction market gambling involving war and death](https://www.theverge.com/news/1063637/death-bets-prediction-market-law) (2026-12-30)
+- [Snapchat will add a 90-minute time limit for teens as part of child safety settlement](https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement) (2026-12-30)
+- [Google’s Gemini AI code breach is being investigated by the FBI](https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi) (2026-12-30)
+- [SwitchBot’s new AI Art Frame made me rethink color E Ink](https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on) (2026-12-30)
 
 </details>
 
 <details>
 <summary>🔬 Ars Technica</summary>
 
+- [Do drummers face higher death risk? An analysis of the Spinal Tap curse](https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/) (2026-12-30)
+- [The Trump Administration doesn't have a science policy; it has four](https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/) (2026-12-30)
 - [Customers paid the price for smart gadget companies’ growing pains in 2026](https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/) (2026-12-30)
 - [Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.](https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/) (2026-12-30)
 - [Politics overrules personal experience: partisanship and antidepressants](https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/) (2026-12-29)
-- [Eggs survive 13-meter drop thanks to sponge soaked in hydrogel](https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/) (2026-12-29)
-- [A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.](https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/) (2026-12-29)
 
 </details>
 
@@ -53,44 +53,44 @@
 <details>
 <summary>🐙 GitHub Blog</summary>
 
+- [Coding agents, automation, and Git under the hood: Top blog posts of 2026](https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/) (2026-12-30)
 - [Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong](https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/) (2026-12-29)
 - [Re-architecting GitHub’s DNS: Building a simpler, more resilient stack](https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/) (2026-12-28)
 - [What if your data analytics agent can learn in between requests?](https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/) (2026-12-22)
 - [Highlights from Git 2.98](https://blog.github.com/open-source/git/highlights-from-git-2-98/) (2026-12-21)
-- [These are the Copilot skills GitHub employees use every day](https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/) (2026-12-21)
 
 </details>
 
 <details>
 <summary>📚 Stack Overflow Blog</summary>
 
+- [Building shared coding guidelines for AI (and people too)](https://stackoverflow.blog/2026/12/30/coding-guidelines-for-ai-agents-and-people-too/) (2026-12-30)
 - [The results of the 2026 Developer Survey are here!](https://stackoverflow.blog/2026/12/29/the-results-of-the-2026-developer-survey-are-here/) (2026-12-29)
 - [What about Bob? The coding agent with governance baked in](https://stackoverflow.blog/2026/12/29/what-about-bob-the-coding-agent-with-governance-baked-in/) (2026-12-29)
 - [Is that allowed? Authentication and authorization in Model Context Protocol](https://stackoverflow.blog/2026/12/28/is-that-allowed-authentication-and-authorization-in-model-context-protocol/) (2026-12-28)
 - [AI is becoming a second brain at the expense of your first one](https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one/) (2026-12-25)
-- [A Markdown file isn’t a guardrail](https://stackoverflow.blog/2026/12/25/a-markdown-file-isn-t-a-guardrail/) (2026-12-25)
 
 </details>
 
 <details>
 <summary>👨‍💻 Dev.to</summary>
 
-- [I built a PDF parser that detects chapters inside scanned books — and a TTS API at $0.009/min](https://dev.to/umangmonkreader/i-built-a-pdf-parser-that-detects-chapters-inside-scanned-books-and-a-tts-api-at-0009min-39lo) (2026-12-30)
-- [Limite semanal do Claude Code: como gastar menos tokens com o Downshift](https://dev.to/tiagovilasboas/limite-semanal-do-claude-code-como-gastar-menos-tokens-com-o-downshift-2e5e) (2026-12-30)
-- [We asked two agents to pick 16 decisions that would last. They got 9 and 8 right.](https://dev.to/stark97/we-asked-two-agents-to-pick-16-decisions-that-would-last-they-got-9-and-8-right-49hd) (2026-12-30)
-- [Your AI Coding Agent Can Leak Your Supabase Keys — Lock Down RLS Before You Vibe-Code](https://dev.to/unicornbharat/your-ai-coding-agent-can-leak-your-supabase-keys-lock-down-rls-before-you-vibe-code-5dak) (2026-12-30)
-- [Why split(',') Breaks Your CSV: The 4 Rules of RFC 4180 and a 30-Line Parser in JavaScript](https://dev.to/unlimitedpocket/why-split-breaks-your-csv-the-4-rules-of-rfc-4180-and-a-30-line-parser-in-javascript-494o) (2026-12-30)
+- [Two Silent UX Bugs We Caught on Our 2026 Travel Recap Tool (and Tightening Free vs. $9.99 Exports)](https://dev.to/blusguo/two-silent-ux-bugs-we-caught-on-our-2026-travel-recap-tool-and-tightening-free-vs-999-exports-2ani) (2026-12-30)
+- [Offshore wind & hydrogen EPC/O&M unit economics in JS: curtailment SLA-LD, DSCR and churn d-star](https://dev.to/dampoostudio/offshore-wind-hydrogen-epcom-unit-economics-in-js-curtailment-sla-ld-dscr-and-churn-d-star-2bgb) (2026-12-30)
+- [5 Invisible SEO Bugs From Our Own Site Audit, and How to Catch Them](https://dev.to/wevosoft-ge/5-invisible-seo-bugs-from-our-own-site-audit-and-how-to-catch-them-5dhf) (2026-12-30)
+- [What the VMware SVGA advisory says and leaves unspecified](https://dev.to/fredericktolliver/what-the-vmware-svga-advisory-says-and-leaves-unspecified-3p17) (2026-12-30)
+- [Grant Handoff Schema: Top-Level additionalProperties: false Isn't Enough](https://dev.to/devgo_5325/grant-handoff-schema-top-level-additionalproperties-false-isnt-enough-50k6) (2026-12-30)
 
 </details>
 
 <details>
 <summary>✍️ Medium - Programming</summary>
 
-- [High-Level Design (HLD) Explained with a Shopping Platform](https://medium.com/@devdarji/high-level-design-hld-explained-with-a-shopping-platform-79faf70dce3b?source=rss------programming-5) (2026-12-30)
-- [Java 27: Nine Changes and What Each One Means](https://medium.com/@binurajek/java-27-nine-changes-and-what-each-one-means-01ca0c4ecb6b?source=rss------programming-5) (2026-12-30)
-- [Thirty-Two Requests Took the Wrong Number of Steps](https://aiadvances.org/thirty-two-requests-took-the-wrong-number-of-steps-9418bd4d9ce9?source=rss------programming-5) (2026-12-30)
-- [Learning to Code Is Easy Now. Becoming a Great Developer Is Not.](https://medium.com/skillstuff/learning-to-code-is-easy-now-becoming-a-great-developer-is-not-4ffba2e4be00?source=rss------programming-5) (2026-12-30)
-- [One Database, Millions of Requests — How PostgreSQL Survives the Pressure](https://medium.com/@subhamsaha2711/one-database-millions-of-requests-how-postgresql-survives-the-pressure-01f3e6c37207?source=rss------programming-5) (2026-12-30)
+- [The Web Developer’s Roadmap to Systems Engineering (2027)](https://rothybuilds.medium.com/the-web-developers-roadmap-to-systems-engineering-2027-aeaab2e4f5dc?source=rss------programming-5) (2026-12-30)
+- [How to Run Local AI for $0 a Month: The Full Cost Breakdown](https://medium.com/@rothyyorn999/how-to-run-local-ai-for-0-a-month-the-full-cost-breakdown-764d6ab95228?source=rss------programming-5) (2026-12-30)
+- [One Silent Client Stalled My Server: Timeouts, Threads and Limits](https://rothybuilds.medium.com/one-silent-client-stalled-my-server-timeouts-threads-and-limits-ec4c9669e4b5?source=rss------programming-5) (2026-12-30)
+- [Is Blood Native Really 13x Faster Than React Native?](https://medium.com/@highsongs2020/is-blood-native-really-13x-faster-than-react-native-4ffa5af71382?source=rss------programming-5) (2026-12-30)
+- [My AI Coding Agents Kept Quitting Early. So I Gave Them a Clock](https://medium.com/@iamsupcat/my-ai-coding-agents-kept-quitting-early-so-i-gave-them-a-clock-2bb06a7be68a?source=rss------programming-5) (2026-12-30)
 
 </details>
 
@@ -185,11 +185,11 @@
 <details>
 <summary>🐳 Docker Blog</summary>
 
+- [6 Best Tools to Pair with Claude Code](https://www.docker.com/blog/best-tools-claude-code/) (2026-12-30)
 - [My 2026 in Agents](https://www.docker.com/blog/my-2026-in-agents/) (2026-12-22)
 - [How to Sandbox Claude Code: Run It Unattended, Safely](https://www.docker.com/blog/how-to-sandbox-claude-code/) (2026-12-21)
 - [Docker Sandboxes, Local vs. Cloud: Where Each Agent Task Should Run](https://www.docker.com/blog/docker-sandboxes-local-vs-cloud/) (2026-12-21)
 - [What we shipped on Docker Hub in 2026](https://www.docker.com/blog/what-we-shipped-on-docker-hub-in-2026/) (2026-12-18)
-- [How to Use Docker Sandboxes with Cline](https://www.docker.com/blog/docker-sandboxes-cline/) (2026-12-17)
 
 </details>
 
@@ -557,11 +557,11 @@ https://www.twilio.com/en-us/blog/products/launches/secure-twilio-webhook-config
 <details>
 <summary>🔥 PyTorch Blog</summary>
 
+- [Faster Muse Spark Open decoding on AMD MI350X with TLX kernels](https://pytorch.org/blog/faster-muse-spark-open-decoding-on-amd-mi350x-with-tlx-kernels/) (2026-12-30)
 - [From Atomic Contention to 100x Speedups: Redesigning PyTorch’s index_select Backward on AMD GPUs](https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus/) (2026-12-29)
 - [Customizing PyTorch Linux Wheels for Managed Software Stacks](https://pytorch.org/blog/customizing-pytorch-linux-wheels-for-managed-software-stacks/) (2026-12-21)
 - [Capturing a Diffusion Trajectory in a CUDA Graph Inside a Running Speech Service](https://pytorch.org/blog/capturing-a-diffusion-trajectory-in-a-cuda-graph-inside-a-running-speech-service/) (2026-12-18)
 - [PyTorch and vLLM partner with Hugging Face on Xet-optimized container images](https://pytorch.org/blog/pytorch-and-vllm-partner-with-hugging-face-on-xet-optimized-container-images/) (2026-12-18)
-- [PyTorch 2.16 Release Blog](https://pytorch.org/blog/pytorch-2-16-release-blog/) (2026-12-17)
 
 </details>
 
@@ -579,11 +579,11 @@ https://www.twilio.com/en-us/blog/products/launches/secure-twilio-webhook-config
 <details>
 <summary>📊 Towards Data Science</summary>
 
+- [LLM-Written Prolog Knowledge Bases Beat RAG, 0.968 F1 to 0.861](https://towardsdatascience.com/llm-written-prolog-knowledge-bases-beat-rag-0968-f1-to-0861/) (2026-12-30)
 - [Affine Transformations and Homography, Explained](https://towardsdatascience.com/affine-transformations-and-homography-explained/) (2026-12-30)
 - [A Grid Prompt Made Gemini Storyboard Shots 1.57x More Distinct](https://towardsdatascience.com/a-grid-prompt-made-gemini-storyboard-shots-157x-more-distinct/) (2026-12-29)
 - [Estimating the True Quality of Your AI Application With an Imperfect LLM Judge](https://towardsdatascience.com/estimating-the-true-quality-of-your-ai-application-with-an-imperfect-llm-judge/) (2026-12-29)
 - [Extraction Models vs. Cheap LLMs: What You Get for the Lower Price](https://towardsdatascience.com/extraction-models-vs-cheap-llms-what-you-get-for-the-lower-price/) (2026-12-28)
-- [One "Equals" Sign Flips Claude's ChatGPT-Filename Gap From -26 to +117](https://towardsdatascience.com/did-a-chatgpt-filename-hurt-the-pass-rate-it-depends-on-one-equals-sign/) (2026-12-28)
 
 </details>
 
@@ -595,6 +595,17 @@ https://www.twilio.com/en-us/blog/products/launches/secure-twilio-webhook-config
 - [10 Most Downloaded Hugging Face Datasets Created in 2026](https://www.analyticsvidhya.com/blog/2026/12/most-downloaded-hugging-face-datasets-2/) (2026-12-28)
 - [Claude Opus 5.6 and Sonnet 5.6: Same Price, Much Better Eyes](https://www.analyticsvidhya.com/blog/2026/12/claude-opus-sonnet-5-6-review/) (2026-12-25)
 - [Promptfoo in Action: Catching Prompt Injection Before It Reaches Production](https://www.analyticsvidhya.com/blog/2026/12/promptfoo-ai-expense-approver-hack/) (2026-12-24)
+
+</details>
+
+<details>
+<summary>💎 KDnuggets</summary>
+
+- [The 2027 Tech Stack for Vibe Coding](https://www.kdnuggets.com/the-2027-tech-stack-for-vibe-coding) (2026-12-30)
+- [The Prompt Engineering Toolkit Every Data Scientist Needs in 2026](https://www.kdnuggets.com/the-prompt-engineering-toolkit-every-data-scientist-needs-in-2026) (2026-12-30)
+- [The 10 GitHub Repositories That Defined 2026 (and Are Still Worth Starring)](https://www.kdnuggets.com/the-10-github-repositories-that-defined-2026-and-are-still-worth-starring) (2026-12-29)
+- [5 Open-Source Tools to Debug and Monitor AI Agents](https://www.kdnuggets.com/5-open-source-tools-to-debug-and-monitor-ai-agents) (2026-12-28)
+- [12 New Python Libraries You Need to Try in 2027](https://www.kdnuggets.com/12-new-python-libraries-you-need-to-try-in-2027) (2026-12-26)
 
 </details>
 
