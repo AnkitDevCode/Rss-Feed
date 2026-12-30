@@ -9,22 +9,22 @@
 <details>
 <summary>💻 Hacker News</summary>
 
-- [Why is everyone making the same game?](https://hkattelu.com/blog/why-is-everyone-making-the-same-game/) (2026-12-29)
-- [String operations are evil, pick a better data structure instead](https://boppreh.com/strings) (2026-12-29)
-- [Simulation of Gravitation](https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/) (2026-12-29)
-- [Ask HN: Best short but information dense books?](https://news.ycombinator.com/item?id=51109767) (2026-12-29)
-- [ConfusedTCP: Linux remote kernel memory corruption on default configuration](https://www.openwall.com/lists/oss-security/2026/12/29/9) (2026-12-29)
+- [I Can't Afford to Quit Facebook](https://nickafter60.bearblog.dev/i-cant-afford-to-quit-facebook/) (2026-12-30)
+- [France's National Assembly website defaced](https://www.assemblee-nationale.fr/) (2026-12-30)
+- [AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months](https://soullessmusic.com/articles/biggest-ai-artists-december-2026) (2026-12-30)
+- [ChatGPT is not your friend](http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html) (2026-12-30)
+- [Happy 17th Birthday to Krebsonsecurity.com](https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/) (2026-12-29)
 
 </details>
 
 <details>
 <summary>📱 The Verge</summary>
 
+- [Trump’s strikes on Cuba put key energy shipping routes at risk](https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs) (2026-12-29)
 - [Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work](https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording) (2026-12-29)
 - [The Beats Powerbeats Pro 2 are $80 off, marking a new low price](https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale) (2026-12-29)
 - [Wooting’s 100HE is its next full-size keyboard, coming in 2027](https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard) (2026-12-29)
 - [The Aeon Pro is an elite controller for the gamer who has everything else](https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review) (2026-12-29)
-- [A new app tries to redefine your relationship with phone calls](https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks) (2026-12-29)
 
 </details>
 
@@ -75,22 +75,22 @@
 <details>
 <summary>👨‍💻 Dev.to</summary>
 
-- [An AI checker called 300 words 100% AI and the full essay around them 100% human](https://dev.to/galascribe/an-ai-checker-called-300-words-100-ai-and-the-full-essay-around-them-100-human-4if) (2026-12-29)
-- [I Rebuilt My City as a Driving Game. 167 Drives Later, Only 10 Cars Have Parked.](https://dev.to/aryamangodara/i-rebuilt-my-city-as-a-driving-game-167-drives-later-only-10-cars-have-parked-1e2j) (2026-12-29)
-- [Stop Running Headless Chrome Just to Render CJK PDFs in Python (200ms PyMuPDF Pattern)](https://dev.to/crayonhua/stop-running-headless-chrome-just-to-render-cjk-pdfs-in-python-200ms-pymupdf-pattern-2ich) (2026-12-29)
-- [Checking SMS Opt-Out Records Before Game Order Receipts — A Backend Decision](https://dev.to/knutberg8412/checking-sms-opt-out-records-before-game-order-receipts-a-backend-decision-48pc) (2026-12-29)
-- [Alegerea bazei de comparație pentru variațiile de preț](https://dev.to/plingoweb/alegerea-bazei-de-comparatie-pentru-variatiile-de-pret-2o9o) (2026-12-29)
+- [If someone copied your test environment tonight, what would they walk away with?](https://dev.to/rulestack/if-someone-copied-your-test-environment-tonight-what-would-they-walk-away-with-4hc5) (2026-12-30)
+- [What does a million actually look like? I built a free cash-pile visualiser with real banknote photos](https://dev.to/virabuilds/what-does-a-million-actually-look-like-i-built-a-free-cash-pile-visualiser-with-real-banknote-4d80) (2026-12-30)
+- [What is an AI jailbreak? How LLM jailbreaks work, real examples, and how to catch them in your agent](https://dev.to/shubhampalriwala/what-is-an-ai-jailbreak-how-llm-jailbreaks-work-real-examples-and-how-to-catch-them-in-your-agent-2kgf) (2026-12-30)
+- ["Who tested this?!" I shouted, alone, at my own website](https://dev.to/sbordovskyi/who-tested-this-i-shouted-alone-at-my-own-website-kcd) (2026-12-30)
+- [Post-Mortem: How a Credential Leak Exfiltrated Gemini 4 Code (And Why SAIF Saved the Day)](https://dev.to/kushagra_tewari_30c77027f/post-mortem-how-a-credential-leak-exfiltrated-gemini-4-code-and-why-saif-saved-the-day-1cgo) (2026-12-30)
 
 </details>
 
 <details>
 <summary>✍️ Medium - Programming</summary>
 
-- [Maximal Update Parametrization: Tuning a Small Model and Transferring the Hyperparameters](https://medium.com/@izzetcansorna/maximal-update-parametrization-tuning-a-small-model-and-transferring-the-hyperparameters-41b3c1e9694a?source=rss------programming-5) (2026-12-29)
-- [I Rebuilt My City as a Driving Game. 167 Drives Later, Only 10 Cars Have Parked.](https://medium.com/@aryamangodara/i-rebuilt-my-city-as-a-driving-game-167-drives-later-only-10-cars-have-parked-bc548e59972f?source=rss------programming-5) (2026-12-29)
-- [8 Python Tools for Automating Servers Over SSH](https://blog.stackademic.com/8-python-tools-for-automating-servers-over-ssh-c128f80311c7?source=rss------programming-5) (2026-12-29)
-- [What makes a software engineer? Beyond writing code.](https://babayevnurlan.medium.com/what-makes-a-software-engineer-beyond-writing-code-6818a38cfad0?source=rss------programming-5) (2026-12-29)
-- [How I Choose the Right Claude Model for Software Development](https://medium.com/@ravikumar.makwana/how-i-choose-the-right-claude-model-for-software-development-fbe458d14c0e?source=rss------programming-5) (2026-12-29)
+- [Design Patterns: Bridge Pattern](https://rohithv63.medium.com/design-patterns-bridge-pattern-aafd324a64c6?source=rss------programming-5) (2026-12-30)
+- [Why Understanding Existing Code Is One of the Most Important Developer Skills](https://medium.com/@gp686771/why-understanding-existing-code-is-one-of-the-most-important-developer-skills-57e09e9da797?source=rss------programming-5) (2026-12-30)
+- [Python Debugging Is Harder Than Writing Code: How AI Can Help Developers Fix Errors](https://medium.com/@gp686771/python-debugging-is-harder-than-writing-code-how-ai-can-help-developers-fix-errors-856be8201cf0?source=rss------programming-5) (2026-12-30)
+- [A New Way to Do Exploratory Data Analysis (EDA)](https://medium.com/food-for-ai/a-new-way-to-do-exploratory-data-analysis-eda-19eb19e62d39?source=rss------programming-5) (2026-12-30)
+- [AI Agents Just Got a New Programming Language. Why Do They Need One?](https://medium.com/skillstuff/ai-agents-just-got-a-new-programming-language-why-do-they-need-one-12aab8b32d86?source=rss------programming-5) (2026-12-30)
 
 </details>
 
@@ -196,11 +196,11 @@
 <details>
 <summary>☸️ Kubernetes Blog</summary>
 
+- [Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations](https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/) (2026-12-29)
 - [Kubernetes v1.38: Per-Pod PID Limits in Alpha](https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/) (2026-12-23)
 - [Kubernetes v1.38: Seccomp profiles from OCI registries (alpha)](https://kubernetes.io/blog/2026/12/22/kubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha/) (2026-12-22)
 - [Kubernetes v1.38: kubectl user preferences (kuberc) are now stable](https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable/) (2026-12-21)
 - [Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files](https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/) (2026-12-18)
-- [Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta](https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/) (2026-12-17)
 
 </details>
 
@@ -628,17 +628,6 @@ https://www.twilio.com/en-us/blog/products/launches/secure-twilio-webhook-config
 - [Distill Hiatus](https://distill.pub/2021/distill-hiatus) (2021-07-02)
 - [Adversarial Reprogramming of Neural Cellular Automata](https://distill.pub/selforg/2021/adversarial) (2021-05-06)
 - [Weight Banding](https://distill.pub/2020/circuits/weight-banding) (2021-04-08)
-
-</details>
-
-<details>
-<summary>🧠 DeepMind Blog</summary>
-
-- [Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/) (2026-12-27)
-- [Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/) (2026-12-22)
-- [Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1](https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/) (2026-12-16)
-- [Advancing frontier cyber defense with Gemini Titanium](https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/) (2026-12-16)
-- [Lyria 4: Evolving music generation into co-production](https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/) (2026-12-15)
 
 </details>
 <!-- BLOG-POST-LIST:END -->
