@@ -9,44 +9,44 @@
 <details>
 <summary>💻 Hacker News</summary>
 
-- [I Can't Afford to Quit Facebook](https://nickafter60.bearblog.dev/i-cant-afford-to-quit-facebook/) (2026-12-30)
-- [France's National Assembly website defaced](https://www.assemblee-nationale.fr/) (2026-12-30)
-- [AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months](https://soullessmusic.com/articles/biggest-ai-artists-december-2026) (2026-12-30)
-- [ChatGPT is not your friend](http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html) (2026-12-30)
-- [Happy 17th Birthday to Krebsonsecurity.com](https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/) (2026-12-29)
+- [The end of coding, and the beginning of doing](https://pointlessramblings.com/posts/on-the-end-of-coding-and-the-beginning-of-doing/) (2026-12-30)
+- [1986: Email – The Perfect Tech for the Jet Set – Micro Live – BBC Archives](https://www.youtube.com/watch?v=JqJ159pngY8) (2026-12-30)
+- [Show HN: Websites that closed for the holidays for security reasons](https://www.adriankrebs.ch/blog/holiday-shutdowns/) (2026-12-30)
+- [A fast, formally verified, and trustworthy Wasm compiler](https://arxiv.org/abs/2612.42643) (2026-12-30)
+- [Beating Neural Nets with Code](https://trinkle23897.github.io/beating-neural-nets/) (2026-12-30)
 
 </details>
 
 <details>
 <summary>📱 The Verge</summary>
 
+- [Nvidia funded an explosion of AI companies — now it might leave them hanging](https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing) (2026-12-30)
+- [The year AI hacked it all](https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic) (2026-12-30)
+- [Google pulls yet another Pixel AI feature that it hyped at launch](https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature) (2026-12-30)
 - [Trump’s strikes on Cuba put key energy shipping routes at risk](https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs) (2026-12-29)
 - [Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work](https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording) (2026-12-29)
-- [The Beats Powerbeats Pro 2 are $80 off, marking a new low price](https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale) (2026-12-29)
-- [Wooting’s 100HE is its next full-size keyboard, coming in 2027](https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard) (2026-12-29)
-- [The Aeon Pro is an elite controller for the gamer who has everything else](https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review) (2026-12-29)
 
 </details>
 
 <details>
 <summary>🔬 Ars Technica</summary>
 
+- [Customers paid the price for smart gadget companies’ growing pains in 2026](https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/) (2026-12-30)
+- [Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.](https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/) (2026-12-30)
 - [Politics overrules personal experience: partisanship and antidepressants](https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/) (2026-12-29)
 - [Eggs survive 13-meter drop thanks to sponge soaked in hydrogel](https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/) (2026-12-29)
 - [A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.](https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/) (2026-12-29)
-- [Film Technica: Our top picks for the best films of 2026](https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/) (2026-12-29)
-- [Trump's attempts to prop up coal aren't working](https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/) (2026-12-28)
 
 </details>
 
 <details>
 <summary>🎓 MIT Technology Review</summary>
 
+- [Job titles of the future: Neural implant trainer](https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/) (2026-12-30)
+- [Here are the climate highs and lows of 2026](https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/) (2026-12-30)
+- [Roundtables: Unveiling the 10 Breakthrough Technologies of 2027](https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/) (2026-12-30)
 - [How will we know when we’ve found life beyond Earth?](https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/) (2026-12-29)
 - [Four predictions for cybersecurity in 2027](https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/) (2026-12-29)
-- [This invisible light could make indoor air safer](https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/) (2026-12-28)
-- [What’s next in space for 2027](https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/) (2026-12-28)
-- [Tiny trackers are unlocking the lives of insects](https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/) (2026-12-25)
 
 </details>
 
@@ -75,22 +75,22 @@
 <details>
 <summary>👨‍💻 Dev.to</summary>
 
-- [If someone copied your test environment tonight, what would they walk away with?](https://dev.to/rulestack/if-someone-copied-your-test-environment-tonight-what-would-they-walk-away-with-4hc5) (2026-12-30)
-- [What does a million actually look like? I built a free cash-pile visualiser with real banknote photos](https://dev.to/virabuilds/what-does-a-million-actually-look-like-i-built-a-free-cash-pile-visualiser-with-real-banknote-4d80) (2026-12-30)
-- [What is an AI jailbreak? How LLM jailbreaks work, real examples, and how to catch them in your agent](https://dev.to/shubhampalriwala/what-is-an-ai-jailbreak-how-llm-jailbreaks-work-real-examples-and-how-to-catch-them-in-your-agent-2kgf) (2026-12-30)
-- ["Who tested this?!" I shouted, alone, at my own website](https://dev.to/sbordovskyi/who-tested-this-i-shouted-alone-at-my-own-website-kcd) (2026-12-30)
-- [Post-Mortem: How a Credential Leak Exfiltrated Gemini 4 Code (And Why SAIF Saved the Day)](https://dev.to/kushagra_tewari_30c77027f/post-mortem-how-a-credential-leak-exfiltrated-gemini-4-code-and-why-saif-saved-the-day-1cgo) (2026-12-30)
+- [I built a PDF parser that detects chapters inside scanned books — and a TTS API at $0.009/min](https://dev.to/umangmonkreader/i-built-a-pdf-parser-that-detects-chapters-inside-scanned-books-and-a-tts-api-at-0009min-39lo) (2026-12-30)
+- [Limite semanal do Claude Code: como gastar menos tokens com o Downshift](https://dev.to/tiagovilasboas/limite-semanal-do-claude-code-como-gastar-menos-tokens-com-o-downshift-2e5e) (2026-12-30)
+- [We asked two agents to pick 16 decisions that would last. They got 9 and 8 right.](https://dev.to/stark97/we-asked-two-agents-to-pick-16-decisions-that-would-last-they-got-9-and-8-right-49hd) (2026-12-30)
+- [Your AI Coding Agent Can Leak Your Supabase Keys — Lock Down RLS Before You Vibe-Code](https://dev.to/unicornbharat/your-ai-coding-agent-can-leak-your-supabase-keys-lock-down-rls-before-you-vibe-code-5dak) (2026-12-30)
+- [Why split(',') Breaks Your CSV: The 4 Rules of RFC 4180 and a 30-Line Parser in JavaScript](https://dev.to/unlimitedpocket/why-split-breaks-your-csv-the-4-rules-of-rfc-4180-and-a-30-line-parser-in-javascript-494o) (2026-12-30)
 
 </details>
 
 <details>
 <summary>✍️ Medium - Programming</summary>
 
-- [Design Patterns: Bridge Pattern](https://rohithv63.medium.com/design-patterns-bridge-pattern-aafd324a64c6?source=rss------programming-5) (2026-12-30)
-- [Why Understanding Existing Code Is One of the Most Important Developer Skills](https://medium.com/@gp686771/why-understanding-existing-code-is-one-of-the-most-important-developer-skills-57e09e9da797?source=rss------programming-5) (2026-12-30)
-- [Python Debugging Is Harder Than Writing Code: How AI Can Help Developers Fix Errors](https://medium.com/@gp686771/python-debugging-is-harder-than-writing-code-how-ai-can-help-developers-fix-errors-856be8201cf0?source=rss------programming-5) (2026-12-30)
-- [A New Way to Do Exploratory Data Analysis (EDA)](https://medium.com/food-for-ai/a-new-way-to-do-exploratory-data-analysis-eda-19eb19e62d39?source=rss------programming-5) (2026-12-30)
-- [AI Agents Just Got a New Programming Language. Why Do They Need One?](https://medium.com/skillstuff/ai-agents-just-got-a-new-programming-language-why-do-they-need-one-12aab8b32d86?source=rss------programming-5) (2026-12-30)
+- [High-Level Design (HLD) Explained with a Shopping Platform](https://medium.com/@devdarji/high-level-design-hld-explained-with-a-shopping-platform-79faf70dce3b?source=rss------programming-5) (2026-12-30)
+- [Java 27: Nine Changes and What Each One Means](https://medium.com/@binurajek/java-27-nine-changes-and-what-each-one-means-01ca0c4ecb6b?source=rss------programming-5) (2026-12-30)
+- [Thirty-Two Requests Took the Wrong Number of Steps](https://aiadvances.org/thirty-two-requests-took-the-wrong-number-of-steps-9418bd4d9ce9?source=rss------programming-5) (2026-12-30)
+- [Learning to Code Is Easy Now. Becoming a Great Developer Is Not.](https://medium.com/skillstuff/learning-to-code-is-easy-now-becoming-a-great-developer-is-not-4ffba2e4be00?source=rss------programming-5) (2026-12-30)
+- [One Database, Millions of Requests — How PostgreSQL Survives the Pressure](https://medium.com/@subhamsaha2711/one-database-millions-of-requests-how-postgresql-survives-the-pressure-01f3e6c37207?source=rss------programming-5) (2026-12-30)
 
 </details>
 
@@ -579,33 +579,22 @@ https://www.twilio.com/en-us/blog/products/launches/secure-twilio-webhook-config
 <details>
 <summary>📊 Towards Data Science</summary>
 
+- [Affine Transformations and Homography, Explained](https://towardsdatascience.com/affine-transformations-and-homography-explained/) (2026-12-30)
 - [A Grid Prompt Made Gemini Storyboard Shots 1.57x More Distinct](https://towardsdatascience.com/a-grid-prompt-made-gemini-storyboard-shots-157x-more-distinct/) (2026-12-29)
 - [Estimating the True Quality of Your AI Application With an Imperfect LLM Judge](https://towardsdatascience.com/estimating-the-true-quality-of-your-ai-application-with-an-imperfect-llm-judge/) (2026-12-29)
 - [Extraction Models vs. Cheap LLMs: What You Get for the Lower Price](https://towardsdatascience.com/extraction-models-vs-cheap-llms-what-you-get-for-the-lower-price/) (2026-12-28)
 - [One "Equals" Sign Flips Claude's ChatGPT-Filename Gap From -26 to +117](https://towardsdatascience.com/did-a-chatgpt-filename-hurt-the-pass-rate-it-depends-on-one-equals-sign/) (2026-12-28)
-- [Prompt Injection Detectors in Practice: Testing Three Models on a Support Inbox](https://towardsdatascience.com/prompt-injection-detectors-in-practice-testing-three-models-on-a-support-inbox/) (2026-12-27)
 
 </details>
 
 <details>
 <summary>📈 Analytics Vidhya</summary>
 
+- [A Visual Guide to 8 RAG Architectures](https://www.analyticsvidhya.com/blog/2026/12/visual-guide-rag-architectures/) (2026-12-30)
 - [What Is PixelRAG and How Does It Work?](https://www.analyticsvidhya.com/blog/2026/12/understanding-pixelrag-retrieval-augmented-generation/) (2026-12-29)
 - [10 Most Downloaded Hugging Face Datasets Created in 2026](https://www.analyticsvidhya.com/blog/2026/12/most-downloaded-hugging-face-datasets-2/) (2026-12-28)
 - [Claude Opus 5.6 and Sonnet 5.6: Same Price, Much Better Eyes](https://www.analyticsvidhya.com/blog/2026/12/claude-opus-sonnet-5-6-review/) (2026-12-25)
 - [Promptfoo in Action: Catching Prompt Injection Before It Reaches Production](https://www.analyticsvidhya.com/blog/2026/12/promptfoo-ai-expense-approver-hack/) (2026-12-24)
-- [How I’m Actually Using Claude Duet (With $500 in Weekly Credits)](https://www.analyticsvidhya.com/blog/2026/12/claude-duet-review/) (2026-12-22)
-
-</details>
-
-<details>
-<summary>💎 KDnuggets</summary>
-
-- [The 10 GitHub Repositories That Defined 2026 (and Are Still Worth Starring)](https://www.kdnuggets.com/the-10-github-repositories-that-defined-2026-and-are-still-worth-starring) (2026-12-29)
-- [5 Open-Source Tools to Debug and Monitor AI Agents](https://www.kdnuggets.com/5-open-source-tools-to-debug-and-monitor-ai-agents) (2026-12-28)
-- [12 New Python Libraries You Need to Try in 2027](https://www.kdnuggets.com/12-new-python-libraries-you-need-to-try-in-2027) (2026-12-26)
-- [5 Fun Projects to Build Over the Holiday Break (Claude Code + Local Models)](https://www.kdnuggets.com/5-fun-projects-to-build-over-the-holiday-break-claude-code-local-models) (2026-12-24)
-- [The Team Behind n8n Just Released an Open-Source AI Agent With Its Own Computer](https://www.kdnuggets.com/the-team-behind-n8n-just-released-an-open-source-ai-agent-with-its-own-computer) (2026-12-23)
 
 </details>
 
@@ -628,6 +617,17 @@ https://www.twilio.com/en-us/blog/products/launches/secure-twilio-webhook-config
 - [Distill Hiatus](https://distill.pub/2021/distill-hiatus) (2021-07-02)
 - [Adversarial Reprogramming of Neural Cellular Automata](https://distill.pub/selforg/2021/adversarial) (2021-05-06)
 - [Weight Banding](https://distill.pub/2020/circuits/weight-banding) (2021-04-08)
+
+</details>
+
+<details>
+<summary>🧠 DeepMind Blog</summary>
+
+- [Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/) (2026-12-27)
+- [Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/) (2026-12-22)
+- [Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1](https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/) (2026-12-16)
+- [Advancing frontier cyber defense with Gemini Titanium](https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/) (2026-12-16)
+- [Lyria 4: Evolving music generation into co-production](https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/) (2026-12-15)
 
 </details>
 <!-- BLOG-POST-LIST:END -->
