@@ -7,13 +7,24 @@
 <!-- BLOG-POST-LIST:START -->
 
 <details>
+<summary>💻 Hacker News</summary>
+
+- [Open Problems in History](https://historyproblems.com/about) (2026-12-31)
+- [Honest errors or fraud? AI audits of scientific papers raise host of questions](https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions) (2026-12-31)
+- [Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]](https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf) (2026-12-31)
+- [Fil-C Forks](https://fil-c.org/forks) (2026-12-31)
+- [Opus 5.6 refuses to engage in jokes about Anthropic or Dario](https://twitter.com/thdxr/status/2138493207973376212) (2026-12-31)
+
+</details>
+
+<details>
 <summary>📱 The Verge</summary>
 
+- [What made California storms bad enough to postpone the Rose Parade](https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year) (2026-12-31)
 - [2026: a year in art on The Verge](https://www.theverge.com/tech/1063368/art-2026-best) (2026-12-31)
 - [2026’s biggest power play](https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids) (2026-12-31)
 - [Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas](https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas) (2026-12-31)
 - [The EPA won’t pull the plug on its online archive just yet](https://www.theverge.com/policy/1063798/epa-web-archive-delay) (2026-12-30)
-- [Trump signs ban on prediction market gambling involving war and death](https://www.theverge.com/news/1063637/death-bets-prediction-market-law) (2026-12-30)
 
 </details>
 
@@ -53,33 +64,33 @@
 <details>
 <summary>📚 Stack Overflow Blog</summary>
 
+- [Why demand for code is infinite: How AI creates more developer jobs](https://stackoverflow.blog/2026/12/31/why-demand-for-code-is-infinite-how-ai-creates-more-developer-jobs/) (2026-12-31)
 - [Building shared coding guidelines for AI (and people too)](https://stackoverflow.blog/2026/12/30/coding-guidelines-for-ai-agents-and-people-too/) (2026-12-30)
 - [The results of the 2026 Developer Survey are here!](https://stackoverflow.blog/2026/12/29/the-results-of-the-2026-developer-survey-are-here/) (2026-12-29)
 - [What about Bob? The coding agent with governance baked in](https://stackoverflow.blog/2026/12/29/what-about-bob-the-coding-agent-with-governance-baked-in/) (2026-12-29)
 - [Is that allowed? Authentication and authorization in Model Context Protocol](https://stackoverflow.blog/2026/12/28/is-that-allowed-authentication-and-authorization-in-model-context-protocol/) (2026-12-28)
-- [AI is becoming a second brain at the expense of your first one](https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one/) (2026-12-25)
 
 </details>
 
 <details>
 <summary>👨‍💻 Dev.to</summary>
 
-- [Build a cross-agency response workflow](https://dev.to/alexanderhollingsworth/build-a-cross-agency-response-workflow-4lfc) (2026-12-31)
-- [IT Support Technician in Canada in 2027: The $35 Median Is Not the Entry Wage](https://dev.to/simantdhakal/it-support-technician-in-canada-in-2027-the-35-median-is-not-the-entry-wage-5971) (2026-12-31)
-- [building an in-app notification service: a simpler knock and novu alternative](https://dev.to/atul_/building-an-in-app-notification-service-a-simpler-knock-and-novu-alternative-3a0a) (2026-12-31)
-- [I Built a Free Cloud GPU Cost Calculator Comparing 11 Providers (RunPod, Vast.ai, Clore.ai & More)](https://dev.to/itsparsa666/i-built-a-free-cloud-gpu-cost-calculator-comparing-11-providers-runpod-vastai-cloreai-more-e76) (2026-12-31)
-- [I Fed 110 December Tech Articles (1M Characters) Into Google Gemini Notebook—It Built a 2,257-Line Interactive Web App and a 5-Page Technical Manga](https://dev.to/pulsar-k/i-fed-110-december-tech-articles-1m-characters-into-google-gemini-notebook-it-built-a-2257-line-3ofc) (2026-12-31)
+- [I built a mail client that groups similar emails](https://dev.to/inanoniloquent/i-built-a-mail-client-that-groups-similar-emails-4ch2) (2026-12-31)
+- [How to use Docker Compose secrets when Node doesn't run as root](https://dev.to/fullstackschool/how-to-use-docker-compose-secrets-when-node-doesnt-run-as-root-43hh) (2026-12-31)
+- [Website Hosting Checklist for New Bloggers](https://dev.to/geekblender/website-hosting-checklist-for-new-bloggers-4ik5) (2026-12-31)
+- [Microsoft's 15 AI Warnings for 2027 vs Its $45.2B Data-Center Ledger: Safety Alarm or Tollbooth?](https://dev.to/turodo100/microsofts-15-ai-warnings-for-2027-vs-its-452b-data-center-ledger-safety-alarm-or-tollbooth-3mof) (2026-12-31)
+- [¡Feliz 2027! ¿Damos otra vuelta?](https://dev.to/danieljsaldana/feliz-2027-damos-otra-vuelta-4ndk) (2026-12-31)
 
 </details>
 
 <details>
 <summary>✍️ Medium - Programming</summary>
 
-- [Deployed Does Not Mean Live: I Open the Public URL Myself](https://medium.com/@ryan2076/deployed-does-not-mean-live-i-open-the-public-url-myself-02d42d6fcb57?source=rss------programming-5) (2026-12-31)
-- [Bloodshot: Just Hype or the Real Deal?](https://medium.com/@dimitrism/bloodshot-just-hype-or-the-real-deal-46af0e393476?source=rss------programming-5) (2026-12-31)
-- [Python Automation 2026 — Part 9: Secure Automation — Credentials, Permissions, and Safe Execution](https://abkarikari23.medium.com/python-automation-2026-part-9-secure-automation-credentials-permissions-and-safe-execution-cc8089add947?source=rss------programming-5) (2026-12-31)
-- [12 Free APIs Developers Can Build Surprisingly Cool Things With in 2027](https://medium.com/@Deep-concept/12-free-apis-developers-can-build-surprisingly-cool-things-with-in-2027-bff6d6f329b5?source=rss------programming-5) (2026-12-31)
-- [How Data Engineers Detect Bad Data:](https://medium.com/technology-hits/how-data-engineers-detect-bad-data-a52ef08c3555?source=rss------programming-5) (2026-12-31)
+- [Save the Conflict. Cut the Silent Success.](https://medium.com/@OussamaBuilds/save-the-conflict-cut-the-silent-success-6dc1000f81ef?source=rss------programming-5) (2026-12-31)
+- [Creating a Build Mode for Spawning Actors — Unreal Engine](https://racerzstudios.medium.com/creating-a-build-mode-for-spawning-actors-unreal-engine-77823725d894?source=rss------programming-5) (2026-12-31)
+- [7 Simple Coding Patterns That Are Becoming More Valuable in 2027](https://medium.com/skillstuff/7-simple-coding-patterns-that-are-becoming-more-valuable-in-2027-da9d36ad9879?source=rss------programming-5) (2026-12-31)
+- [Use AI Better Than 99% of Vibe Coders (3 Skills That Catch Real Bugs)](https://divadsanders.medium.com/use-ai-better-than-99-of-vibe-coders-3-skills-that-catch-real-bugs-2f28b38186f0?source=rss------programming-5) (2026-12-31)
+- [Stop Storing Files in Your Database: Using ImageKit as Blob Storage with Express and Multer](https://medium.com/@aashishgupta.dev2001/stop-storing-files-in-your-database-using-imagekit-as-blob-storage-with-express-and-multer-a49dd1b470da?source=rss------programming-5) (2026-12-31)
 
 </details>
 
@@ -414,11 +425,11 @@ https://www.twilio.com/en-us/blog/products/launches/secure-twilio-webhook-config
 <details>
 <summary>⚡ Supabase Blog</summary>
 
+- [The attacks aren't slowing down. Five-minute security checks to do today](https://supabase.com/blog/five-minute-security-checks) (2027-01-01)
 - [Supabase MCP now supports managed authorization in ChatGPT](https://supabase.com/blog/supabase-mcp-now-supports-managed-authorization-in-chatgpt) (2026-12-17)
 - [You can now sign in to Supabase with your Claude account](https://supabase.com/blog/you-can-now-sign-in-to-supabase-with-your-claude-account) (2026-12-16)
 - [The Supabase plugin is in the Antigravity Marketplace](https://supabase.com/blog/supabase-plugin-antigravity-marketplace) (2026-12-15)
 - [Official Supabase SDKs for Flutter, Swift, Python, Kotlin, Go, and Terraform](https://supabase.com/blog/official-supabase-sdks) (2026-12-11)
-- [Realtime Replay is now generally available](https://supabase.com/blog/realtime-replay-generally-available) (2026-12-11)
 
 </details>
 
@@ -557,11 +568,11 @@ https://www.twilio.com/en-us/blog/products/launches/secure-twilio-webhook-config
 <details>
 <summary>🤗 Hugging Face</summary>
 
+- [Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data](https://huggingface.co/blog/agentic-resource-discovery) (2026-12-30)
 - [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) (2026-12-21)
 - [From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck) (2026-12-21)
 - [The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level](https://huggingface.co/blog/qwen4-harness-adapters) (2026-12-18)
 - [Adding segmentation and text-free pointing to vLLM for Molmo 3](https://huggingface.co/blog/allenai/molmo3-vllm) (2026-12-17)
-- [Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch](https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2) (2026-12-17)
 
 </details>
 
@@ -601,11 +612,11 @@ https://www.twilio.com/en-us/blog/products/launches/secure-twilio-webhook-config
 <details>
 <summary>🎯 Machine Learning Mastery</summary>
 
+- [The Agentic Design Patterns That Survived 2026 in Production](https://machinelearningmastery.com/the-agentic-design-patterns-that-survived-2026-in-production/) (2026-12-31)
 - [Teaching AI Agents to Say ‘I Don’t Know’: Abstention and Escalation in Python](https://machinelearningmastery.com/teaching-ai-agents-to-say-i-dont-know-abstention-and-escalation-in-python/) (2026-12-29)
 - [Build a Local AI Agent Over the Holidays: A Weekend Project with Small Language Models](https://machinelearningmastery.com/build-a-local-ai-agent-over-the-holidays-a-weekend-project-with-small-language-models/) (2026-12-28)
 - [The Roadmap to Mastering AI Agents: Our 26 Most-Read Articles of 2026](https://machinelearningmastery.com/the-roadmap-to-mastering-ai-agents-our-26-most-read-articles-of-2026/) (2026-12-24)
 - [vLLM Quick Start](https://machinelearningmastery.com/vllm-quick-start/) (2026-12-23)
-- [Choosing the Right Multi-Agent Design Pattern: A Decision-Tree Approach](https://machinelearningmastery.com/choosing-the-right-multi-agent-design-pattern-a-decision-tree-approach/) (2026-12-23)
 
 </details>
 
