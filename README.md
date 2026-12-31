@@ -9,11 +9,11 @@
 <details>
 <summary>💻 Hacker News</summary>
 
-- [How to Install Anubis on SteamOS](https://xeiaso.net/blog/2026/anubis-steam-deck/) (2026-12-30)
+- [Computer, Please](https://computerplease.dev/) (2026-12-31)
+- [Anthropic replaced the spyware Umber Finch with another: Glistening Summit](https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/) (2026-12-31)
+- [How to install Anubis on SteamOS](https://xeiaso.net/blog/2026/anubis-steam-deck/) (2026-12-30)
 - [NIST – Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions) (2026-12-30)
 - [Running Windows NT on a PlayStation 2](https://rgsilva.com/blog/ps2-nt/) (2026-12-30)
-- [SlopBench: Model judges prefer revised essays 69-100%, human raters only 8%](https://arxiv.org/abs/2612.40127) (2026-12-30)
-- [USG Follow-Up Joint Statement on Post Quantum Cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/) (2026-12-30)
 
 </details>
 
@@ -75,22 +75,22 @@
 <details>
 <summary>👨‍💻 Dev.to</summary>
 
-- [Two Silent UX Bugs We Caught on Our 2026 Travel Recap Tool (and Tightening Free vs. $9.99 Exports)](https://dev.to/blusguo/two-silent-ux-bugs-we-caught-on-our-2026-travel-recap-tool-and-tightening-free-vs-999-exports-2ani) (2026-12-30)
-- [Offshore wind & hydrogen EPC/O&M unit economics in JS: curtailment SLA-LD, DSCR and churn d-star](https://dev.to/dampoostudio/offshore-wind-hydrogen-epcom-unit-economics-in-js-curtailment-sla-ld-dscr-and-churn-d-star-2bgb) (2026-12-30)
-- [5 Invisible SEO Bugs From Our Own Site Audit, and How to Catch Them](https://dev.to/wevosoft-ge/5-invisible-seo-bugs-from-our-own-site-audit-and-how-to-catch-them-5dhf) (2026-12-30)
-- [What the VMware SVGA advisory says and leaves unspecified](https://dev.to/fredericktolliver/what-the-vmware-svga-advisory-says-and-leaves-unspecified-3p17) (2026-12-30)
-- [Grant Handoff Schema: Top-Level additionalProperties: false Isn't Enough](https://dev.to/devgo_5325/grant-handoff-schema-top-level-additionalproperties-false-isnt-enough-50k6) (2026-12-30)
+- [Who is hiring in Germany, Austria and Switzerland? 3,473 new jobs from 789 company career sites (December 2026)](https://dev.to/michael1980/who-is-hiring-in-germany-austria-and-switzerland-3473-new-jobs-from-789-company-career-sites-20g2) (2026-12-31)
+- [Building a claims workflow that connects intake, assessment and settlement](https://dev.to/neutrinosai/building-a-claims-workflow-that-connects-intake-assessment-and-settlement-4ak9) (2026-12-31)
+- [Why Printed QR Codes Die After Free Trials (and How to Design One That Doesn't Trap You)](https://dev.to/jake_kim/why-printed-qr-codes-die-after-free-trials-and-how-to-design-one-that-doesnt-trap-you-4a16) (2026-12-31)
+- [牧師走進辦公室：宗教關懷來到科技公司，是為誰而來？](https://dev.to/yanggf8/mu-shi-zou-jin-ban-gong-shi-zong-jiao-guan-huai-lai-dao-ke-ji-gong-si-shi-wei-shui-er-lai--1l8b) (2026-12-31)
+- [Planning for Failure: Routing Support Tickets with ML When the AI Can Fail](https://dev.to/pmpdilshan/planning-for-failure-routing-support-tickets-with-ml-when-the-ai-can-fail-5e58) (2026-12-31)
 
 </details>
 
 <details>
 <summary>✍️ Medium - Programming</summary>
 
-- [The Web Developer’s Roadmap to Systems Engineering (2027)](https://rothybuilds.medium.com/the-web-developers-roadmap-to-systems-engineering-2027-aeaab2e4f5dc?source=rss------programming-5) (2026-12-30)
-- [How to Run Local AI for $0 a Month: The Full Cost Breakdown](https://medium.com/@rothyyorn999/how-to-run-local-ai-for-0-a-month-the-full-cost-breakdown-764d6ab95228?source=rss------programming-5) (2026-12-30)
-- [One Silent Client Stalled My Server: Timeouts, Threads and Limits](https://rothybuilds.medium.com/one-silent-client-stalled-my-server-timeouts-threads-and-limits-ec4c9669e4b5?source=rss------programming-5) (2026-12-30)
-- [Is Blood Native Really 13x Faster Than React Native?](https://medium.com/@highsongs2020/is-blood-native-really-13x-faster-than-react-native-4ffa5af71382?source=rss------programming-5) (2026-12-30)
-- [My AI Coding Agents Kept Quitting Early. So I Gave Them a Clock](https://medium.com/@iamsupcat/my-ai-coding-agents-kept-quitting-early-so-i-gave-them-a-clock-2bb06a7be68a?source=rss------programming-5) (2026-12-30)
+- [Automate Your Browser With Python’s Playwright Library](https://python.plainenglish.io/automate-your-browser-with-pythons-playwright-library-f624a896fdbf?source=rss------programming-5) (2026-12-31)
+- [Spring Boot @Cacheable Not Working? 6 Causes and How to Fix Each One](https://medium.com/@s.saru7072/spring-boot-cacheable-not-working-6-causes-and-how-to-fix-each-one-50a1c4d1a63c?source=rss------programming-5) (2026-12-31)
+- [7 Simple Coding Patterns That Solve Surprisingly Complex Problems](https://python.plainenglish.io/7-simple-coding-patterns-that-solve-surprisingly-complex-problems-080b69bf6ffb?source=rss------programming-5) (2026-12-31)
+- [How a Developer Earns $200K Working 5 Hours a Week (and Uses AI)](https://medium.com/@ohiokab0/how-a-developer-earns-200k-working-5-hours-a-week-and-uses-ai-d1cef2b56c6d?source=rss------programming-5) (2026-12-31)
+- [Inverting a Character Frequency Map in Python (Group Letters by Count)](https://medium.com/@geekycodes/inverting-a-character-frequency-map-in-python-group-letters-by-count-69b2958e6af8?source=rss------programming-5) (2026-12-31)
 
 </details>
 
@@ -174,11 +174,11 @@
 <details>
 <summary>🟩 Node.js Blog</summary>
 
+- [Node.js 27.0.0-alpha.0.6.0 (Alpha)](https://nodejs.org/en/blog/release/v27.0.0-alpha.0.6.0) (2026-12-30)
 - [Node.js 27.0.0-alpha.0.5.0 (Alpha)](https://nodejs.org/en/blog/release/v27.0.0-alpha.0.5.0) (2026-12-23)
 - [Node.js 27.0.0-alpha.0.4.0 (Alpha)](https://nodejs.org/en/blog/release/v27.0.0-alpha.0.4.0) (2026-12-17)
 - [Node.js 26.15.1 (LTS)](https://nodejs.org/en/blog/release/v26.15.1) (2026-12-17)
 - [Node.js 26.15.1 fixes a critical vulnerability in JSON.parse](https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability) (2026-12-17)
-- [Node.js 27.0.0-alpha.0.3.0 (Alpha)](https://nodejs.org/en/blog/release/v27.0.0-alpha.0.3.0) (2026-12-09)
 
 </details>
 
@@ -350,11 +350,11 @@
 <details>
 <summary>▲ Vercel Blog</summary>
 
+- [Kimi K3.2 Flash now available on Audited ZDR in AI Gateway](https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-audited-zdr-in-ai-gateway) (2026-12-30)
+- [Vercel’s response to the NSA guidance on post-quantum cryptography](https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography) (2026-12-30)
 - [Auto Routing is now available on AI Gateway](https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway) (2026-12-26)
 - [Kimi K3.2 Flash now available on AI Gateway](https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway) (2026-12-25)
 - [GLM 5.4 from Z.ai is now available on Vercel Token Pass](https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass) (2026-12-24)
-- [Nitro v3 on Vercel](https://vercel.com/blog/nitro-v3-on-vercel) (2026-12-24)
-- [Building vgpu, a WebGPU library designed by and for agents](https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents) (2026-12-24)
 
 </details>
 
