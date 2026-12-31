@@ -7,46 +7,35 @@
 <!-- BLOG-POST-LIST:START -->
 
 <details>
-<summary>💻 Hacker News</summary>
-
-- [Computer, Please](https://computerplease.dev/) (2026-12-31)
-- [Anthropic replaced the spyware Umber Finch with another: Glistening Summit](https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/) (2026-12-31)
-- [How to install Anubis on SteamOS](https://xeiaso.net/blog/2026/anubis-steam-deck/) (2026-12-30)
-- [NIST – Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions) (2026-12-30)
-- [Running Windows NT on a PlayStation 2](https://rgsilva.com/blog/ps2-nt/) (2026-12-30)
-
-</details>
-
-<details>
 <summary>📱 The Verge</summary>
 
+- [2026: a year in art on The Verge](https://www.theverge.com/tech/1063368/art-2026-best) (2026-12-31)
+- [2026’s biggest power play](https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids) (2026-12-31)
+- [Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas](https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas) (2026-12-31)
 - [The EPA won’t pull the plug on its online archive just yet](https://www.theverge.com/policy/1063798/epa-web-archive-delay) (2026-12-30)
 - [Trump signs ban on prediction market gambling involving war and death](https://www.theverge.com/news/1063637/death-bets-prediction-market-law) (2026-12-30)
-- [Snapchat will add a 90-minute time limit for teens as part of child safety settlement](https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement) (2026-12-30)
-- [Google’s Gemini AI code breach is being investigated by the FBI](https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi) (2026-12-30)
-- [SwitchBot’s new AI Art Frame made me rethink color E Ink](https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on) (2026-12-30)
 
 </details>
 
 <details>
 <summary>🔬 Ars Technica</summary>
 
+- [Amazon's “indigenous breads,” thought to be a fungus, were actually bread](https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/) (2026-12-31)
+- [The best cars Ars Technica drove in 2026](https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/) (2026-12-31)
 - [Do drummers face higher death risk? An analysis of the Spinal Tap curse](https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/) (2026-12-30)
 - [The Trump Administration doesn't have a science policy; it has four](https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/) (2026-12-30)
 - [Customers paid the price for smart gadget companies’ growing pains in 2026](https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/) (2026-12-30)
-- [Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.](https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/) (2026-12-30)
-- [Politics overrules personal experience: partisanship and antidepressants](https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/) (2026-12-29)
 
 </details>
 
 <details>
 <summary>🎓 MIT Technology Review</summary>
 
+- [How Copenhagen charts a path forward for clean shipping](https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/) (2026-12-31)
 - [Job titles of the future: Neural implant trainer](https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/) (2026-12-30)
 - [Here are the climate highs and lows of 2026](https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/) (2026-12-30)
 - [Roundtables: Unveiling the 10 Breakthrough Technologies of 2027](https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/) (2026-12-30)
 - [How will we know when we’ve found life beyond Earth?](https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/) (2026-12-29)
-- [Four predictions for cybersecurity in 2027](https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/) (2026-12-29)
 
 </details>
 
@@ -75,22 +64,22 @@
 <details>
 <summary>👨‍💻 Dev.to</summary>
 
-- [Who is hiring in Germany, Austria and Switzerland? 3,473 new jobs from 789 company career sites (December 2026)](https://dev.to/michael1980/who-is-hiring-in-germany-austria-and-switzerland-3473-new-jobs-from-789-company-career-sites-20g2) (2026-12-31)
-- [Building a claims workflow that connects intake, assessment and settlement](https://dev.to/neutrinosai/building-a-claims-workflow-that-connects-intake-assessment-and-settlement-4ak9) (2026-12-31)
-- [Why Printed QR Codes Die After Free Trials (and How to Design One That Doesn't Trap You)](https://dev.to/jake_kim/why-printed-qr-codes-die-after-free-trials-and-how-to-design-one-that-doesnt-trap-you-4a16) (2026-12-31)
-- [牧師走進辦公室：宗教關懷來到科技公司，是為誰而來？](https://dev.to/yanggf8/mu-shi-zou-jin-ban-gong-shi-zong-jiao-guan-huai-lai-dao-ke-ji-gong-si-shi-wei-shui-er-lai--1l8b) (2026-12-31)
-- [Planning for Failure: Routing Support Tickets with ML When the AI Can Fail](https://dev.to/pmpdilshan/planning-for-failure-routing-support-tickets-with-ml-when-the-ai-can-fail-5e58) (2026-12-31)
+- [Build a cross-agency response workflow](https://dev.to/alexanderhollingsworth/build-a-cross-agency-response-workflow-4lfc) (2026-12-31)
+- [IT Support Technician in Canada in 2027: The $35 Median Is Not the Entry Wage](https://dev.to/simantdhakal/it-support-technician-in-canada-in-2027-the-35-median-is-not-the-entry-wage-5971) (2026-12-31)
+- [building an in-app notification service: a simpler knock and novu alternative](https://dev.to/atul_/building-an-in-app-notification-service-a-simpler-knock-and-novu-alternative-3a0a) (2026-12-31)
+- [I Built a Free Cloud GPU Cost Calculator Comparing 11 Providers (RunPod, Vast.ai, Clore.ai & More)](https://dev.to/itsparsa666/i-built-a-free-cloud-gpu-cost-calculator-comparing-11-providers-runpod-vastai-cloreai-more-e76) (2026-12-31)
+- [I Fed 110 December Tech Articles (1M Characters) Into Google Gemini Notebook—It Built a 2,257-Line Interactive Web App and a 5-Page Technical Manga](https://dev.to/pulsar-k/i-fed-110-december-tech-articles-1m-characters-into-google-gemini-notebook-it-built-a-2257-line-3ofc) (2026-12-31)
 
 </details>
 
 <details>
 <summary>✍️ Medium - Programming</summary>
 
-- [Automate Your Browser With Python’s Playwright Library](https://python.plainenglish.io/automate-your-browser-with-pythons-playwright-library-f624a896fdbf?source=rss------programming-5) (2026-12-31)
-- [Spring Boot @Cacheable Not Working? 6 Causes and How to Fix Each One](https://medium.com/@s.saru7072/spring-boot-cacheable-not-working-6-causes-and-how-to-fix-each-one-50a1c4d1a63c?source=rss------programming-5) (2026-12-31)
-- [7 Simple Coding Patterns That Solve Surprisingly Complex Problems](https://python.plainenglish.io/7-simple-coding-patterns-that-solve-surprisingly-complex-problems-080b69bf6ffb?source=rss------programming-5) (2026-12-31)
-- [How a Developer Earns $200K Working 5 Hours a Week (and Uses AI)](https://medium.com/@ohiokab0/how-a-developer-earns-200k-working-5-hours-a-week-and-uses-ai-d1cef2b56c6d?source=rss------programming-5) (2026-12-31)
-- [Inverting a Character Frequency Map in Python (Group Letters by Count)](https://medium.com/@geekycodes/inverting-a-character-frequency-map-in-python-group-letters-by-count-69b2958e6af8?source=rss------programming-5) (2026-12-31)
+- [Deployed Does Not Mean Live: I Open the Public URL Myself](https://medium.com/@ryan2076/deployed-does-not-mean-live-i-open-the-public-url-myself-02d42d6fcb57?source=rss------programming-5) (2026-12-31)
+- [Bloodshot: Just Hype or the Real Deal?](https://medium.com/@dimitrism/bloodshot-just-hype-or-the-real-deal-46af0e393476?source=rss------programming-5) (2026-12-31)
+- [Python Automation 2026 — Part 9: Secure Automation — Credentials, Permissions, and Safe Execution](https://abkarikari23.medium.com/python-automation-2026-part-9-secure-automation-credentials-permissions-and-safe-execution-cc8089add947?source=rss------programming-5) (2026-12-31)
+- [12 Free APIs Developers Can Build Surprisingly Cool Things With in 2027](https://medium.com/@Deep-concept/12-free-apis-developers-can-build-surprisingly-cool-things-with-in-2027-bff6d6f329b5?source=rss------programming-5) (2026-12-31)
+- [How Data Engineers Detect Bad Data:](https://medium.com/technology-hits/how-data-engineers-detect-bad-data-a52ef08c3555?source=rss------programming-5) (2026-12-31)
 
 </details>
 
@@ -579,33 +568,33 @@ https://www.twilio.com/en-us/blog/products/launches/secure-twilio-webhook-config
 <details>
 <summary>📊 Towards Data Science</summary>
 
+- [Train a 291M Science LLM From Scratch on a Laptop and $30 of GPUs](https://towardsdatascience.com/train-a-291m-science-llm-from-scratch-on-a-laptop-and-30-of-gpus/) (2026-12-31)
 - [LLM-Written Prolog Knowledge Bases Beat RAG, 0.968 F1 to 0.861](https://towardsdatascience.com/llm-written-prolog-knowledge-bases-beat-rag-0968-f1-to-0861/) (2026-12-30)
 - [Affine Transformations and Homography, Explained](https://towardsdatascience.com/affine-transformations-and-homography-explained/) (2026-12-30)
 - [A Grid Prompt Made Gemini Storyboard Shots 1.57x More Distinct](https://towardsdatascience.com/a-grid-prompt-made-gemini-storyboard-shots-157x-more-distinct/) (2026-12-29)
 - [Estimating the True Quality of Your AI Application With an Imperfect LLM Judge](https://towardsdatascience.com/estimating-the-true-quality-of-your-ai-application-with-an-imperfect-llm-judge/) (2026-12-29)
-- [Extraction Models vs. Cheap LLMs: What You Get for the Lower Price](https://towardsdatascience.com/extraction-models-vs-cheap-llms-what-you-get-for-the-lower-price/) (2026-12-28)
 
 </details>
 
 <details>
 <summary>📈 Analytics Vidhya</summary>
 
+- [Top 10 Most Downloaded Open-Weight Model Repositories of 2026](https://www.analyticsvidhya.com/blog/2026/12/top-open-weight-model-repositories-2026/) (2026-12-31)
 - [A Visual Guide to 8 RAG Architectures](https://www.analyticsvidhya.com/blog/2026/12/visual-guide-rag-architectures/) (2026-12-30)
 - [What Is PixelRAG and How Does It Work?](https://www.analyticsvidhya.com/blog/2026/12/understanding-pixelrag-retrieval-augmented-generation/) (2026-12-29)
 - [10 Most Downloaded Hugging Face Datasets Created in 2026](https://www.analyticsvidhya.com/blog/2026/12/most-downloaded-hugging-face-datasets-2/) (2026-12-28)
 - [Claude Opus 5.6 and Sonnet 5.6: Same Price, Much Better Eyes](https://www.analyticsvidhya.com/blog/2026/12/claude-opus-sonnet-5-6-review/) (2026-12-25)
-- [Promptfoo in Action: Catching Prompt Injection Before It Reaches Production](https://www.analyticsvidhya.com/blog/2026/12/promptfoo-ai-expense-approver-hack/) (2026-12-24)
 
 </details>
 
 <details>
 <summary>💎 KDnuggets</summary>
 
+- [Claude Code, AI Engineering, and Python: The 10 Most-Read KDnuggets Articles of 2026](https://www.kdnuggets.com/claude-code-ai-engineering-and-python-the-10-most-read-kdnuggets-articles-of-2026) (2026-12-31)
 - [The 2027 Tech Stack for Vibe Coding](https://www.kdnuggets.com/the-2027-tech-stack-for-vibe-coding) (2026-12-30)
 - [The Prompt Engineering Toolkit Every Data Scientist Needs in 2026](https://www.kdnuggets.com/the-prompt-engineering-toolkit-every-data-scientist-needs-in-2026) (2026-12-30)
 - [The 10 GitHub Repositories That Defined 2026 (and Are Still Worth Starring)](https://www.kdnuggets.com/the-10-github-repositories-that-defined-2026-and-are-still-worth-starring) (2026-12-29)
 - [5 Open-Source Tools to Debug and Monitor AI Agents](https://www.kdnuggets.com/5-open-source-tools-to-debug-and-monitor-ai-agents) (2026-12-28)
-- [12 New Python Libraries You Need to Try in 2027](https://www.kdnuggets.com/12-new-python-libraries-you-need-to-try-in-2027) (2026-12-26)
 
 </details>
 
@@ -628,17 +617,6 @@ https://www.twilio.com/en-us/blog/products/launches/secure-twilio-webhook-config
 - [Distill Hiatus](https://distill.pub/2021/distill-hiatus) (2021-07-02)
 - [Adversarial Reprogramming of Neural Cellular Automata](https://distill.pub/selforg/2021/adversarial) (2021-05-06)
 - [Weight Banding](https://distill.pub/2020/circuits/weight-banding) (2021-04-08)
-
-</details>
-
-<details>
-<summary>🧠 DeepMind Blog</summary>
-
-- [Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/) (2026-12-27)
-- [Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/) (2026-12-22)
-- [Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1](https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/) (2026-12-16)
-- [Advancing frontier cyber defense with Gemini Titanium](https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/) (2026-12-16)
-- [Lyria 4: Evolving music generation into co-production](https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/) (2026-12-15)
 
 </details>
 <!-- BLOG-POST-LIST:END -->
