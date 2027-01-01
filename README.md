@@ -9,11 +9,11 @@
 <details>
 <summary>💻 Hacker News</summary>
 
-- [Open Problems in History](https://historyproblems.com/about) (2026-12-31)
-- [Honest errors or fraud? AI audits of scientific papers raise host of questions](https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions) (2026-12-31)
-- [Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]](https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf) (2026-12-31)
-- [Fil-C Forks](https://fil-c.org/forks) (2026-12-31)
-- [Opus 5.6 refuses to engage in jokes about Anthropic or Dario](https://twitter.com/thdxr/status/2138493207973376212) (2026-12-31)
+- [I, Robot – part 10: The Avoidable Conflict (2012)](http://philosophicalasides.blogspot.com/2012/12/i-robot-part-10-evitable-conflict.html) (2027-01-01)
+- [The Joy of Kintsugi](https://www.autodidacts.io/the-joy-of-kintsugi/) (2027-01-01)
+- [The Rest Is Noise](https://blog.coredump.cx/p/the-rest-is-noise) (2027-01-01)
+- [Keeping SSH keys off my laptop](https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/) (2027-01-01)
+- [The $25B Eigenvector (2006) [pdf]](https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf) (2027-01-01)
 
 </details>
 
@@ -75,22 +75,22 @@
 <details>
 <summary>👨‍💻 Dev.to</summary>
 
-- [I built a mail client that groups similar emails](https://dev.to/inanoniloquent/i-built-a-mail-client-that-groups-similar-emails-4ch2) (2026-12-31)
-- [How to use Docker Compose secrets when Node doesn't run as root](https://dev.to/fullstackschool/how-to-use-docker-compose-secrets-when-node-doesnt-run-as-root-43hh) (2026-12-31)
-- [Website Hosting Checklist for New Bloggers](https://dev.to/geekblender/website-hosting-checklist-for-new-bloggers-4ik5) (2026-12-31)
-- [Microsoft's 15 AI Warnings for 2027 vs Its $45.2B Data-Center Ledger: Safety Alarm or Tollbooth?](https://dev.to/turodo100/microsofts-15-ai-warnings-for-2027-vs-its-452b-data-center-ledger-safety-alarm-or-tollbooth-3mof) (2026-12-31)
-- [¡Feliz 2027! ¿Damos otra vuelta?](https://dev.to/danieljsaldana/feliz-2027-damos-otra-vuelta-4ndk) (2026-12-31)
+- [One Enabled Flag, Two Lists: Hand-Checking a Missing Model](https://dev.to/tariqhassan494/one-enabled-flag-two-lists-hand-checking-a-missing-model-8b0) (2027-01-01)
+- [Publishing LLM-Translated Technical Documents with mdBook](https://dev.to/ehottl/publishing-llm-translated-technical-documents-with-mdbook-2nnc) (2027-01-01)
+- [Preconnecting to Third-Party Domains to Speed Up a Page](https://dev.to/hiba_e/preconnecting-to-third-party-domains-to-speed-up-a-page-4d7b) (2027-01-01)
+- [River-1-Base Open Weights: 2.66T MoE Private Deploy Reality Check](https://dev.to/antarstack/river-1-base-open-weights-266t-moe-private-deploy-reality-check-2dgj) (2027-01-01)
+- [Open Doors 2026 — Indian Master's Students in the US Fell 34%](https://dev.to/skills101india/open-doors-2026-indian-masters-students-in-the-us-fell-34-cc0) (2027-01-01)
 
 </details>
 
 <details>
 <summary>✍️ Medium - Programming</summary>
 
-- [Save the Conflict. Cut the Silent Success.](https://medium.com/@OussamaBuilds/save-the-conflict-cut-the-silent-success-6dc1000f81ef?source=rss------programming-5) (2026-12-31)
-- [Creating a Build Mode for Spawning Actors — Unreal Engine](https://racerzstudios.medium.com/creating-a-build-mode-for-spawning-actors-unreal-engine-77823725d894?source=rss------programming-5) (2026-12-31)
-- [7 Simple Coding Patterns That Are Becoming More Valuable in 2027](https://medium.com/skillstuff/7-simple-coding-patterns-that-are-becoming-more-valuable-in-2027-da9d36ad9879?source=rss------programming-5) (2026-12-31)
-- [Use AI Better Than 99% of Vibe Coders (3 Skills That Catch Real Bugs)](https://divadsanders.medium.com/use-ai-better-than-99-of-vibe-coders-3-skills-that-catch-real-bugs-2f28b38186f0?source=rss------programming-5) (2026-12-31)
-- [Stop Storing Files in Your Database: Using ImageKit as Blob Storage with Express and Multer](https://medium.com/@aashishgupta.dev2001/stop-storing-files-in-your-database-using-imagekit-as-blob-storage-with-express-and-multer-a49dd1b470da?source=rss------programming-5) (2026-12-31)
+- [Your P-256 Keys Now Have a Deadline](https://awstip.com/your-p-256-keys-now-have-a-deadline-1a4283f47516?source=rss------programming-5) (2027-01-01)
+- [git diff vs git diff --staged: Which One Ships?](https://medium.com/@developeryusuf/git-diff-vs-git-diff-staged-which-one-ships-3366bef8752c?source=rss------programming-5) (2027-01-01)
+- [Greedy and Lazy: Why .* Grabs More Than You Meant](https://yantrakit.medium.com/greedy-and-lazy-why-grabs-more-than-you-meant-5fe0a8bd1e98?source=rss------programming-5) (2027-01-01)
+- [Unix Epoch 1970: Why Your Computer Thinks Time Started in 1970](https://the-architect-ds.medium.com/unix-epoch-1970-why-your-computer-thinks-time-started-in-1970-8f5743828291?source=rss------programming-5) (2027-01-01)
+- [Lean Context, Programmable Video & Humanoids With Real Jobs](https://jhparmar.medium.com/lean-context-programmable-video-humanoids-with-real-jobs-a74aa077db47?source=rss------programming-5) (2027-01-01)
 
 </details>
 
@@ -196,11 +196,11 @@
 <details>
 <summary>☸️ Kubernetes Blog</summary>
 
+- [Kubernetes v1.38: Reporting Node Drain Progress](https://kubernetes.io/blog/2026/12/31/kubernetes-v1-38-kubectl-drain-node-conditions/) (2026-12-31)
 - [Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations](https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/) (2026-12-29)
 - [Kubernetes v1.38: Per-Pod PID Limits in Alpha](https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/) (2026-12-23)
 - [Kubernetes v1.38: Seccomp profiles from OCI registries (alpha)](https://kubernetes.io/blog/2026/12/22/kubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha/) (2026-12-22)
 - [Kubernetes v1.38: kubectl user preferences (kuberc) are now stable](https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable/) (2026-12-21)
-- [Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files](https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/) (2026-12-18)
 
 </details>
 
