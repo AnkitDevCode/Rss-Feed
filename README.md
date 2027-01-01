@@ -9,44 +9,44 @@
 <details>
 <summary>💻 Hacker News</summary>
 
-- [I, Robot – part 10: The Avoidable Conflict (2012)](http://philosophicalasides.blogspot.com/2012/12/i-robot-part-10-evitable-conflict.html) (2027-01-01)
-- [The Joy of Kintsugi](https://www.autodidacts.io/the-joy-of-kintsugi/) (2027-01-01)
-- [The Rest Is Noise](https://blog.coredump.cx/p/the-rest-is-noise) (2027-01-01)
-- [Keeping SSH keys off my laptop](https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/) (2027-01-01)
-- [The $25B Eigenvector (2006) [pdf]](https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf) (2027-01-01)
+- [localhost has automatic subdomains](https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/) (2027-01-01)
+- [How not to release historic source code (2024)](https://www.os2museum.com/wp/how-not-to-release-historic-source-code/) (2027-01-01)
+- [Tell HN: You can't ever change your Anthropic email](https://news.ycombinator.com/item?id=51145835) (2027-01-01)
+- [Show HN: I built a local-first typesetting studio, Manicule](https://vnymay.github.io/Manicule/) (2027-01-01)
+- [Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling](https://github.com/ianchitdas/Cadence) (2027-01-01)
 
 </details>
 
 <details>
 <summary>📱 The Verge</summary>
 
+- [Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain](https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein) (2027-01-01)
+- [Meet the new tech laws of 2027](https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027) (2027-01-01)
+- [What to expect at CES 2027](https://www.theverge.com/tech/1063871/ces-2027-what-to-expect) (2027-01-01)
 - [What made California storms bad enough to postpone the Rose Parade](https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year) (2026-12-31)
 - [2026: a year in art on The Verge](https://www.theverge.com/tech/1063368/art-2026-best) (2026-12-31)
-- [2026’s biggest power play](https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids) (2026-12-31)
-- [Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas](https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas) (2026-12-31)
-- [The EPA won’t pull the plug on its online archive just yet](https://www.theverge.com/policy/1063798/epa-web-archive-delay) (2026-12-30)
 
 </details>
 
 <details>
 <summary>🔬 Ars Technica</summary>
 
+- [Disney rings in the new year with full trailer for Ahsoka S2](https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/) (2027-01-01)
+- [Strange prehistoric squid was the chunkiest of its kind](https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/) (2027-01-01)
+- [Physical AI’s big year came with warning signs of a possible slowdown](https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/) (2027-01-01)
 - [Amazon's “indigenous breads,” thought to be a fungus, were actually bread](https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/) (2026-12-31)
 - [The best cars Ars Technica drove in 2026](https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/) (2026-12-31)
-- [Do drummers face higher death risk? An analysis of the Spinal Tap curse](https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/) (2026-12-30)
-- [The Trump Administration doesn't have a science policy; it has four](https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/) (2026-12-30)
-- [Customers paid the price for smart gadget companies’ growing pains in 2026](https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/) (2026-12-30)
 
 </details>
 
 <details>
 <summary>🎓 MIT Technology Review</summary>
 
+- [Until breathing feels good](https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/) (2027-01-01)
 - [How Copenhagen charts a path forward for clean shipping](https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/) (2026-12-31)
 - [Job titles of the future: Neural implant trainer](https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/) (2026-12-30)
 - [Here are the climate highs and lows of 2026](https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/) (2026-12-30)
 - [Roundtables: Unveiling the 10 Breakthrough Technologies of 2027](https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/) (2026-12-30)
-- [How will we know when we’ve found life beyond Earth?](https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/) (2026-12-29)
 
 </details>
 
@@ -64,33 +64,33 @@
 <details>
 <summary>📚 Stack Overflow Blog</summary>
 
+- [Engineering coffee orders over GraphQL](https://stackoverflow.blog/2027/01/01/engineering-coffee-orders-over-graphql/) (2027-01-01)
 - [Why demand for code is infinite: How AI creates more developer jobs](https://stackoverflow.blog/2026/12/31/why-demand-for-code-is-infinite-how-ai-creates-more-developer-jobs/) (2026-12-31)
 - [Building shared coding guidelines for AI (and people too)](https://stackoverflow.blog/2026/12/30/coding-guidelines-for-ai-agents-and-people-too/) (2026-12-30)
 - [The results of the 2026 Developer Survey are here!](https://stackoverflow.blog/2026/12/29/the-results-of-the-2026-developer-survey-are-here/) (2026-12-29)
 - [What about Bob? The coding agent with governance baked in](https://stackoverflow.blog/2026/12/29/what-about-bob-the-coding-agent-with-governance-baked-in/) (2026-12-29)
-- [Is that allowed? Authentication and authorization in Model Context Protocol](https://stackoverflow.blog/2026/12/28/is-that-allowed-authentication-and-authorization-in-model-context-protocol/) (2026-12-28)
 
 </details>
 
 <details>
 <summary>👨‍💻 Dev.to</summary>
 
-- [One Enabled Flag, Two Lists: Hand-Checking a Missing Model](https://dev.to/tariqhassan494/one-enabled-flag-two-lists-hand-checking-a-missing-model-8b0) (2027-01-01)
-- [Publishing LLM-Translated Technical Documents with mdBook](https://dev.to/ehottl/publishing-llm-translated-technical-documents-with-mdbook-2nnc) (2027-01-01)
-- [Preconnecting to Third-Party Domains to Speed Up a Page](https://dev.to/hiba_e/preconnecting-to-third-party-domains-to-speed-up-a-page-4d7b) (2027-01-01)
-- [River-1-Base Open Weights: 2.66T MoE Private Deploy Reality Check](https://dev.to/antarstack/river-1-base-open-weights-266t-moe-private-deploy-reality-check-2dgj) (2027-01-01)
-- [Open Doors 2026 — Indian Master's Students in the US Fell 34%](https://dev.to/skills101india/open-doors-2026-indian-masters-students-in-the-us-fell-34-cc0) (2027-01-01)
+- [148,003 Coding Agent Trials Across 29 Harnesses: Same LLM Weights, 39.8-Point Accuracy Swing, and an 11.7x Cost Gap](https://dev.to/boobytestudio/148003-coding-agent-trials-across-29-harnesses-same-llm-weights-398-point-accuracy-swing-and-418p) (2027-01-01)
+- [Did That Invoice Send Twice? Safe Retries for Workflow Automation in Python](https://dev.to/apexcoredigital/did-that-invoice-send-twice-safe-retries-for-workflow-automation-in-python-26fj) (2027-01-01)
+- [Filtering fake steps with the Android step sensor](https://dev.to/sunil_kumar_ab386c41cb9a3/filtering-fake-steps-with-the-android-step-sensor-4p10) (2027-01-01)
+- [From 9 to 4 seconds: how we reworked LLM fallback](https://dev.to/easyroute/from-9-to-4-seconds-how-we-reworked-llm-fallback-4m91) (2027-01-01)
+- [I Have 490 Passing Tests. I Still Pay to Test My AI SDK.](https://dev.to/ahammednibras8/i-have-490-passing-tests-i-still-pay-to-test-my-ai-sdk-34b4) (2027-01-01)
 
 </details>
 
 <details>
 <summary>✍️ Medium - Programming</summary>
 
-- [Your P-256 Keys Now Have a Deadline](https://awstip.com/your-p-256-keys-now-have-a-deadline-1a4283f47516?source=rss------programming-5) (2027-01-01)
-- [git diff vs git diff --staged: Which One Ships?](https://medium.com/@developeryusuf/git-diff-vs-git-diff-staged-which-one-ships-3366bef8752c?source=rss------programming-5) (2027-01-01)
-- [Greedy and Lazy: Why .* Grabs More Than You Meant](https://yantrakit.medium.com/greedy-and-lazy-why-grabs-more-than-you-meant-5fe0a8bd1e98?source=rss------programming-5) (2027-01-01)
-- [Unix Epoch 1970: Why Your Computer Thinks Time Started in 1970](https://the-architect-ds.medium.com/unix-epoch-1970-why-your-computer-thinks-time-started-in-1970-8f5743828291?source=rss------programming-5) (2027-01-01)
-- [Lean Context, Programmable Video & Humanoids With Real Jobs](https://jhparmar.medium.com/lean-context-programmable-video-humanoids-with-real-jobs-a74aa077db47?source=rss------programming-5) (2027-01-01)
+- [10 GitHub Projects That Are Seriously Weird but Surprisingly Useful](https://python.plainenglish.io/10-github-projects-that-are-seriously-weird-but-surprisingly-useful-2dfc3d61c8dd?source=rss------programming-5) (2027-01-01)
+- [10 Open-Source Projects That Make AI Agents Smarter](https://python.plainenglish.io/10-open-source-projects-that-make-ai-agents-smarter-73f9471c00a8?source=rss------programming-5) (2027-01-01)
+- [Developer Job Ads Fell 68% When AI Could Only Work 4 Minutes. So What Will 2027 Do to Us?](https://javascript.plainenglish.io/developer-job-ads-fell-68-when-ai-could-only-work-4-minutes-so-what-will-2027-do-to-us-c6f994d907dd?source=rss------programming-5) (2027-01-01)
+- [10 Tools That Make AI Coding Agents More Reliable](https://python.plainenglish.io/10-tools-that-make-ai-coding-agents-more-reliable-f904d2986a8f?source=rss------programming-5) (2027-01-01)
+- [The Hidden Cost of AI Coding: Why Faster Development Doesn’t Always Mean Better Software](https://python.plainenglish.io/the-hidden-cost-of-ai-coding-why-faster-development-doesnt-always-mean-better-software-81ab5e59bd79?source=rss------programming-5) (2027-01-01)
 
 </details>
 
@@ -579,22 +579,22 @@ https://www.twilio.com/en-us/blog/products/launches/secure-twilio-webhook-config
 <details>
 <summary>📊 Towards Data Science</summary>
 
+- [3 Claude Skills Every Data Scientist Needs in 2027](https://towardsdatascience.com/3-claude-skills-every-data-scientist-needs-in-2027/) (2027-01-01)
 - [Train a 291M Science LLM From Scratch on a Laptop and $30 of GPUs](https://towardsdatascience.com/train-a-291m-science-llm-from-scratch-on-a-laptop-and-30-of-gpus/) (2026-12-31)
 - [LLM-Written Prolog Knowledge Bases Beat RAG, 0.968 F1 to 0.861](https://towardsdatascience.com/llm-written-prolog-knowledge-bases-beat-rag-0968-f1-to-0861/) (2026-12-30)
 - [Affine Transformations and Homography, Explained](https://towardsdatascience.com/affine-transformations-and-homography-explained/) (2026-12-30)
 - [A Grid Prompt Made Gemini Storyboard Shots 1.57x More Distinct](https://towardsdatascience.com/a-grid-prompt-made-gemini-storyboard-shots-157x-more-distinct/) (2026-12-29)
-- [Estimating the True Quality of Your AI Application With an Imperfect LLM Judge](https://towardsdatascience.com/estimating-the-true-quality-of-your-ai-application-with-an-imperfect-llm-judge/) (2026-12-29)
 
 </details>
 
 <details>
 <summary>📈 Analytics Vidhya</summary>
 
+- [10 Popular Frontier AI Models of 2026 and Their Real-World Usage](https://www.analyticsvidhya.com/blog/2027/01/popular-frontier-ai-models-2026/) (2027-01-01)
 - [Top 10 Most Downloaded Open-Weight Model Repositories of 2026](https://www.analyticsvidhya.com/blog/2026/12/top-open-weight-model-repositories-2026/) (2026-12-31)
 - [A Visual Guide to 8 RAG Architectures](https://www.analyticsvidhya.com/blog/2026/12/visual-guide-rag-architectures/) (2026-12-30)
 - [What Is PixelRAG and How Does It Work?](https://www.analyticsvidhya.com/blog/2026/12/understanding-pixelrag-retrieval-augmented-generation/) (2026-12-29)
 - [10 Most Downloaded Hugging Face Datasets Created in 2026](https://www.analyticsvidhya.com/blog/2026/12/most-downloaded-hugging-face-datasets-2/) (2026-12-28)
-- [Claude Opus 5.6 and Sonnet 5.6: Same Price, Much Better Eyes](https://www.analyticsvidhya.com/blog/2026/12/claude-opus-sonnet-5-6-review/) (2026-12-25)
 
 </details>
 
