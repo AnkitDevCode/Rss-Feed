@@ -9,33 +9,33 @@
 <details>
 <summary>💻 Hacker News</summary>
 
-- [localhost has automatic subdomains](https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/) (2027-01-01)
-- [How not to release historic source code (2024)](https://www.os2museum.com/wp/how-not-to-release-historic-source-code/) (2027-01-01)
-- [Tell HN: You can't ever change your Anthropic email](https://news.ycombinator.com/item?id=51145835) (2027-01-01)
-- [Show HN: I built a local-first typesetting studio, Manicule](https://vnymay.github.io/Manicule/) (2027-01-01)
-- [Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling](https://github.com/ianchitdas/Cadence) (2027-01-01)
+- [Is there anything left in the dream of cold fusion?](https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/) (2027-01-01)
+- [Weirdstuff Warehouse Reopens](https://weirdstuff.com/) (2027-01-01)
+- [Helios (YC F26) Is Hiring a Founding Engineer in Boston](https://www.heliosinc.ai/engineer) (2027-01-01)
+- [Detecting speech without AI in just 18 KiB of C](https://arxiv.org/abs/2612.49265) (2027-01-01)
+- [The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader](https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/) (2027-01-01)
 
 </details>
 
 <details>
 <summary>📱 The Verge</summary>
 
+- [Plaud says a hacker may have accessed your private recordings and conversations](https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder) (2027-01-01)
+- [Google raises Pixel 11 prices by up to $350](https://www.theverge.com/tech/1063999/google-pixel-11-price-hike) (2027-01-01)
+- [Anthropic says it ‘unintentionally’ sent chat and location data to a third party](https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift) (2027-01-01)
 - [Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain](https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein) (2027-01-01)
 - [Meet the new tech laws of 2027](https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027) (2027-01-01)
-- [What to expect at CES 2027](https://www.theverge.com/tech/1063871/ces-2027-what-to-expect) (2027-01-01)
-- [What made California storms bad enough to postpone the Rose Parade](https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year) (2026-12-31)
-- [2026: a year in art on The Verge](https://www.theverge.com/tech/1063368/art-2026-best) (2026-12-31)
 
 </details>
 
 <details>
 <summary>🔬 Ars Technica</summary>
 
+- [Exotic quantum vortexes can be modeled with soap bubbles](https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/) (2027-01-01)
+- [Bacterial debris can reset cells' internal clocks](https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/) (2027-01-01)
+- [Meet the NSA's top secret hidden figures: the Queens of Code](https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/) (2027-01-01)
 - [Disney rings in the new year with full trailer for Ahsoka S2](https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/) (2027-01-01)
 - [Strange prehistoric squid was the chunkiest of its kind](https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/) (2027-01-01)
-- [Physical AI’s big year came with warning signs of a possible slowdown](https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/) (2027-01-01)
-- [Amazon's “indigenous breads,” thought to be a fungus, were actually bread](https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/) (2026-12-31)
-- [The best cars Ars Technica drove in 2026](https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/) (2026-12-31)
 
 </details>
 
@@ -64,33 +64,33 @@
 <details>
 <summary>📚 Stack Overflow Blog</summary>
 
+- [No Dumb Questions: What is an MCP server and why do I care?](https://stackoverflow.blog/2027/01/01/no-dumb-questions-mcp/) (2027-01-01)
 - [Engineering coffee orders over GraphQL](https://stackoverflow.blog/2027/01/01/engineering-coffee-orders-over-graphql/) (2027-01-01)
 - [Why demand for code is infinite: How AI creates more developer jobs](https://stackoverflow.blog/2026/12/31/why-demand-for-code-is-infinite-how-ai-creates-more-developer-jobs/) (2026-12-31)
 - [Building shared coding guidelines for AI (and people too)](https://stackoverflow.blog/2026/12/30/coding-guidelines-for-ai-agents-and-people-too/) (2026-12-30)
 - [The results of the 2026 Developer Survey are here!](https://stackoverflow.blog/2026/12/29/the-results-of-the-2026-developer-survey-are-here/) (2026-12-29)
-- [What about Bob? The coding agent with governance baked in](https://stackoverflow.blog/2026/12/29/what-about-bob-the-coding-agent-with-governance-baked-in/) (2026-12-29)
 
 </details>
 
 <details>
 <summary>👨‍💻 Dev.to</summary>
 
-- [148,003 Coding Agent Trials Across 29 Harnesses: Same LLM Weights, 39.8-Point Accuracy Swing, and an 11.7x Cost Gap](https://dev.to/boobytestudio/148003-coding-agent-trials-across-29-harnesses-same-llm-weights-398-point-accuracy-swing-and-418p) (2027-01-01)
-- [Did That Invoice Send Twice? Safe Retries for Workflow Automation in Python](https://dev.to/apexcoredigital/did-that-invoice-send-twice-safe-retries-for-workflow-automation-in-python-26fj) (2027-01-01)
-- [Filtering fake steps with the Android step sensor](https://dev.to/sunil_kumar_ab386c41cb9a3/filtering-fake-steps-with-the-android-step-sensor-4p10) (2027-01-01)
-- [From 9 to 4 seconds: how we reworked LLM fallback](https://dev.to/easyroute/from-9-to-4-seconds-how-we-reworked-llm-fallback-4m91) (2027-01-01)
-- [I Have 490 Passing Tests. I Still Pay to Test My AI SDK.](https://dev.to/ahammednibras8/i-have-490-passing-tests-i-still-pay-to-test-my-ai-sdk-34b4) (2027-01-01)
+- [How to Record User Consent Preferences in SaaS Settings — Permission Ownership Explained](https://dev.to/calderhayes9638/how-to-record-user-consent-preferences-in-saas-settings-permission-ownership-explained-9ob) (2027-01-01)
+- [CVE-2026-162911: Distinguish the Caller-ID Risk From Other SIP Paths](https://dev.to/fredericktolliver/cve-2026-162911-distinguish-the-caller-id-risk-from-other-sip-paths-17p6) (2027-01-01)
+- [Save the Disagreement. Cut the Duplicate: A Practical CRM Deduplication Checklist](https://dev.to/oussamabuilds/save-the-disagreement-cut-the-duplicate-a-practical-crm-deduplication-checklist-2i00) (2027-01-01)
+- [7 settings your compose.yaml is missing on a home server](https://dev.to/max_homelab/7-settings-your-composeyaml-is-missing-on-a-home-server-35gh) (2027-01-01)
+- [Why a Small Code Completion Can Consume Thousands of Tokens](https://dev.to/mtbdorion/why-a-small-code-completion-can-consume-thousands-of-tokens-2894) (2027-01-01)
 
 </details>
 
 <details>
 <summary>✍️ Medium - Programming</summary>
 
-- [10 GitHub Projects That Are Seriously Weird but Surprisingly Useful](https://python.plainenglish.io/10-github-projects-that-are-seriously-weird-but-surprisingly-useful-2dfc3d61c8dd?source=rss------programming-5) (2027-01-01)
-- [10 Open-Source Projects That Make AI Agents Smarter](https://python.plainenglish.io/10-open-source-projects-that-make-ai-agents-smarter-73f9471c00a8?source=rss------programming-5) (2027-01-01)
-- [Developer Job Ads Fell 68% When AI Could Only Work 4 Minutes. So What Will 2027 Do to Us?](https://javascript.plainenglish.io/developer-job-ads-fell-68-when-ai-could-only-work-4-minutes-so-what-will-2027-do-to-us-c6f994d907dd?source=rss------programming-5) (2027-01-01)
-- [10 Tools That Make AI Coding Agents More Reliable](https://python.plainenglish.io/10-tools-that-make-ai-coding-agents-more-reliable-f904d2986a8f?source=rss------programming-5) (2027-01-01)
-- [The Hidden Cost of AI Coding: Why Faster Development Doesn’t Always Mean Better Software](https://python.plainenglish.io/the-hidden-cost-of-ai-coding-why-faster-development-doesnt-always-mean-better-software-81ab5e59bd79?source=rss------programming-5) (2027-01-01)
+- [Save the Disagreement. Cut the Duplicate.](https://medium.com/@OussamaBuilds/save-the-disagreement-cut-the-duplicate-0a99481d1670?source=rss------programming-5) (2027-01-01)
+- [I Can Code](https://medium.com/@godsongreatokezie/i-can-code-754f5ee56e8f?source=rss------programming-5) (2027-01-01)
+- [AI Can Write the Code. You Still Have to Answer for It.](https://medium.com/@highsongs2020/ai-can-write-the-code-you-still-have-to-answer-for-it-2988ea3fd10f?source=rss------programming-5) (2027-01-01)
+- [Used Mac, Refurbished Mac, or New Mac for AI: Which Saves the Most?](https://medium.com/@rothyyorn999/used-mac-refurbished-mac-or-new-mac-for-ai-which-saves-the-most-921ecfe509d5?source=rss------programming-5) (2027-01-01)
+- [She Was the Fastest Developer on the Team. Then Someone Asked What Line 14 Did.](https://medium.com/engineering-playbook/she-was-the-fastest-developer-on-the-team-then-someone-asked-what-line-14-did-4a43d211fea7?source=rss------programming-5) (2027-01-01)
 
 </details>
 
@@ -350,11 +350,11 @@
 <details>
 <summary>▲ Vercel Blog</summary>
 
+- [River-1-Base now available on AI Gateway](https://vercel.com/changelog/river-1-base-now-available-on-ai-gateway) (2027-01-01)
 - [Kimi K3.2 Flash now available on Audited ZDR in AI Gateway](https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-audited-zdr-in-ai-gateway) (2026-12-30)
 - [Vercel’s response to the NSA guidance on post-quantum cryptography](https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography) (2026-12-30)
 - [Auto Routing is now available on AI Gateway](https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway) (2026-12-26)
 - [Kimi K3.2 Flash now available on AI Gateway](https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway) (2026-12-25)
-- [GLM 5.4 from Z.ai is now available on Vercel Token Pass](https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass) (2026-12-24)
 
 </details>
 
@@ -568,7 +568,7 @@ https://www.twilio.com/en-us/blog/products/launches/secure-twilio-webhook-config
 <details>
 <summary>🤗 Hugging Face</summary>
 
-- [Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data](https://huggingface.co/blog/agentic-resource-discovery) (2026-12-30)
+- [Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data](https://huggingface.co/blog/agentic-resource-discovery) (2026-12-31)
 - [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) (2026-12-21)
 - [From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck) (2026-12-21)
 - [The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level](https://huggingface.co/blog/qwen4-harness-adapters) (2026-12-18)
