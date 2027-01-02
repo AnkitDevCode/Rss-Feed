@@ -9,11 +9,11 @@
 <details>
 <summary>💻 Hacker News</summary>
 
-- [Stewart Brand has died](https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html) (2027-01-02)
-- [174 new Polymarket accounts bet 18.6x normal before the Iran strike](https://www.petervijeh.com/projects/iran-strike) (2027-01-02)
-- [2026 in LLMs: The year of tools in a loop](https://simonwillison.net/2027/Jan/1/2026-in-llms/) (2027-01-02)
-- [OpenAudible has been discontinued](https://openaudible.org/) (2027-01-02)
-- [Outperforming Rust's HashMap with 300 Lines of C](https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/) (2027-01-01)
+- [3D cutaway of the USS Enterprise (NCC-1701-D)](https://42-decks.vercel.app/) (2027-01-02)
+- [Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie](https://data.pewdiepie.com/) (2027-01-02)
+- [Teaching Novice Computing and Programming in the Agentic AI Era](https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/) (2027-01-02)
+- [Maple Mono 8: open-source rounded monospace font with variable weight](https://font.subf.dev/?v=8) (2027-01-02)
+- [Blood language: More sweat and tears than proper benchmarking](https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1) (2027-01-02)
 
 </details>
 
@@ -75,22 +75,22 @@
 <details>
 <summary>👨‍💻 Dev.to</summary>
 
-- [Why a POST Becomes a GET After a 302 Redirect but Keeps Its Body After a 307](https://dev.to/aikotanaka26/why-a-post-becomes-a-get-after-a-302-redirect-but-keeps-its-body-after-a-307-1kj5) (2027-01-02)
-- [Stop guessing why your code is wrong: debug it in VS Code](https://dev.to/sodhuumendsanaaoss/stop-guessing-why-your-code-is-wrong-debug-it-in-vs-code-2f15) (2027-01-02)
-- [Price AI Video by the Usable Second, Not by the Run](https://dev.to/tdjiwhmoznae/price-ai-video-by-the-usable-second-not-by-the-run-11jb) (2027-01-02)
-- [How to download all your Stripe invoices for your accountant](https://dev.to/wobbl/how-to-download-all-your-stripe-invoices-for-your-accountant-449p) (2027-01-02)
-- [AlmaLinux vs Rocky Linux for a hosting server](https://dev.to/fleatly/almalinux-vs-rocky-linux-for-a-hosting-server-18a0) (2027-01-02)
+- ["The Kongsberg Cut: Why Control Gates Should Wring Together Like Steel Gauge Blocks, Not Drift on Floats".](https://dev.to/marius0of1/the-kongsberg-cut-why-control-gates-should-wring-together-like-steel-gauge-blocks-not-drift-54a0) (2027-01-02)
+- [How We Built a Fast Browser 3D Custom Hat Studio & Tech Pack PDF Builder on Shopify (Zero App Bloat)](https://dev.to/hatsourcing/how-we-built-a-fast-browser-3d-custom-hat-studio-tech-pack-pdf-builder-on-shopify-zero-app-bloat-5c82) (2027-01-02)
+- [How I Built a 100% Client-Side, Privacy-First 2027 Personal Year Calculator (Zero PII in Share URLs, .ics Export & Canvas Wallpapers)](https://dev.to/lilou_lilou_09ddbcc1b9aef/how-i-built-a-100-client-side-privacy-first-2027-personal-year-calculator-zero-pii-in-share-2egn) (2027-01-02)
+- [Databasus is now AI-native: MCP and REST API access for AI agents to backup PostgreSQL](https://dev.to/rostislav_dugin/databasus-is-now-ai-native-mcp-and-rest-api-access-for-ai-agents-to-backup-postgresql-olg) (2027-01-02)
+- [Anyone else making a daily puzzle for the Fresh Batch jam?](https://dev.to/eva_53/anyone-else-making-a-daily-puzzle-for-the-fresh-batch-jam-4b5d) (2027-01-02)
 
 </details>
 
 <details>
 <summary>✍️ Medium - Programming</summary>
 
-- [How to Create a Binary Fractal Tree in Python Using Turtle](https://medium.com/@codequest4/how-to-create-a-binary-fractal-tree-in-python-using-turtle-c6b06abf50e7?source=rss------programming-5) (2027-01-02)
-- [Playwright Python: Top 100 Interview Questions and Answers with REST API Testing — Complete SDET…](https://medium.com/@himanshuai/playwright-python-top-100-interview-questions-and-answers-with-rest-api-testing-complete-sdet-d76c3e3682e5?source=rss------programming-5) (2027-01-02)
-- [Five Deadlines Between January 2 and 4: Perplexity Credits, Devin, Claude, Vercel and Steam](https://medium.com/@barmyfieldnotes/five-deadlines-between-january-2-and-4-perplexity-credits-devin-claude-vercel-and-steam-3bca40ab62ef?source=rss------programming-5) (2027-01-02)
-- [Agent Memory in AI: How It Makes AI Agents Smarter, More Personal, and More Powerful](https://medium.com/@maiksasabh/agent-memory-in-ai-how-it-makes-ai-agents-smarter-more-personal-and-more-powerful-952a8a0ec4e6?source=rss------programming-5) (2027-01-02)
-- [7 Claude Code Habits That Will Save You Hours in 2027](https://suhailroushan.medium.com/7-claude-code-habits-that-will-save-you-hours-in-2027-b5ed1c4298c3?source=rss------programming-5) (2027-01-02)
+- [Flutter’s “Infinity or NaN toInt” Error Starts With a Zero](https://ahmadmukhtiardev.medium.com/flutters-infinity-or-nan-toint-error-starts-with-a-zero-f1c2744367eb?source=rss------programming-5) (2027-01-02)
+- [Copilot Now Runs Inside Xcode](https://medium.com/@tl77/copilot-now-runs-inside-xcode-1578f30a2a11?source=rss------programming-5) (2027-01-02)
+- [Go encoding/json v2 Is Official. Could Your API Break?](https://medium.com/@backendbyeli/go-encoding-json-v2-is-official-could-your-api-break-2cceb078378a?source=rss------programming-5) (2027-01-02)
+- [A WhatsApp Web client that stays running in PHP 8.5:](https://medium.com/@davidwilliambalbino_67002/a-whatsapp-web-client-that-stays-running-in-php-8-5-bac08703e588?source=rss------programming-5) (2027-01-02)
+- [Aston Java Developer / L2 Support Engineer Interview Experience | 4 Years of Experience](https://medium.com/@pardeepgill82/aston-java-developer-l2-support-engineer-interview-experience-4-years-of-experience-0297bf16f4c6?source=rss------programming-5) (2027-01-02)
 
 </details>
 
