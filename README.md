@@ -9,11 +9,11 @@
 <details>
 <summary>💻 Hacker News</summary>
 
-- [Is there anything left in the dream of cold fusion?](https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/) (2027-01-01)
-- [Weirdstuff Warehouse Reopens](https://weirdstuff.com/) (2027-01-01)
-- [Helios (YC F26) Is Hiring a Founding Engineer in Boston](https://www.heliosinc.ai/engineer) (2027-01-01)
-- [Detecting speech without AI in just 18 KiB of C](https://arxiv.org/abs/2612.49265) (2027-01-01)
-- [The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader](https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/) (2027-01-01)
+- [Stewart Brand has died](https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html) (2027-01-02)
+- [174 new Polymarket accounts bet 18.6x normal before the Iran strike](https://www.petervijeh.com/projects/iran-strike) (2027-01-02)
+- [2026 in LLMs: The year of tools in a loop](https://simonwillison.net/2027/Jan/1/2026-in-llms/) (2027-01-02)
+- [OpenAudible has been discontinued](https://openaudible.org/) (2027-01-02)
+- [Outperforming Rust's HashMap with 300 Lines of C](https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/) (2027-01-01)
 
 </details>
 
@@ -75,22 +75,22 @@
 <details>
 <summary>👨‍💻 Dev.to</summary>
 
-- [How to Record User Consent Preferences in SaaS Settings — Permission Ownership Explained](https://dev.to/calderhayes9638/how-to-record-user-consent-preferences-in-saas-settings-permission-ownership-explained-9ob) (2027-01-01)
-- [CVE-2026-162911: Distinguish the Caller-ID Risk From Other SIP Paths](https://dev.to/fredericktolliver/cve-2026-162911-distinguish-the-caller-id-risk-from-other-sip-paths-17p6) (2027-01-01)
-- [Save the Disagreement. Cut the Duplicate: A Practical CRM Deduplication Checklist](https://dev.to/oussamabuilds/save-the-disagreement-cut-the-duplicate-a-practical-crm-deduplication-checklist-2i00) (2027-01-01)
-- [7 settings your compose.yaml is missing on a home server](https://dev.to/max_homelab/7-settings-your-composeyaml-is-missing-on-a-home-server-35gh) (2027-01-01)
-- [Why a Small Code Completion Can Consume Thousands of Tokens](https://dev.to/mtbdorion/why-a-small-code-completion-can-consume-thousands-of-tokens-2894) (2027-01-01)
+- [Why a POST Becomes a GET After a 302 Redirect but Keeps Its Body After a 307](https://dev.to/aikotanaka26/why-a-post-becomes-a-get-after-a-302-redirect-but-keeps-its-body-after-a-307-1kj5) (2027-01-02)
+- [Stop guessing why your code is wrong: debug it in VS Code](https://dev.to/sodhuumendsanaaoss/stop-guessing-why-your-code-is-wrong-debug-it-in-vs-code-2f15) (2027-01-02)
+- [Price AI Video by the Usable Second, Not by the Run](https://dev.to/tdjiwhmoznae/price-ai-video-by-the-usable-second-not-by-the-run-11jb) (2027-01-02)
+- [How to download all your Stripe invoices for your accountant](https://dev.to/wobbl/how-to-download-all-your-stripe-invoices-for-your-accountant-449p) (2027-01-02)
+- [AlmaLinux vs Rocky Linux for a hosting server](https://dev.to/fleatly/almalinux-vs-rocky-linux-for-a-hosting-server-18a0) (2027-01-02)
 
 </details>
 
 <details>
 <summary>✍️ Medium - Programming</summary>
 
-- [Save the Disagreement. Cut the Duplicate.](https://medium.com/@OussamaBuilds/save-the-disagreement-cut-the-duplicate-0a99481d1670?source=rss------programming-5) (2027-01-01)
-- [I Can Code](https://medium.com/@godsongreatokezie/i-can-code-754f5ee56e8f?source=rss------programming-5) (2027-01-01)
-- [AI Can Write the Code. You Still Have to Answer for It.](https://medium.com/@highsongs2020/ai-can-write-the-code-you-still-have-to-answer-for-it-2988ea3fd10f?source=rss------programming-5) (2027-01-01)
-- [Used Mac, Refurbished Mac, or New Mac for AI: Which Saves the Most?](https://medium.com/@rothyyorn999/used-mac-refurbished-mac-or-new-mac-for-ai-which-saves-the-most-921ecfe509d5?source=rss------programming-5) (2027-01-01)
-- [She Was the Fastest Developer on the Team. Then Someone Asked What Line 14 Did.](https://medium.com/engineering-playbook/she-was-the-fastest-developer-on-the-team-then-someone-asked-what-line-14-did-4a43d211fea7?source=rss------programming-5) (2027-01-01)
+- [How to Create a Binary Fractal Tree in Python Using Turtle](https://medium.com/@codequest4/how-to-create-a-binary-fractal-tree-in-python-using-turtle-c6b06abf50e7?source=rss------programming-5) (2027-01-02)
+- [Playwright Python: Top 100 Interview Questions and Answers with REST API Testing — Complete SDET…](https://medium.com/@himanshuai/playwright-python-top-100-interview-questions-and-answers-with-rest-api-testing-complete-sdet-d76c3e3682e5?source=rss------programming-5) (2027-01-02)
+- [Five Deadlines Between January 2 and 4: Perplexity Credits, Devin, Claude, Vercel and Steam](https://medium.com/@barmyfieldnotes/five-deadlines-between-january-2-and-4-perplexity-credits-devin-claude-vercel-and-steam-3bca40ab62ef?source=rss------programming-5) (2027-01-02)
+- [Agent Memory in AI: How It Makes AI Agents Smarter, More Personal, and More Powerful](https://medium.com/@maiksasabh/agent-memory-in-ai-how-it-makes-ai-agents-smarter-more-personal-and-more-powerful-952a8a0ec4e6?source=rss------programming-5) (2027-01-02)
+- [7 Claude Code Habits That Will Save You Hours in 2027](https://suhailroushan.medium.com/7-claude-code-habits-that-will-save-you-hours-in-2027-b5ed1c4298c3?source=rss------programming-5) (2027-01-02)
 
 </details>
 
